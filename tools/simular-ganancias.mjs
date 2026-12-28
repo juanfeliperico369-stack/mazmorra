@@ -1,0 +1,11 @@
+// Simulación de ganancias a 24 meses (Monte Carlo, semilla fija). node tools/simular-ganancias.mjs [vueltas]
+// Son supuestos, no promesas. Cambia los rangos con datos reales apenas existan.
+const N = +process.argv[2] || 20000; let s = 20261228; const u = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }, r = ([a, b]) => a + (b - a) * (u() + u()) / 2;
+const E = { // [mínimo, máximo] de cada escenario
+  flojo: { android: [600, 2500], anuncios: [4, 9], mil: [1.2, 2.5], compra: [.001, .004], suelto: [.001, .003], ios: [0, 0], steam: [60, 260], otras: [10, 50], donan: [0, 40], promo: 0, conIos: 0 },
+  base: { android: [8000, 25000], anuncios: [7, 15], mil: [2, 4.5], compra: [.004, .012], suelto: [.003, .009], ios: [1000, 4000], steam: [700, 2200], otras: [80, 350], donan: [30, 200], promo: 100, conIos: 1 },
+  bueno: { android: [90000, 260000], anuncios: [10, 22], mil: [3.5, 8], compra: [.01, .025], suelto: [.006, .015], ios: [15000, 50000], steam: [7000, 22000], otras: [900, 3500], donan: [300, 1500], promo: 300, conIos: 1 } };
+const REG = .72, NETO = .9; // precio regional medio y devoluciones/impuestos de la tienda
+const una = e => { const a = r(e.android), i = r(e.ios), ad = (a + i) * r(e.anuncios) * r(e.mil) / 1000, c = r(e.compra), su = r(e.suelto), movil = (a * c + i * c * 1.8) * 5 * REG * .85 + (a + i) * su * .99 * REG * .85, steam = r(e.steam) * 5 * REG * NETO * .7, otras = r(e.otras) * 5 * REG * NETO * .9, don = r(e.donan) * .9; const costo = 25 + 100 + 100 + 340 + 120 + e.conIos * 99 * 1.5 + e.promo * 24; const t = ad + movil + steam + otras + don; return { ad, movil, steam, otras, don, total: t, costo, queda: t - costo }; };
+const q = (l, p) => { l.sort((a, b) => a - b); return Math.round(l[Math.floor(p * (l.length - 1))] / 10) * 10; }, f = n => n.toLocaleString('es-CO');
+for (const k in E) { const l = Array.from({ length: N }, () => una(E[k])), o = n => { const v = l.map(x => x[n]); return `${f(q(v, .5))} (${f(q(v, .1))} a ${f(q(v, .9))})`; }; console.log(`${k}: ` + ['ad', 'movil', 'steam', 'otras', 'don', 'total', 'costo', 'queda'].map(n => n + ' ' + o(n)).join(' | ')); }

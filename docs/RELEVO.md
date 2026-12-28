@@ -1,0 +1,58 @@
+# Relevo de Mazmorra Final
+
+## Prompt maestro
+*Cópialo entero en la IA que siga.*
+
+> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un roguelite dibujado a mano donde la mazmorra se sube. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
+>
+> **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md` y sus notas finales.
+>
+> **Tres propósitos:** cada versión profesional y completa, nunca una demo; diseño original, inspirado y jamás copiado; un juego divertido, tranquilo, intuitivo y profundo.
+>
+> **Cómo se trabaja**
+> - Preciso y quirúrgico. Poco chat, sin capturas que no hagan falta, sin gastar de más.
+> - Verifica con `npm run construir && npm run prueba`. Las pruebas largas, cuando el autor las pida.
+> - No audites a otras IA. El autor juega, dice qué falla y se arregla enseguida.
+> - Investiga juegos parecidos para aprender; ningún material ajeno entra al proyecto.
+> - Anota cada pedido en el plan con su estado y deja este relevo al día.
+>
+> **Lo que no cambia**
+> - Rama y solicitud de cambios; nadie sube directo a `main` ni fuerza un envío.
+> - Un solo HTML, sin internet y sin librerías. No se rompe la partida guardada (`mazmorrafinal.v1`).
+> - Nada de llaves, claves ni datos personales en el repositorio. No generes otra llave de firma: pídele la suya.
+> - Máximo un anuncio por piso nuevo, cien en total. Nada que dé ventaja se vende.
+> - La muerte se trata con cuidado: es la de una vida larga y acompañada, nunca una salida ni un premio por apurarse.
+> - Todo texto nuevo va en los nueve idiomas.
+>
+> Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
+
+## Estado
+**Versión 1.0.0** (28‑dic‑2026). El juego está completo de principio a fin.
+
+**Comprobado**
+- Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. En 4 (44, 68, 83 y 85) cayó las seis veces que lo intentó: son los más duros.
+- Todas las pantallas abren sin errores en Chromium, en cuatro tamaños (360 × 640 a 1280 × 720) y cuatro idiomas (es, en, ru, hi).
+- La APK compila y su firma verifica.
+
+**No comprobado**
+- **Nadie ha jugado los 100 pisos a mano.** La dificultad está ajustada con el caminante.
+- **Nadie ha oído la música ni los efectos.**
+- No se ha instalado la APK en un celular ni abierto el juego en un iPhone.
+- Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
+- Anuncios y compras: el juego los llama, pero no están conectados a ninguna tienda.
+
+## Comandos
+| Qué | Comando |
+|---|---|
+| Armar la web | `npm run construir` → `dist/web/` |
+| Prueba corta | `npm run prueba` |
+| Los cien pisos | `npm run prueba:todo` |
+| Navegador | `NODE_PATH=$(npm root -g) npm run prueba:navegador` |
+| Sitio con página y descargas | `node tools/sitio.mjs` → `dist/sitio/` |
+| Todo en un HTML | `node tools/todo.mjs` → `dist/Mazmorra-Final-TODO.html` |
+| APK | `bash tools/apk.sh` (variables al comienzo del archivo) |
+| Computador | `bash tools/escritorio.sh`, o con `pago` para tiendas |
+| Ganancias | `node tools/simular-ganancias.mjs` |
+
+## Puente para las tiendas
+El juego usa `window.Tienda` si existe: `anuncio(seguir)` muestra el anuncio y llama a `seguir`; `comprar('todo', ya)` cobra y llama a `ya`. Al restaurar una compra se llama a `Mazmorra.comprado()`. Se arma con `--canal=play`. Modelo para copiar: `unonexus/android/play`.

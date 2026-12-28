@@ -1,0 +1,50 @@
+# Mazmorra Final · Plan vivo
+
+Estados: **Completado · En proceso · Pendiente · Del autor** (solo tú puedes hacerlo).
+
+## Las diez fases
+El plan no es una línea recta: se vuelve atrás cuando hace falta.
+
+| # | Fase | Estado | Qué queda |
+|---|---|---|---|
+| 1 | Investigación | Completado | Repetir la de precios y tiendas antes de cada lanzamiento |
+| 2 | Plan | Completado | Se ajusta con lo que digas al jugar |
+| 3 | Desarrollo principal | Completado | — |
+| 4 | Accesibilidad | Completado | Pruebas con personas que la usen |
+| 5 | Segundo desarrollo: editor, sin final, barra, cartas | Completado | — |
+| 6 | Errores | En proceso | Probar en celulares reales |
+| 7 | Tercer desarrollo: Android y computador | Completado | Google Play con anuncios y compras |
+| 8 | Detalles | En proceso | Oír la música y ajustar la dificultad jugando |
+| 9 | Optimización | Completado | Medir en un celular modesto |
+| 10 | Reimaginar y estabilizar | Pendiente | Auditoría independiente (`PROMPT-AUDITORIA.md`) |
+
+## Lo que pediste
+| Pedido | Estado | Dónde |
+|---|---|---|
+| Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, modos Subir y Sin final |
+| Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `dibujo.js` |
+| Cómic que cambia de estilo | Completado | Diez materiales |
+| Editor para crear y compartir | Completado | Tu cuaderno, por código o enlace |
+| Tus dibujos de infancia en el juego | Completado | Cartas, tablero y pisos 4, 8 y 14 |
+| Jugar en la barra de tareas | Completado, con límite | Flota en Chrome y Edge de computador. El programa de escritorio usa una ventana pequeña |
+| Nueve idiomas | En proceso | Faltan lectores nativos |
+| Accesible y con controles a gusto | Completado | Ajustes |
+| Sin internet y dueño de tu partida | Completado | Copia y restauración en Ajustes |
+| Máximo 100 anuncios | Preparado | El juego llama a `Tienda.anuncio` una vez por piso nuevo. Falta conectar AdMob con tu cuenta |
+| Todo abierto por unos 5 USD | Preparado | Falta el producto en Google Play |
+| Comprar adornos sueltos | Pendiente | Va con la versión de Google Play. Hoy se consiguen jugando |
+| Donación opcional | Del autor | Falta el enlace (`MAZMORRA_DONAR` al compilar) |
+| Web gratis con todo abierto | Completado | Botón «Abrir todo» |
+| Android, Windows, Mac y Linux | Completado | `descargas/` |
+| iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
+| Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
+| Página oficial | Preparado | Se publica al unir a `main` y activar Pages |
+| Todos los documentos | Completado | Carpeta `docs/` y `dist/Mazmorra-Final-TODO.html` |
+| Repositorio privado y público separados | Del autor | `ARCHIVO-PRIVADO.md` |
+
+## Lo que sigue, en orden
+1. Que juegues y digas qué está bien y qué no.
+2. Corregir. Diez personas que no conozcan el juego lo prueban.
+3. Google Play: anuncios, compras y prueba cerrada.
+4. Página de Steam con video y lista de deseos.
+5. Auditoría independiente y lanzamiento.
