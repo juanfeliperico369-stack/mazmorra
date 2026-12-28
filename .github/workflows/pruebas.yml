@@ -1,0 +1,13 @@
+# Comprueba cada cambio: arma el juego, prueba los cien pisos y arma el sitio.
+name: Pruebas
+on: { push: { branches-ignore: [main] }, pull_request: {} }
+permissions: { contents: read }
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with: { persist-credentials: false }
+      - run: npm run prueba:todo
+      - run: node tools/sitio.mjs && node tools/todo.mjs

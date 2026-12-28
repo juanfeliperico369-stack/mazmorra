@@ -1,0 +1,9 @@
+// Íconos y portada, dibujados por el mismo código del juego: NODE_PATH=$(npm root -g) node tools/iconos.mjs
+import fs from 'node:fs'; import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright'), R = new URL('..', import.meta.url), lee = n => fs.readFileSync(new URL(`src/${n}.js`, R), 'utf8');
+const b = await chromium.launch(), p = await b.newPage(); await p.setContent('<body></body>'); await p.addScriptTag({ content: ['base', 'datos', 'dibujo'].map(lee).join('\n') + `;
+window.icono=(n,modo)=>{const c=lienzo(n,n),g=c.getContext('2d'),s=modo==='frente'?.62:modo==='masc'?.8:1;if(modo!=='frente'){g.fillStyle='#2536a8';g.fillRect(0,0,n,n);g.fillStyle=patron(g,'#4358d6',.8,n/9,n/26,n);g.fillRect(0,0,n,n);}
+ const pon=(id,x,y,r,o='',pose=0)=>{const f=figura(id,n*r*s,0,pose,o);g.drawImage(f,n*(.5+(x-.5)*s)-f.width/2,n*(.5+(y-.5)*s)-f.height/2);};pon('diamante',.66,.27,.46);pon('heroe',.38,.6,.68,'s0,c_roja,t0,',1);return c.toDataURL('image/png').split(',')[1];};
+window.cartel=(w,h,m)=>{const c=lienzo(w,h);P=PARTIDA_NUEVA();P.lleva.capa='c_roja';panorama(c.getContext('2d'),w,h,m,3,{quieto:false,tx:.72,hx:.42});return c.toDataURL('image/png').split(',')[1];};` });
+const g = async (f, e) => { const u = new URL(f, R); fs.mkdirSync(new URL('.', u), { recursive: true }); fs.writeFileSync(u, Buffer.from(await p.evaluate(e), 'base64')); };
+for (const n of [32, 64, 180, 192, 512]) await g(`web/icono-${n}.png`, `icono(${n},'')`); await g('web/icono-mascara-512.png', `icono(512,'masc')`); await g('web/cartel.png', 'cartel(1200,630,0)');
+for (const [d, n] of [['mdpi', 48], ['hdpi', 72], ['xhdpi', 96], ['xxhdpi', 144], ['xxxhdpi', 192]]) { await g(`android/res/mipmap-${d}/ic_launcher.png`, `icono(${n},'')`); await g(`android/res/mipmap-${d}/ic_frente.png`, `icono(${n * 2.25},'frente')`); } await b.close(); console.log('Íconos listos');

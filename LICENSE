@@ -1,0 +1,23 @@
+MAZMORRA FINAL — LICENCIA DE USO
+Copyright (c) 2026 OneZero · Infinite Tree. TODOS LOS DERECHOS RESERVADOS.
+
+Este repositorio contiene una obra protegida: el videojuego "Mazmorra Final", con su historia, textos, personajes,
+dibujos, mapas, logotipo, código y documentación. Que el código sea visible NO concede ninguna licencia.
+
+Sin autorización previa y por escrito del titular queda prohibido:
+  - copiar, modificar, traducir o crear obras derivadas del juego;
+  - distribuirlo, publicarlo, venderlo o sublicenciarlo, incluidas tiendas de aplicaciones y otras páginas;
+  - usar el nombre "Mazmorra Final", su logotipo o su identidad gráfica.
+
+Se permite: jugar las versiones publicadas por el titular; leer el código en GitHub; y grabar, transmitir y monetizar
+videos y capturas del juego citando su nombre.
+
+MAPAS DE LOS JUGADORES: cada mapa hecho en el editor es de quien lo hizo. Al compartir su código permite que otras
+personas lo jueguen dentro del juego.
+
+COMPONENTES DE TERCEROS, con sus propias licencias: letra Shantell Sans (SIL OFL 1.1, ver web/fuentes/OFL.txt);
+en computador, go-webview2 (MIT), go-winloader (ISC), purego (Apache 2.0) y golang.org/x/sys (BSD).
+
+EL JUEGO SE ENTREGA "TAL CUAL", SIN GARANTÍAS, HASTA DONDE LA LEY LO PERMITA.
+
+Permisos y reclamos: abre un asunto marcado "legal" en el repositorio.

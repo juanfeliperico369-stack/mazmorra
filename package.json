@@ -1,0 +1,13 @@
+{
+  "name": "mazmorra-final",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "construir": "node tools/build.mjs",
+    "prueba": "node pruebas/rapida.mjs",
+    "prueba:todo": "p=''; for i in 0 1 2 3; do node pruebas/rapida.mjs todo $i/4 & p=\"$p $!\"; done; for q in $p; do wait $q || exit 1; done",
+    "prueba:navegador": "node pruebas/navegador.mjs"
+  }
+}
