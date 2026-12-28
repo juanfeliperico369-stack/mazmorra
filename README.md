@@ -6,6 +6,7 @@ Una mazmorra que no se baja: se sube. Cien pisos dibujados a mano, diez mundos h
 
 Gratis en la web, sin internet, sin cuentas y sin recoger datos. En nueve idiomas.
 
+- **Jugar:** https://juanfeliperico369-stack.github.io/mazmorra/
 - **Descargas:** [`descargas/`](descargas) (Android, Windows, Mac y Linux)
 - **La historia:** [`docs/HISTORIA.md`](docs/HISTORIA.md)
 - **Para seguir el desarrollo:** [`docs/RELEVO.md`](docs/RELEVO.md) y [`docs/PLAN-VIVO.md`](docs/PLAN-VIVO.md)

@@ -38,7 +38,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Android, Windows, Mac y Linux | Completado | `descargas/` |
 | iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
 | Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
-| Página oficial | Preparado | Se publica al unir a `main` y activar Pages |
+| Página oficial | Completado | https://juanfeliperico369-stack.github.io/mazmorra/ · se actualiza sola al unir a `main` |
 | Todos los documentos | Completado | Carpeta `docs/` y `dist/Mazmorra-Final-TODO.html` |
 | Repositorio privado y público separados | Del autor | `ARCHIVO-PRIVADO.md` |
 
