@@ -27,18 +27,19 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 1.0.0** (28‑dic‑2026). El juego está completo de principio a fin.
+**Versión 1.1.0** (28‑dic‑2026): suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
-- Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. En 4 (44, 68, 83 y 85) cayó las seis veces que lo intentó: son los más duros.
+- Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
 - Todas las pantallas abren sin errores en Chromium, en cuatro tamaños (360 × 640 a 1280 × 720) y cuatro idiomas (es, en, ru, hi).
 - La APK compila y su firma verifica.
 
 **No comprobado**
 - **Nadie ha jugado los 100 pisos a mano.** La dificultad está ajustada con el caminante.
 - **Nadie ha oído la música ni los efectos.**
-- No se ha instalado la APK en un celular, ni abierto el juego en un iPhone, ni los programas de Windows, Mac y Linux. El flujo «Ventana de computador» de GitHub los abre solo: mira su resultado.
+- No se ha instalado la APK en un celular ni abierto el juego en un iPhone. El programa de Mac no se ha abierto: la máquina de GitHub no arrancó. Windows y Linux sí abrieron.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
+- El mapa desde una foto se probó con dibujos de mentira (torcidos, con sombra y ruido), no con fotos reales de papel. En Mac no se ha probado elegir la foto.
 - Anuncios y compras: el juego los llama, pero no están conectados a ninguna tienda.
 
 ## Comandos

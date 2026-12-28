@@ -2,7 +2,7 @@
 const TX = {}, IDIOMAS = { es: 'Español', en: 'English', pt: 'Português', fr: 'Français', it: 'Italiano', ru: 'Русский', ja: '日本語', zh: '中文', hi: 'हिन्दी' };
 const CLAVES = {
   ui: 'subir tablero sinfinal cuaderno campamento ajustes tira relato volver seguir pausa repetir salir piso nivel costo comprar usar puesto falta arriba todavia todavia2 e1 e2 e3 oro mejoras cartas adornos mvida mfilo mbalas mtinta mazo sePiso seOro seJefes seBajas seCartas seCaidas seHecho seInf sombrero capa tinta amigo infTxt empezar diaria diariaTxt mejor paginas cerrarPag nuevo pegar probar compartir borrar editar primero copiado malcod faltaSX nombre jugar mover deshacer g1 g2 g3 g4 material'.split(' '),
-  op: 'idioma musica efectos vibra auto solo tocar zurdo botones texto temblor quieto contraste legible velocidad dano teclas calidad guardarA abrirA borrarT seguro abrirTodo abrirTodoTxt pagoTodo donar kArriba kAbajo kIzq kDer kAtaque kSalto kCarta pulsa t1 t2 t3 t4 descanso masJuegos tiraTxt juntaste elige saltar guardado final'.split(' '),
+  op: 'idioma musica efectos vibra auto solo tocar zurdo botones texto temblor quieto contraste legible velocidad dano teclas calidad guardarA abrirA borrarT seguro abrirTodo abrirTodoTxt pagoTodo donar kArriba kAbajo kIzq kDer kAtaque kSalto kCarta pulsa t1 t2 t3 t4 descanso masJuegos tiraTxt juntaste elige saltar guardado final foto fotoTxt fotoLey fotoSen fotoOk fotoNo abrigo'.split(' '),
   ca: 'portal metralla hackers aviones leona disfraz espada yeti corrupto dragon bomba zeus bigbang punto'.split(' ').map(k => 'ca_' + k),
   rel: 'corazon punta zapatos tintero iman grapa pan hoja'.split(' ').map(k => 'rel_' + k),
   ad: Object.keys(COSMETICOS).map(k => 'ad_' + k),

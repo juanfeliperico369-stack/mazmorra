@@ -65,6 +65,7 @@ El cartón marrón se rompe a golpes. Cada mundo esconde dos notas. Los adornos 
 | `src/dibujo.js`, `iconos.js`, `vista.js` | Dibujo a mano por código y vista cenital con profundidad |
 | `src/sonido.js` | Música y efectos generados |
 | `src/controles.js`, `ui.js`, `editor.js`, `tira.js`, `principal.js` | Entradas, pantallas, editor, barra y bucle |
+| `src/foto.js` | Convierte la foto de un dibujo en un mapa, sin enviarla a ninguna parte |
 | `src/textos/` | Nueve idiomas |
 | `android/`, `escritorio/` | Envoltorios de Android y de Windows, Mac y Linux |
 
