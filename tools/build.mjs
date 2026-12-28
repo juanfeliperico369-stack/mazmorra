@@ -1,0 +1,13 @@
+// Construye el juego en un solo HTML: node tools/build.mjs [--canal=web|pago|play|escritorio] [--salida=ruta]
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), a = Object.fromEntries(process.argv.slice(2).map(x => x.replace(/^--/, '').split('='))), canal = a.canal || 'web'; if (!['web', 'pago', 'play', 'escritorio'].includes(canal)) throw Error('Canal desconocido: ' + canal);
+const lee = f => fs.readFileSync(path.join(R, f), 'utf8'), b64 = f => fs.readFileSync(path.join(R, f)).toString('base64');
+export const ORDEN = ['base', 'datos', 'textos/00-claves', ...['es', 'en', 'pt', 'fr', 'it', 'ru', 'ja', 'zh', 'hi'].map(l => 'textos/' + l), 'niveles', 'juego', 'dibujo', 'iconos', 'vista', 'sonido', 'controles', 'ui', 'editor', 'tira', 'principal'];
+const RANGO = { latin: 'U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2191,U+2212', cyrillic: 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116' };
+const fuentes = Object.keys(RANGO).flatMap(s => [400, 800].map(p => `@font-face{font-family:Mazmorra;font-weight:${p};font-display:block;src:url(data:font/woff2;base64,${b64(`web/fuentes/shantell-sans-${s}-${p}-normal.woff2`)}) format("woff2");unicode-range:${RANGO[s]}}`)).join('');
+const js = `(()=>{'use strict';const CANAL=${JSON.stringify(canal)},DONAR=${JSON.stringify(process.env.MAZMORRA_DONAR || '')};\n` + ORDEN.map(f => lee(`src/${f}.js`)).join('\n') + '\n})();'; new Function(js); // sintaxis
+let html = lee('src/plantilla.html'); const pon = (m, v) => { if (!html.includes(m)) throw Error('Falta ' + m); html = html.replace(m, () => v); };
+pon('/*ESTILO*/', lee('src/estilo.css').replace('/*FUENTES*/', () => fuentes)); pon('/*ICONO*/', fs.existsSync(path.join(R, 'web/icono-64.png')) ? 'data:image/png;base64,' + b64('web/icono-64.png') : 'data:,'); if (canal === 'web') pon('</title>', '</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icono-180.png">'); pon('/*JUEGO*/', js.replace(/<\/script/gi, '<\\/script'));
+const S = path.resolve(R, a.salida || 'dist/web/index.html'); fs.mkdirSync(path.dirname(S), { recursive: true }); fs.writeFileSync(S, html);
+if (canal === 'web' && !a.salida) for (const f of fs.readdirSync(path.join(R, 'web'))) if (/\.(png|js|webmanifest)$/.test(f)) { const d = path.join(R, 'dist/web', f); if (f === 'sw.js') fs.writeFileSync(d, lee('web/sw.js').replace('VERSION_CACHE', Date.now().toString(36))); else fs.copyFileSync(path.join(R, 'web', f), d); }
+console.log(path.relative(R, S), (html.length / 1024 | 0) + ' KB');
