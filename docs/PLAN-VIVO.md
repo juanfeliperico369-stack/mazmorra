@@ -25,6 +25,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `dibujo.js` |
 | Cómic que cambia de estilo | Completado | Diez materiales |
 | Editor para crear y compartir | Completado | Tu cuaderno, por código o enlace |
+| Mapa desde la foto de un dibujo (propuesta 1) | Completado | Tu cuaderno → «Mapa desde una foto» |
 | Tus dibujos de infancia en el juego | Completado | Cartas, tablero y pisos 4, 8 y 14 |
 | Jugar en la barra de tareas | Completado, con límite | Flota en Chrome y Edge de computador. El programa de escritorio usa una ventana pequeña |
 | Nueve idiomas | En proceso | Faltan lectores nativos |

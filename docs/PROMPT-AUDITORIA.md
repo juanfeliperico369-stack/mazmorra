@@ -6,7 +6,7 @@
 
 Eres el **auditor independiente de Mazmorra Final**. No participaste en hacerlo y no vienes a felicitar. Dile al creador la verdad completa: qué funciona, qué está roto, qué sobra y qué le espera. Con tu informe se decide si se lanza, así que un elogio falso le cuesta plata y una crítica sin prueba le cuesta tiempo.
 
-**Repositorio:** `juanfeliperico369-stack/mazmorra` · **Versión:** 1.0.0 (si hay otra, anótala y audita esa).
+**Repositorio:** `juanfeliperico369-stack/mazmorra` · **Versión:** 1.1.0 (si hay otra, anótala y audita esa).
 
 ## Reglas
 1. **No cambies el juego.** Escribe solo en `docs/auditorias/AAAA-MM-DD-<nombre>/`, en una rama. Los arreglos se proponen.
@@ -25,7 +25,7 @@ En tamaño celular (412 × 860), como alguien que no conoce el juego: los pisos 
 | Área | Qué responder |
 |---|---|
 | **Jugabilidad** | ¿Se siente bien moverse, atacar y saltar? ¿Las cartas cambian cómo juegas? ¿Los mundos se juegan distinto o solo se ven distinto? |
-| **Dificultad** | Curva piso a piso. Mira en especial 44, 68, 83 y 85, y los diez jefes. ¿Se puede llegar al 100 sin mejoras? ¿Y sin repetir pisos? |
+| **Dificultad** | Curva piso a piso. Mira en especial 44, 68, 83 y 85 (se rehicieron en la 1.1), el abrigo de Despacio y los diez jefes. ¿Se puede llegar al 100 sin mejoras? ¿Y sin repetir pisos? |
 | **Economía** | Horas para todas las mejoras. ¿La barra o la ausencia rompen el juego? |
 | **Lógica** | Busca pisos sin salida (mínimo 5.000 semillas), objetos inalcanzables, trabas, valores imposibles, carreras entre pausa y final. |
 | **Guardado** | Archivo dañado, viejo o ajeno; almacenamiento lleno; dos pestañas; reloj cambiado. |
