@@ -37,7 +37,7 @@
 **No comprobado**
 - **Nadie ha jugado los 100 pisos a mano.** La dificultad está ajustada con el caminante.
 - **Nadie ha oído la música ni los efectos.**
-- No se ha instalado la APK en un celular ni abierto el juego en un iPhone.
+- No se ha instalado la APK en un celular, ni abierto el juego en un iPhone, ni los programas de Windows, Mac y Linux. El flujo «Ventana de computador» de GitHub los abre solo: mira su resultado.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
 - Anuncios y compras: el juego los llama, pero no están conectados a ninguna tienda.
 
