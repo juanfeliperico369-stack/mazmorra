@@ -21,9 +21,12 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 ## Lo que pediste
 | Pedido | Estado | Dónde |
 |---|---|---|
+| Que no parezca de niños: estética inspirada en Soul Knight, con diseño propio (29‑dic) | Completado; falta tu opinión | `ARTE.md` |
+| Tomar de tus dibujos los mapas y las cartas, no el trazo (29‑dic) | Completado | Pisos 4, 8 y 14, tablero y 14 cartas |
+| Un juego más completo (29‑dic) | Completado | 20 armas, 6 héroes, escudo, energía, salas que se cierran, oleadas, élites, tienda y minimapa |
 | Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, modos Subir y Sin final |
-| Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `dibujo.js` |
-| Cómic que cambia de estilo | Completado | Diez materiales |
+| Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `pixel.js` |
+| Estilo que cambia en cada mundo | Completado | Diez lugares con suelo, muros y luz propios |
 | Editor para crear y compartir | Completado | Tu cuaderno, por código o enlace |
 | Recursos de renderizado: luz, sombras, materiales, cielo, niebla, ACES y los demás | Completado; falta medirlo en celular | `LUZ.md` |
 | Mapa desde la foto de un dibujo (propuesta 1) | Completado | Tu cuaderno → «Mapa desde una foto» |

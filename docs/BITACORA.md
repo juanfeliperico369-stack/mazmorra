@@ -3,3 +3,4 @@
 - **28‑dic‑2026 · publicación:** el autor dio el visto bueno; PR n.º 1 unido a `main` y página en línea.
 - **28‑dic‑2026 · 1.1.0:** mapa desde la foto de un dibujo; quien cae seguido en un piso recibe menos daño; rehechos los pisos 44, 68, 83 y 85.
 - **29‑dic‑2026 · 1.2.0:** motor de luz propio: los 27 recursos de renderizado que pidió el autor, sobre el mismo dibujo a mano.
+- **29‑dic‑2026 · 2.0.0:** el autor aclaró que el juego no es para niños. Se cambió toda la estética a pixel art oscuro de diseño propio, inspirado en Soul Knight; de sus dibujos quedan los mapas y las cartas. Entran veinte armas, seis héroes, escudo, energía, salas que se cierran, oleadas, élites, tienda y minimapa. Música y sonidos nuevos.

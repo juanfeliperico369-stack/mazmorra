@@ -20,7 +20,7 @@ Solo mecánicas y lecciones. Ningún material ajeno entró al proyecto.
 - **El género crece y se llena.** Unos [400 millones de dólares en Steam en 2025, 80 % más](https://tech4gamers.com/roguelikes-steam-500m-2026), con 1.926 lanzamientos frente a 432 en 2021. Hay público, pero hay que distinguirse en tres segundos.
 - **La mayoría gana poco.** La mediana de los juegos salidos en Steam a comienzos de 2026 ronda los [290 USD](https://games-stats.com)†. Un juego independiente mediano hace entre [5.000 y 15.000 USD](https://steampageanalyzer.com)†.
 - **Idiomas en Steam** (octubre de 2026): inglés 39 %, chino simplificado 22 %, ruso 10 %, español 5 % ([iXBT](https://ixbt.games/en/news/2026/11/02/valve-nazvala-samye-populiarnye-videokarty-steam-v-oktiabre-2026-goda-i-podtverdila-vaznost-russkoi-lokalizacii.html)). El juego ya los trae.
-- **Lo que nos distingue:** la mazmorra se sube, el dibujo se ve hecho a mano, cada mundo es un material y hay una historia que se puede contar en una frase.
+- **Lo que nos distingue:** la mazmorra se sube, las cartas y los mapas nacieron en un cuaderno de infancia, cada mundo tiene su propia luz y hay una historia que se puede contar en una frase.
 - **Lo que nos frena:** nombre en español para un mercado en inglés, ninguna audiencia todavía y un género lleno.
 
 ## Hacia dónde va (opinión)

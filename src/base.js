@@ -1,5 +1,5 @@
 /* Mazmorra Final · base: azar con semilla, utilidades y guardado. © OneZero · Infinite Tree */
-const VERSION = '1.2.0', CLAVE = 'mazmorrafinal.v1';
+const VERSION = '2.0.0', CLAVE = 'mazmorrafinal.v1';
 const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v, mezcla = (a, b, t) => a + (b - a) * t;
 function azar(s) { s = s >>> 0; const f = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   f.ent = (a, b) => a + Math.floor(f() * (b - a + 1)); f.de = l => l[Math.floor(f() * l.length)]; f.si = p => f() < p;
@@ -8,11 +8,11 @@ function semillaDe(txt) { let h = 2166136261; for (const c of String(txt)) { h ^
 const hoy = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 
 /* La partida es del jugador: vive en su equipo y se puede copiar a un archivo. */
-const PARTIDA_NUEVA = () => ({ v: 1, piso: 1, max: 0, oro: 0, est: {}, mej: { vida: 0, filo: 0, balas: 0, tinta: 0 }, mazo: ['portal'], tengo: ['s0', 'c0', 't0', 'k0'],
-  lleva: { sombrero: 's0', capa: 'c0', tinta: 't0', amigo: 'k0' }, todo: false, sinAnuncios: false, niveles: [], cont: { bajas: 0, oro: 0, caidas: 0, cartas: 0, jefes: 0, hecho: 0, secreto: 0 },
+const PARTIDA_NUEVA = () => ({ v: 1, piso: 1, max: 0, oro: 0, est: {}, mej: { vida: 0, filo: 0, balas: 0, tinta: 0 }, mazo: ['portal'], armas: ['', ''], arsenal: [], tengo: ['s0', 'c0', 't0', 'k0'],
+  lleva: { sombrero: 's0', capa: 'c0', tinta: 't0', amigo: 'k0', heroe: 'explorador' }, todo: false, sinAnuncios: false, niveles: [], cont: { bajas: 0, oro: 0, caidas: 0, cartas: 0, jefes: 0, hecho: 0, secreto: 0 },
   inf: { mejor: 0, diario: {}, paginas: [] }, visto: {}, fin: false, tira: Date.now(),
   op: { idioma: '', musica: .6, efectos: .8, vibra: true, auto: true, solo: false, tocar: false, zurdo: false, botones: 1, texto: 1, temblor: true, quieto: false, contraste: false, legible: false, velocidad: 1, dano: 1, calidad: 'auto',
-    teclas: { arriba: 'KeyW', abajo: 'KeyS', izq: 'KeyA', der: 'KeyD', ataque: 'KeyJ', salto: 'Space', c1: 'Digit1', c2: 'Digit2', c3: 'Digit3' } } });
+    teclas: { arriba: 'KeyW', abajo: 'KeyS', izq: 'KeyA', der: 'KeyD', ataque: 'KeyJ', salto: 'Space', cambiar: 'KeyQ', usar: 'KeyE', hab: 'KeyF', c1: 'Digit1', c2: 'Digit2', c3: 'Digit3' } } });
 function sanear(base, x) { /* junta lo guardado con la forma esperada: un archivo dañado o ajeno no puede romper el juego */
   if (Array.isArray(base)) return Array.isArray(x) ? x.slice(0, 500) : base;
   if (base && typeof base === 'object') { const r = {}; const y = x && typeof x === 'object' ? x : {}; for (const k in base) r[k] = sanear(base[k], y[k]);
@@ -22,8 +22,8 @@ function sanear(base, x) { /* junta lo guardado con la forma esperada: un archiv
 }
 let P = PARTIDA_NUEVA();
 function limpiarPartida(x) { const p = sanear(PARTIDA_NUEVA(), x); p.piso = clamp(p.piso | 0, 1, 100); p.max = clamp(p.max | 0, 0, 100); p.oro = clamp(Math.floor(p.oro), 0, 1e9);
-  for (const k in p.mej) p.mej[k] = clamp(p.mej[k] | 0, 0, 20); p.mazo = p.mazo.filter(c => CARTAS[c]).slice(0, 3); p.tengo = p.tengo.filter(c => COSMETICOS[c]);
-  for (const k in p.lleva) if (!COSMETICOS[p.lleva[k]] || COSMETICOS[p.lleva[k]].tipo !== k) p.lleva[k] = k === 'sombrero' ? 's0' : k === 'capa' ? 'c0' : k === 'tinta' ? 't0' : 'k0';
+  for (const k in p.mej) p.mej[k] = clamp(p.mej[k] | 0, 0, 20); p.mazo = p.mazo.filter(c => CARTAS[c]).slice(0, 3); p.tengo = p.tengo.filter(c => COSMETICOS[c] || HEROES[c]); if (!HEROES[p.lleva.heroe]) p.lleva.heroe = 'explorador'; p.arsenal = [...new Set(p.arsenal.filter(a => ARMAS[a]))]; p.armas = [0, 1].map(i => p.arsenal.includes(p.armas[i]) ? p.armas[i] : '');
+  for (const k in p.lleva) if (k !== 'heroe' && (!COSMETICOS[p.lleva[k]] || COSMETICOS[p.lleva[k]].tipo !== k)) p.lleva[k] = k === 'sombrero' ? 's0' : k === 'capa' ? 'c0' : k === 'tinta' ? 't0' : 'k0';
   p.niveles = p.niveles.filter(n => n && typeof n.c === 'string').map(n => ({ n: String(n.n || '').slice(0, 40), c: n.c.slice(0, 6000), ok: !!n.ok })).slice(0, 60);
   p.inf.paginas = p.inf.paginas.filter(t => typeof t === 'string').map(t => t.slice(0, 900)).slice(0, 30);
   if (!['auto', 'alta', 'media', 'bajo'].includes(p.op.calidad)) p.op.calidad = 'auto';

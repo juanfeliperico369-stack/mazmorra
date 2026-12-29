@@ -1,15 +1,15 @@
 /* Datos del juego. Los costos y niveles de las cartas son los de las cartas dibujadas a mano por el autor. */
-const MUNDOS = [
-  { id: 'hojas', papel: '#f4f1ea', lin: '#d3d8ec', tinta: '#2536a8', muro: '#ffffff', lado: '#aab5ea', marc: '#2f49d1', cuad: 'doblez', en: '1112', tr: '!^c', esc: [0, 2, 4, 7, 9] },
-  { id: 'crayola', papel: '#efd2a8', lin: '#e3bd8b', tinta: '#5a1d10', muro: '#f6a765', lado: '#a53a16', marc: '#e2411b', cuad: 'grano', en: '11324', tr: '^^t!', esc: [0, 3, 5, 7, 10] },
-  { id: 'carton', papel: '#1b1b20', lin: '#8a2a38', tinta: '#efe9dd', muro: '#34343d', lado: '#0b0b0d', marc: '#7a3cc4', cuad: 'cuadros', en: '11345', tr: '^st!', esc: [0, 2, 5, 7, 9] },
-  { id: 'selva', papel: '#e4eed2', lin: '#cadfb4', tinta: '#0e5a50', muro: '#c5e2a8', lado: '#4f8c66', marc: '#14907e', cuad: 'grano', en: '224411', tr: '~~^m', esc: [0, 2, 4, 7, 9] },
-  { id: 'ciudad', papel: '#262d5a', lin: '#343e7c', tinta: '#c9d2ff', muro: '#424d99', lado: '#12173a', marc: '#f2c230', cuad: 'cuadros', en: '77301', tr: 't^m', esc: [0, 3, 5, 7, 10] },
-  { id: 'cielo', papel: '#d3eaf6', lin: '#bcdcee', tinta: '#22628f', muro: '#ffffff', lado: '#8fc0dc', marc: '#6cbfe8', cuad: 'nubes', en: '88316', tr: 'iiO^', esc: [0, 2, 4, 7, 9] },
-  { id: 'biblioteca', papel: '#fbeeb0', lin: '#9fc3de', tinta: '#3b3b40', muro: '#e4e3dc', lado: '#7a7a80', marc: '#8a8a8f', cuad: 'renglones', en: '633071', tr: 'fft!', esc: [0, 3, 5, 8, 10] },
-  { id: 'fiebre', papel: '#edf7f1', lin: '#b5dcc8', tinta: '#1a6452', muro: '#ffffff', lado: '#9cc6b6', marc: '#d9364f', cuad: 'cuadros', en: '99932', tr: '~t^!', esc: [0, 2, 3, 7, 8] },
-  { id: 'borrador', papel: '#ece8e3', lin: '#e0dad3', tinta: '#8d857c', muro: '#fbfaf8', lado: '#cbc3ba', marc: '#e88fa6', cuad: 'manchas', en: '666170', tr: 'fOf^', esc: [0, 2, 5, 7, 10] },
-  { id: 'paraiso', papel: '#fff1cb', lin: '#fbe2a0', tinta: '#a85f14', muro: '#ffdf85', lado: '#dda03c', marc: '#f0a500', cuad: 'acuarela', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 12] }
+const MUNDOS = [ /* papel: suelo · muro · lado: sombra · tinta: letra · marc: acento · en: criaturas · tr: trampas · esc: escala de la música */
+  { id: 'hojas', papel: '#4c5269', tinta: '#dfe6f7', muro: '#6a7190', lado: '#2a2d3f', marc: '#7fa8e0', en: '1112', tr: '!^c', esc: [0, 2, 3, 7, 8] },
+  { id: 'crayola', papel: '#43333a', tinta: '#ffd9c0', muro: '#8a4a34', lado: '#2c1c20', marc: '#ff7a3a', en: '11324', tr: '^^t!', esc: [0, 1, 5, 7, 8] },
+  { id: 'carton', papel: '#1f1c28', tinta: '#ffd6dc', muro: '#443c52', lado: '#0e0c14', marc: '#ff3a55', en: '11345', tr: '^st!', esc: [0, 1, 3, 7, 10] },
+  { id: 'selva', papel: '#424f38', tinta: '#e6f7d2', muro: '#5a6b4c', lado: '#232c20', marc: '#8ccf4a', en: '224411', tr: '~~^m', esc: [0, 3, 5, 7, 10] },
+  { id: 'ciudad', papel: '#2e3350', tinta: '#d2e8ff', muro: '#414a72', lado: '#171a2e', marc: '#36d6ff', en: '77301', tr: 't^m', esc: [0, 3, 5, 6, 10] },
+  { id: 'cielo', papel: '#8496b4', tinta: '#ffffff', muro: '#b4c0d8', lado: '#46536e', marc: '#f0c860', en: '88316', tr: 'iiO^', esc: [0, 2, 4, 7, 9] },
+  { id: 'biblioteca', papel: '#664836', tinta: '#ffe9c4', muro: '#70492f', lado: '#2c1c16', marc: '#d9a441', en: '633071', tr: 'fft!', esc: [0, 2, 3, 7, 8] },
+  { id: 'fiebre', papel: '#54706e', tinta: '#e8fff8', muro: '#93b0aa', lado: '#2c3e3e', marc: '#e0506a', en: '99932', tr: '~t^!', esc: [0, 1, 3, 6, 8] },
+  { id: 'borrador', papel: '#77717f', tinta: '#fff2fa', muro: '#908998', lado: '#3a3542', marc: '#d880b0', en: '666170', tr: 'fOf^', esc: [0, 2, 3, 6, 10] },
+  { id: 'paraiso', papel: '#a68249', tinta: '#fffbe6', muro: '#cfa656', lado: '#5a431f', marc: '#ffd76a', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 11] }
 ];
 const ENEMIGOS = {
   1: { id: 'garabato', hp: 18, v: 2.3, d: 8, r: .33, ia: 'sigue' }, 2: { id: 'babosa', hp: 46, v: 1.15, d: 12, r: .45, ia: 'sigue' },
@@ -32,6 +32,19 @@ const CARTAS = { /* costo en tinta · nivel = fuerza · piso en que aparece */
   dragon: { costo: 300, nivel: 100, piso: 42, col: '#14907e' }, bomba: { costo: 350, nivel: 170, piso: 50, col: '#e2411b' }, zeus: { costo: 500, nivel: 180, piso: 60, col: '#2f8fe0' },
   bigbang: { costo: 600, nivel: 200, piso: 72, col: '#7a3cc4' }, punto: { costo: 700, nivel: 260, piso: 85, col: '#c8202f' }
 };
+/* Armas. d daño · cd segundos entre golpes · v velocidad · e energía · n balas por tiro · ab abanico · r rareza (0 a 4)
+   perfora, rebota, expl (radio), sigue, quema, hiela, veneno, cadena, linea (tiro instantáneo), filo [largo, arco] y refleja */
+const ARMAS = {
+  pistola: { r: 0, d: 9, cd: .29, v: 13, e: 0, col: '#ffd27a' }, hoja: { r: 0, d: 17, cd: .36, e: 0, filo: [1.55, 1.2], refleja: 1, col: '#dfe8f7' }, baculo: { r: 0, d: 13, cd: .46, v: 9, e: 0, sigue: 3, tam: .2, col: '#c98aff' }, shuriken: { r: 0, d: 6, cd: .34, v: 13, e: 0, n: 2, ab: .16, perfora: 1, fo: 'giro', col: '#dfe8f7' },
+  clavos: { r: 0, d: 6, cd: .18, v: 14, e: 0, disp: .1, fo: 'flecha', col: '#ffb05a' }, jeringa: { r: 0, d: 8, cd: .36, v: 12, e: 0, veneno: 3, fo: 'flecha', col: '#7dff9a' },
+  revolver: { r: 1, d: 22, cd: .4, v: 16, e: 1, fuerte: .2, col: '#ffe0a0' }, subfusil: { r: 1, d: 8, cd: .1, v: 14, e: .5, disp: .17, col: '#ffd27a' }, escopeta: { r: 1, d: 9, cd: .72, v: 13, e: 2, n: 7, ab: .62, t: .5, empuja: 2, col: '#ffb05a' }, arco: { r: 1, d: 30, cd: .62, v: 17, e: 1, perfora: 3, fo: 'flecha', col: '#e8f0ff' },
+  martillo: { r: 1, d: 48, cd: .85, e: 0, filo: [1.7, 1.5], empuja: 4, onda: 1.6, col: '#ffd27a' }, fuego: { r: 2, d: 20, cd: .5, v: 10, e: 2, expl: 1.2, quema: 3, tam: .22, fo: 'orbe', col: '#ff8a2a' }, hielo: { r: 2, d: 15, cd: .36, v: 11, e: 1.5, hiela: 2, perfora: 1, fo: 'orbe', tam: .2, col: '#8fe8ff' }, tesla: { r: 2, d: 17, cd: .32, v: 15, e: 1.5, cadena: 3, col: '#8fdcff' },
+  llamas: { r: 2, d: 6, cd: .06, v: 9, e: .5, disp: .26, t: .45, perfora: 9, quema: 2, tam: .24, fo: 'llama', col: '#ff7a2a' }, laser: { r: 3, d: 19, cd: .2, e: 1, linea: 11, col: '#ff4a5e' }, cohete: { r: 3, d: 62, cd: .95, v: 9.5, e: 5, expl: 2.1, tam: .24, fo: 'cohete', col: '#ff6a3a' }, katana: { r: 3, d: 36, cd: .25, e: 0, filo: [1.95, 1.45], refleja: 1, fuerte: .15, col: '#ff5a74' },
+  riel: { r: 4, d: 125, cd: .85, e: 6, linea: 16, ancho: .5, col: '#5cf0ff' }, vacio: { r: 4, d: 88, cd: 1.25, v: 4.2, e: 8, expl: 2.6, atrae: 3.6, perfora: 99, t: 1.5, tam: .42, fo: 'vacio', col: '#a45aff' }
+};
+const RAREZA = ['#c8ccd8', '#6fd07a', '#5aa8ff', '#c07aff', '#ffae3a'];
+/* Héroes: vida y escudo de partida, arma propia y una habilidad con su espera en segundos */
+const HEROES = { explorador: { vida: 0, esc: 30, v: 1, arma: 'pistola', cd: 13, k: 'piso', n: 0 }, guardiana: { vida: 25, esc: 60, v: .92, arma: 'hoja', cd: 16, k: 'piso', n: 10 }, bruja: { vida: -15, esc: 25, v: 1, arma: 'baculo', cd: 12, k: 'piso', n: 20 }, sombra: { vida: -10, esc: 20, v: 1.14, arma: 'shuriken', cd: 10, k: 'jefes', n: 4 }, ingeniera: { vida: 0, esc: 35, v: 1, arma: 'clavos', cd: 15, k: 'oro', n: 900 }, medico: { vida: 15, esc: 25, v: .98, arma: 'jeringa', cd: 18, k: 'bajas', n: 400 } };
 const RELIQUIAS = ['corazon', 'punta', 'zapatos', 'tintero', 'iman', 'grapa', 'pan', 'hoja'];
 const MEJORAS = { vida: '#c8202f', filo: '#2536a8', balas: '#8a8a8f', tinta: '#7a3cc4' };
 const costoMejora = n => 25 + n * 14;

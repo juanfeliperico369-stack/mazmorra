@@ -1,6 +1,6 @@
 ---
 name: mazmorra-desarrollo
-description: Trabajar en Mazmorra Final (repositorio mazmorra), el roguelite dibujado a mano donde la mazmorra se sube. Úsala para agregar o corregir pisos, enemigos, jefes, cartas, mundos, textos, el editor, la barra, el guardado o las versiones de Android y computador. También sirve de guía para generar niveles con salida garantizada, dibujar a mano por código o hacer un bot que pruebe un juego.
+description: Trabajar en Mazmorra Final (repositorio mazmorra), el roguelite de acción en pixel art donde la mazmorra se sube. Úsala para agregar o corregir pisos, enemigos, jefes, cartas, mundos, textos, el editor, la barra, el guardado o las versiones de Android y computador. También sirve de guía para generar niveles con salida garantizada, hacer pixel art por código o hacer un bot que pruebe un juego.
 ---
 # Mazmorra Final
 
@@ -11,13 +11,15 @@ Los archivos de `src/` se pegan en el orden de `ORDEN` (`tools/build.mjs`) y com
 
 ## Recetas
 - **Enemigo:** entrada en `ENEMIGOS` (una cifra), su `ia` en `pasoEnemigo`, su figura en `FIG` con el mismo `id`, y la cifra en `en` del mundo.
-- **Carta:** `CARTAS` (costo, nivel, piso), su caso en `jugarCarta`, su dibujo `ca_<id>` en `iconos.js`, su clave en `00-claves.js` y su texto en los nueve idiomas.
+- **Carta:** `CARTAS` (costo, nivel, piso), su caso en `jugarCarta`, su dibujo `ca_<id>` en `FIG` (`pixel.js`), su clave en `00-claves.js` y su texto en los nueve idiomas.
 - **Casilla:** agrégala **al final** de `LETRAS`; cambiar el orden daña todos los códigos compartidos. Luego `SOLIDO`/`PASA_BFS`, `paso`, `pintar` y `pintaCas`.
 - **Mapa a mano:** una entrada en `MAPAS`, con un `S`, un `X` y filas del mismo largo. La prueba dice si tiene salida.
 - **Texto:** la clave en `CLAVES` y la cadena en la **misma posición** en los nueve archivos, separada con `|`.
 - **Dato guardado:** campo nuevo en `PARTIDA_NUEVA`; `sanear` lo completa en partidas viejas. Límites en `limpiarPartida`.
-- **Luz:** `docs/LUZ.md`. El color de la pintura no se cambia en `luz.js`; se cambia la luz. Una casilla con efecto propio va en `luzMapa` y en el sombreador `esc`.
-- **Figura:** función en `FIG`, espacio de −1 a 1, con `forma`, `trazo` y `punto`. El borde blanco sale solo.
+- **Luz:** `docs/LUZ.md`. Lo que brilla se pinta también en la capa `V.em` (`rec(…, true)` o color con `*`). Una casilla con efecto propio se marca en `luzMapa`.
+- **Figura:** `FIG.id = [ancho, alto, (q, pose) => …]` en `pixel.js`, a 16 puntos por casilla. Sombra y borde salen solos (`docs/ARTE.md`). Nada de trazo infantil.
+- **Arma:** `ARMAS` (sus propiedades están comentadas ahí), su dibujo en `FARMA` y su nombre `ar_<id>` en los nueve idiomas.
+- **Héroe:** `HEROES`, su dibujo en `GENTE`, su habilidad en `habilidad` y su texto `he_<id>`.
 
 ## Trampas conocidas
 - `J.cambio` se borra en cada paso. Quien corra varios pasos por cuadro debe copiarlo a `J.cambio2`, o los muros no se redibujan.
@@ -25,6 +27,9 @@ Los archivos de `src/` se pegan en el orden de `ORDEN` (`tools/build.mjs`) y com
 - `J.bolsa` es oro ya guardado que el portal puede gastar; al terminar se suma lo que quede.
 - El generador mide con llaves y botones, pero no con enemigos: un piso con salida puede ser injusto.
 - `idioma()` rellena con español lo que falte: un texto sin traducir no da error en pantalla. La prueba sí lo avisa.
+
+- `C` es una casilla dinámica: las rejas de una sala cerrada. No va en `LETRAS` ni en los códigos.
+- La letra Pixelify unía «fi» y se leía mal: con letras de píxeles, ligaduras apagadas.
 
 ## Comprobar
 `npm run construir && npm run prueba`. Si tocaste el generador, `npm run prueba:todo`. Si tocaste pantallas, `npm run prueba:navegador`.

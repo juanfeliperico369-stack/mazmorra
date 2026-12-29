@@ -16,9 +16,9 @@ Dibujó una casa torcida que mordía, un tiranosaurio, un cerebro malvado, carta
 
 Después lo llamaron a comer, y el cuaderno se quedó sin final.
 
-## Las hojas dobladas
+## Las criptas
 
-Tú despiertas en el fondo. El piso es de papel y los muros son de bolígrafo azul. No recuerdas cómo llegaste, pero la letra de la flecha te suena.
+Tú despiertas en el fondo. Hay huesos, piedra húmeda y antorchas que nadie encendió. En el muro, una flecha y una sola palabra: «Tú». No recuerdas cómo llegaste, pero la letra te suena.
 
 El caracol te estaba esperando. Se llama Despacio, y lo primero que hace es corregirte la idea:
 
@@ -28,9 +28,9 @@ Arriba de todo, dice, hay un diamante. Arriba de todo queda tu casa.
 
 La primera puerta la cuida una casa torcida que de niño te quitaba el sueño. Peleas con ella hasta que se dobla por sus propias líneas y te cabe en el bolsillo. Nunca estuvo embrujada. Estaba vacía, y eso daba miedo.
 
-## El horno de crayola
+## Las fraguas
 
-Las hojas se acaban y empieza la cera. Todo arde y nada se quema: son las rabias que nunca dijiste, pintadas con tanta fuerza que se partió la crayola. Preguntas si hay que apagarlas. Despacio lo piensa una hora entera.
+Se acaba la piedra fría y empieza la lava. Todo arde y nada se consume: son las rabias que nunca dijiste, forjadas al rojo vivo. Preguntas si hay que apagarlas. Despacio lo piensa una hora entera.
 
 —Hay que mirarlas.
 
@@ -38,15 +38,15 @@ Detrás del Monstruo de Fuego encuentras una piedra gris, cansada de arder. Le d
 
 ## El tablero negro
 
-Sigue un cartón negro con líneas rojas. Abajo dice GO; arriba, FIN. Las escaleras te suben y los toboganes te devuelven, y no hay quién tire el dado por ti. Te caes tantas veces que dejas de contarlas.
+Siguen losas negras con líneas rojas. Abajo dice GO; arriba, FIN. Las escaleras te suben y los toboganes te devuelven, y no hay quién tire el dado por ti. Te caes tantas veces que dejas de contarlas.
 
 —Caer no es volver al comienzo —dice Despacio—. Vuelves sabiendo dónde estaba el tobogán.
 
-El guardián tiene tres cabezas, y cada una quiere ir para un lado distinto. Así se ve una duda cuando por fin la dibujas.
+El guardián tiene tres cabezas, y cada una quiere ir para un lado distinto. Así se ve una duda cuando por fin la miras de frente.
 
-## La selva de marcador
+## La selva perdida
 
-El verde se salió de la línea y se volvió selva. Huele a marcador destapado y a tarde sin tareas. Al fondo algo pisa fuerte. Es el tiranosaurio, y tú lo hiciste enorme para que te cuidara. Se te había olvidado decírselo. Cuando se lo dices, baja la cabeza.
+La selva se tragó un templo, y el templo sigue respirando debajo. Huele a lluvia vieja. Al fondo algo pisa fuerte. Es el tiranosaurio, y tú lo hiciste enorme para que te cuidara. Se te había olvidado decírselo. Cuando se lo dices, baja la cabeza.
 
 ## La ciudad de noche
 
@@ -56,11 +56,11 @@ Alguien se mueve cada vez que tú te mueves, con tu misma prisa. Cuando le quita
 
 —Perdón por el afán —dice, y se sienta a descansar por primera vez.
 
-## El cielo de calco
+## Las ruinas del cielo
 
-El cielo es papel de calco, y lo de abajo se ve borroso y da ternura. Unas luces bajan, señalan, preguntan y se equivocan. No vienen a llevarse nada. Iban perdidos y vieron una luz prendida: la tuya. Desde esa distancia, te explican, todavía te ven con ocho años.
+Hay columnas rotas encima de las nubes, y lo de abajo se ve borroso y da ternura. Unas luces bajan, señalan, preguntan y se equivocan. No vienen a llevarse nada. Iban perdidos y vieron una luz prendida: la tuya. Desde esa distancia, te explican, todavía te ven con ocho años.
 
-## La biblioteca
+## La biblioteca prohibida
 
 Hay renglones hasta el horizonte. Aquí está todo lo que aprendiste y, en el sótano, todo lo que diste por sabido. Por eso el piso cede justo donde no tenías dudas.
 
@@ -68,13 +68,13 @@ El Cerebro Maligno repite una sola pregunta: «¿Y si nada valió la pena?». Bu
 
 ## La fiebre
 
-El papel trae ahora la cuadrícula de una historia clínica. Se oye un pitido lejos, al ritmo de tu pecho, y Despacio no hace chistes.
+Los muros son ahora de azulejo frío, con luz de hospital. Se oye un pitido lejos, al ritmo de tu pecho, y Despacio no hace chistes.
 
 Ya lo sospechabas. Hay una cama, una ventana y una mano que sostiene la tuya. Has vivido muchos años, y esta noche es la última. La mazmorra es lo que recuerdas mientras amanece.
 
 Al Virus lo enfrentas y no lo derrotas del todo. Hay cosas que se enfrentan así. Respiras mejor. La mano sigue ahí.
 
-## El borrador
+## El olvido
 
 Empiezan a faltar pedazos: un nombre, una calle, el final de una canción. Algo viene borrando detrás de ti. Le preguntas a Despacio si se puede llegar antes, saltarse lo que falta.
 
@@ -86,7 +86,7 @@ Entonces andas lo que falta. La Cosa Rara que te sale al paso está hecha de tod
 
 Los últimos pisos son de acuarela, todavía húmeda. Está guardada toda la luz que gastaste. Solo falta una cosa por enfrentar, y es la más vieja: lo que había antes del primer trazo. De niño le decías El Devorador. Se llama La Nada.
 
-La golpeas y no pasa nada, claro. Entonces prendes las luces, una por una, y haces lo que sabías hacer a los ocho años. La llenas de rayones azules, verdes y rojos. Queda hermosa.
+La golpeas y no pasa nada, claro. Entonces prendes las luces, una por una, hasta que hay una por cada piso que subiste. Queda hermosa.
 
 Arriba no hay trono ni tesoro. Hay una mesa de cocina, la luz de las cuatro de la tarde y un diamante de papel que recortaste hace toda una vida. Es tu casa. Siempre fue esta.
 

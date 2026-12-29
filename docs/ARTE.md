@@ -1,28 +1,30 @@
 # Mazmorra Final · Arte
 
-**Idea rectora:** todo se ve como si alguien de ocho años lo hubiera dibujado con mucho cuidado y alguien mayor lo hubiera iluminado con cariño. Tierno, nunca torpe.
+**Idea rectora:** pixel art oscuro y de acción, para jóvenes y adultos. La inspiración es Soul Knight y los calabozos clásicos; **el diseño es propio y no se copia nada**. De los dibujos de infancia del autor se toman los **mapas y las cartas**, no el trazo.
 
-- **Todo sale del código.** No hay imágenes ajenas ni archivos de arte. El único recurso externo es la letra Shantell Sans, con licencia libre OFL (`web/fuentes/OFL.txt`).
-- **El trazo:** línea que tiembla, doble pasada, extremos redondos. Tres versiones por figura que se alternan, como en la animación a mano.
-- **El color:** rayado de marcador en diagonal, casi nunca relleno plano. El blanco del papel se deja ver.
-- **El recorte:** cada figura lleva borde blanco, como una calcomanía recortada. Así se lee sobre cualquier fondo.
-- **La profundidad:** los muros se levantan hacia la cámara con perspectiva real, como un libro desplegable.
-- **La luz:** el dibujo se ilumina como papel de verdad, sin cambiarlo. Todo en `docs/LUZ.md`.
-- **Dos vistas:** cenital al jugar; panorámica por capas en la portada, los capítulos y el final.
-- **Un material por mundo:** papel, cera, cartón, marcador, tinta, calco, renglón, cuadrícula, borrador y acuarela. El material manda en la paleta, el fondo y la música.
+- **Todo sale del código** (`src/pixel.js`). No hay imágenes ajenas ni archivos de arte. Lo único externo son dos letras libres (OFL): Jersey 15 y Tiny5 (`web/fuentes/OFL.txt`).
+- **Medida:** 16 puntos por casilla. Personajes de 24 × 24; jefes de 44 a 64. Siempre se agranda en puntos enteros, sin suavizar.
+- **Sombreado:** cada pieza se sombrea sola en cinco tonos, con luz desde arriba a la izquierda. Las luces van a lo cálido y las sombras a lo violeta.
+- **Borde:** un punto oscuro alrededor. Dorado si es élite, verde si pelea por ti.
+- **Vista:** tres cuartos. Los muros tienen techo y cara; la gente pasa por detrás.
+- **Lo que brilla:** un color que empieza por `*` se ve igual en la oscuridad (ojos, lava, neón, balas).
+- **Balas enemigas:** siempre rojas con centro blanco. Ninguna del jugador es así.
+- **Interfaz:** paneles violeta casi negro, dorado para lo importante, letra de píxeles en títulos y botones, letra corriente en los textos largos.
 
-| Uso | Color |
-|---|---|
-| Bolígrafo | `#2536a8` |
-| Peligro y acción | `#c8202f` |
-| Confirmar | `#0f7a6b` |
-| Foco y aviso | `#f2c928` |
-| Papel | `#fbf8f0` |
-| Cartón | `#17171a` con líneas `#6b2430` |
+| Mundo | Suelo y muros | Luz |
+|---|---|---|
+| Las criptas | Losa con musgo, ladrillo | Antorcha |
+| Las fraguas | Basalto con lava | Brasa |
+| El tablero negro | Obsidiana con líneas rojas | Neón rojo |
+| La selva perdida | Templo cubierto de verde | Hongos |
+| La ciudad de noche | Placas de metal | Neón azul |
+| Las ruinas del cielo | Mármol y columnas | Sol y antorcha |
+| La biblioteca prohibida | Tablón y estantes | Vela |
+| La fiebre | Azulejo manchado | Tubo de hospital |
+| El olvido | Ceniza y huecos | Vela pálida |
+| El paraíso | Oro viejo y columnas | Sol |
 
-**Música:** una escala por mundo (`esc` en `datos.js`), tempo tranquilo; con enemigos cerca entra un bajo.
+**De las cartas y mapas del autor salieron:** nombre, costo y nivel de las cartas, el tablero negro con GO y FIN, los tres mapas y varios jefes. **Quedaron afuera** los personajes de marcas ajenas y una frase ofensiva.
 
-**De tus dibujos salieron:** las cartas (nombre, costo, nivel y color), el tablero negro con GO y FIN, los tres mapas, la casa torcida, el pato de dos cabezas, la leona y el corrupto. **Quedaron afuera** los personajes y trajes de marcas ajenas que había en las cartas, y una frase ofensiva: no se pueden publicar.
-
-**Para agregar una figura:** función en `FIG` (`dibujo.js`), en un espacio de −1 a 1, con `forma`, `trazo` y `punto`. El recorte blanco se pone solo.
+**Para agregar una figura:** en `FIG`, `id: [ancho, alto, (q, p) => …]`, con `q.r` (rectángulo), `q.e` (óvalo), `q.t` (polígono), `q.l` (línea) y `q.p` (punto). `p` es la pose, 0 o 1. Sombra y borde salen solos.
 **Sacar íconos y capturas:** `node tools/iconos.mjs` y `node tools/capturas.mjs`.
