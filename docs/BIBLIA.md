@@ -1,9 +1,9 @@
-# Mazmorra Final · Biblia del juego (1.0)
+# Mazmorra Final · Biblia del juego (2.0)
 
-**En una frase:** una mazmorra que se sube, dibujada en un cuaderno, donde cada mundo está hecho de un material y al final queda tu casa.
+**En una frase:** una mazmorra que se sube peleando sala por sala, y al final queda tu casa.
 
 ## El juego en un minuto
-Caminas con un dedo y atacas al acercarte. Saltar te vuelve intocable un instante. Cada pelea llena la **tinta**, y con tinta juegas **cartas**. Llegas al diamante y subes un piso. Lo que juntas lo gastas en el campamento. Al terminar, el cuaderno queda en tus manos.
+Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se abre cuando no queda nadie. Saltar te vuelve intocable un instante. Pelear devuelve **energía** (para las armas) y da **éter** (para las cartas). Llegas al diamante y subes un piso. Las armas que saques con vida se quedan en tu arsenal.
 
 ## Modos
 | Modo | Qué es |
@@ -15,27 +15,33 @@ Caminas con un dedo y atacas al acercarte. Saltar te vuelve intocable un instant
 | **La barra** | «Tú» sube solo en una tira pequeña y junta oro. En Chrome y Edge de computador flota sobre todo |
 
 ## Los diez mundos
-| Pisos | Mundo | Material | Trampas propias | Jefe |
-|---|---|---|---|---|
-| 1–10 | Las hojas dobladas | Papel y bolígrafo | Púas, cartón que se rompe | La Casa Torcida |
-| 11–20 | El horno de crayola | Cera | Púas que suben, torretas | El Monstruo de Fuego |
-| 21–30 | El tablero negro | Cartón | Escaleras y toboganes | El Tres Cabezas |
-| 31–40 | La selva de marcador | Marcador | Barro, mazos | El T‑Rex |
-| 41–50 | La ciudad de noche | Tinta y neón | Torretas, mazos | El Ninja Destructor |
-| 51–60 | El cielo de calco | Papel de calco | Hielo, huecos | Los Visitantes |
-| 61–70 | La biblioteca | Hoja de renglones | Pisos falsos | El Cerebro Maligno |
-| 71–80 | La fiebre | Cuadrícula clínica | Barro, torretas | El Virus |
-| 81–90 | El borrador | Papel borrado | Huecos, pisos falsos | La Cosa Rara |
-| 91–100 | El paraíso | Acuarela | De todo un poco | La Nada (solo se hiere con las luces prendidas) |
+| Pisos | Mundo | Trampas propias | Jefe |
+|---|---|---|---|
+| 1–10 | Las criptas | Púas, cajas que se rompen | La Casa Maldita |
+| 11–20 | Las fraguas | Púas que suben, torretas | El Monstruo de Fuego |
+| 21–30 | El tablero negro | Escaleras y torretas | El Tres Cabezas |
+| 31–40 | La selva perdida | Barro, mazos | El T‑Rex |
+| 41–50 | La ciudad de noche | Torretas, mazos | El Ninja Destructor |
+| 51–60 | Las ruinas del cielo | Hielo, huecos | Los Visitantes |
+| 61–70 | La biblioteca prohibida | Pisos falsos | El Cerebro Maligno |
+| 71–80 | La fiebre | Barro, torretas | El Virus |
+| 81–90 | El olvido | Huecos, pisos falsos | La Cosa Rara |
+| 91–100 | El paraíso | De todo un poco | La Nada (solo se hiere con las luces prendidas) |
 
 Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos pisos traen un giro: oscuridad, aviones, cofres que muerden o un borrador que te sigue.
 
 ## Sistemas
-- **Pelea:** cerca, golpe; lejos, balas (8 al empezar, y se recogen). El daño recibido da 0,7 s de respiro.
-- **Tinta:** hasta 700. Sube al herir, vencer y abrir cofres.
+- **Vida y escudo:** el daño gasta primero el escudo, que vuelve solo tras 3 segundos sin golpes. La vida no.
+- **Armas (20):** seis propias de cada héroe, que no gastan, y catorce por hallar, en cuatro rarezas. Se llevan dos. Salen de cofres, élites, salas y tienda. Hay fuego, hielo, veneno, rayos en cadena, explosiones y un agujero negro. Las de filo devuelven balas (hoja y katana).
+- **Energía:** empieza en 160 de máximo y sube con la mejora. Cada enemigo vencido devuelve 4; un élite, 14. Sin energía se pasa sola a la otra arma o al puño.
+- **Salas:** se cierran al entrar y se abren al limpiarlas. Desde el piso 5 puede llegar otra oleada. A los 75 segundos se abren igual: nadie queda encerrado.
+- **Élites:** desde el piso 6, con borde dorado: más vida, más daño y mejor botín.
+- **Tienda:** en algunos pisos, un mercader vende un arma, una poción y energía por oro.
+- **Héroes (6):** Explorador, Guardiana (piso 10), Bruja (piso 20), Sombra (4 jefes), Ingeniera (900 de oro) y Médico de la peste (400 enemigos). Cada quien con su vida, escudo, arma y habilidad.
+- **Éter:** hasta 700. Sube al herir, vencer y abrir cofres.
 - **Cartas (14):** hasta tres por piso, con el costo y el nivel de las cartas dibujadas por el autor. El portal cuesta 4 de oro.
 - **Reliquias (8):** solo una por pedestal. En «Sin final» se acumulan.
-- **Mejoras (4 × 20):** vida, filo, balas y tinta. Cuestan 25 + 14 por nivel, en oro.
+- **Mejoras (4 × 20):** vida, filo, energía y éter. Cuestan 25 + 14 por nivel, en oro.
 - **Diamantes por piso:** llegar, abrir todos los cofres y recibir 50 o menos de daño.
 - **Caer:** conservas la mitad del oro del intento.
 - **Adornos (41):** no dan ventaja. Todos se ganan jugando.
@@ -53,16 +59,16 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 Ataque automático, «camina por mí», tocar para caminar, zurdos, tamaño de botones y de texto, letra sencilla, contraste, menos movimiento, sin temblor, velocidad 50–100 %, daño 0–100 %, teclas a gusto, control, navegación de menús con teclado y control, avisos para lector de pantalla en los menús. *Falta:* la acción misma no se puede jugar con lector de pantalla.
 
 ## Secretos
-El cartón marrón se rompe a golpes. Cada mundo esconde dos notas. Los adornos «Patito», «Ficha del tablero» y «Lápiz» son guiños a los dibujos de la infancia del autor.
+Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Los adornos «Patito», «Gorra roja» y «Lápiz» son guiños a los dibujos de la infancia del autor.
 
 ## Por dentro
 | Archivo | Qué hace |
 |---|---|
 | `src/base.js` | Azar con semilla, guardado y saneamiento |
-| `src/datos.js` | Mundos, enemigos, jefes, cartas, adornos |
+| `src/datos.js` | Mundos, enemigos, jefes, cartas, armas, héroes, adornos |
 | `src/niveles.js` | Generador, salida garantizada, mapas del autor, códigos `MF1.` |
 | `src/juego.js` | La simulación a 60 pasos por segundo, sin pantalla, y el caminante |
-| `src/dibujo.js`, `iconos.js`, `vista.js` | Dibujo a mano por código y vista cenital con profundidad |
+| `src/pixel.js`, `vista.js` | Todo el pixel art por código y la vista de tres cuartos |
 | `src/sonido.js` | Música y efectos generados |
 | `src/controles.js`, `ui.js`, `editor.js`, `tira.js`, `principal.js` | Entradas, pantallas, editor, barra y bucle |
 | `src/luz.js` | Luz, sombras, materiales, cielo y revelado con WebGL2 (`LUZ.md`) |

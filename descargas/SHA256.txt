@@ -1,4 +1,4 @@
-ff837cc980daaffb9790fc6d3e286eabb123a7ec2da02c4142196892f6b005b4  MazmorraFinal-1.2.0-Linux.tar.gz
-96d6f1b0ee552c933830f3d5fdf0f31d58cb92725babfc3e928bf888d3a10d22  MazmorraFinal-1.2.0-Mac.zip
-3549ab086566d20ed828f59aee1842cc97e87bb35f16cfce89f8788009b3c92d  MazmorraFinal-1.2.0-Windows.zip
-9043dc6506eb47ef849d2870e35f7728372224c15cfee9859e8d94968ff72eb7  MazmorraFinal-1.2.0.apk
+e3dc5a06cc756b1e290d2fe195f7709e4bb6f7a61727a9d3a89fb8344b528baa  MazmorraFinal-2.0.0-Linux.tar.gz
+31badd84458c6e4e19df2e1569dc5ec3cc0117aaa752c9e0befb1f8444ed2e4c  MazmorraFinal-2.0.0-Mac.zip
+b2887c1fd4780c8ccc5f45dd142202f9ad4ca630b39867f07f98346e98d78870  MazmorraFinal-2.0.0-Windows.zip
+b2f58f1f0f462d8ccd025f53ec91226681c33cc95a2e2345ff047f61b569d302  MazmorraFinal-2.0.0.apk

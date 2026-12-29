@@ -1,40 +1,33 @@
-# Mazmorra Final · El cuaderno iluminado
+# Mazmorra Final · La luz
 
-**Regla de arte:** el dibujo a mano es la pintura y no se toca. La luz se le pone encima. Con luz neutra, cada color sale igual al que pintó el lápiz: entra por la inversa de la curva ACES y sale por ACES. Dentro de las sombras aparece rayado de esfero.
+**Regla:** `vista.js` pinta la escena en un lienzo pequeño (16 puntos por casilla) y aparte lo que brilla. `luz.js` (WebGL2, sin librerías) la ilumina punto por punto y después la agranda sin suavizar. Por eso el arte queda nítido y el trabajo es poco: se iluminan unos 100.000 puntos, no la pantalla entera.
 
-Todo está en `src/luz.js` (WebGL2, sin librerías). `pintar` dibuja solo las figuras en `#cv`; el piso, los muros, el aire y el cielo los hace la tarjeta gráfica.
-
-| Recurso pedido | Cómo quedó | Dónde |
-|---|---|---|
-| Ruido procedural | Una textura de 256 × 256 sin costura: nube, bolas, grano y crestas | `luzRuido` |
-| Mapas de normales | Fibra de papel, cera, cartón corrugado, acuarela… uno por mundo; más el surco de la tinta y el canto de cada figura | `mat`, `esc` |
-| Mapas de rugosidad y texturas PBR | La cera y la tinta brillan, el cartón no; brillo de microfacetas (GGX) y Fresnel | `mat`, `esc` |
-| Oclusión ambiental | Rincones y pie de los muros, según la distancia al muro | `esc` |
-| Cielo y paisaje HDRI, panorámico | Mapa de entorno propio de alto rango que ilumina y se refleja; fuera del mapa se ve el valle que va quedando abajo | `env`, `abismo` |
-| Sombras direccionales suaves | Sol y luna; más borrosas cuanto más lejos. También las figuras y la lámpara del héroe | `sombra`, `luz` |
-| Reflejos planares | Segunda toma volteada de las figuras en charcos, hielo y piso mojado | `uRef` |
-| Dispersión subsuperficial | El papel deja pasar luz a contraluz, en muros y figuras | `esc` |
-| Partículas | Polvo, brasas, hojas, lluvia, nieve, burbujas o pétalos según el mundo | `luzMotas` |
-| Luz volumétrica y niebla volumétrica | El aire se recorre punto por punto: le llega el sol o una lámpara, o está en sombra | `luz`, rayos en `pan` |
-| Día y noche | Cada mundo es un día: el piso 1 amanece y el 10 es de noche. En la portada, una vuelta dura 150 segundos | `luzDia` |
-| Desenfoque de movimiento | La cámara en las orillas y cada cosa rápida en su dirección | `fin` |
-| Etalonaje | Ganancia y tono de sombra por mundo | `ETALONAJE`, `TONOSOM` |
-| Geometría procedural | Los muros son volúmenes que salen de la cuadrícula; también en los mapas de los jugadores | `golpe` |
-| Dispersión atmosférica | Rayleigh y Mie simplificados, teñidos con el papel del mundo; lo lejano se funde con el aire | `aire` |
-| Nubes volumétricas | Siete capas con luz propia y borde a lápiz | `nubes` |
-| Cáustica | En charcos, sus orillas y el hielo | `caust` |
-| Luz de borde fresca (Fresnel) | Filo frío en el canto de las figuras | `esc` |
-| Resplandor emisivo | Balas, diamante, portales, explosiones y ciudad de noche | `em`, `fin` |
-| Mapeo de tonos ACES | Al final, con grano de papel | `aces` |
+| Recurso pedido | Cómo quedó en la 2.0 |
+|---|---|
+| Ruido procedural | Textura sin costura de 256 × 256 (`luzRuido`) y ruido de los suelos (`ruidoV`) |
+| Mapas de normales | El relieve sale del propio dibujo; la cara de cada muro mira al frente |
+| Rugosidad y PBR | Un material por mundo (`MATERIAL`), con brillo GGX |
+| Oclusión ambiental | Rincones y pie de los muros |
+| Sombras suaves | Cada luz contra los muros, más borrosas cuanto más lejos. Hasta 24 luces |
+| Reflejos | En agua, hielo y pisos pulidos: lo de arriba, volteado |
+| Dispersión subsuperficial | La luz se cuela hacia la sombra según el mundo (`MATERIAL`, tercer número) |
+| Partículas | Golpes, casquillos, brasas y el aire de cada mundo (`AIRE`) |
+| Luz y niebla volumétricas | Niebla baja que toma el color de cada luz; rayos en los mundos con cielo |
+| Día y noche | En los mundos con cielo; una vuelta dura cuatro minutos |
+| Desenfoque de movimiento | Solo en los bordes y al saltar |
+| Etalonaje y ACES | `ETALONAJE` por mundo y curva ACES al final |
+| Geometría procedural | Suelos, muros, torre y montañas salen de fórmulas |
+| Nubes | Sombras de nubes que pasan; nubes por capas en la portada |
+| Cáustica y Fresnel | En agua y hielo |
+| Resplandor emisivo | Lava, neón, balas, ojos y diamante |
+| Cielo, paisaje y dispersión atmosférica | Más sencillos que en la 1.2: cielo por tramas y montañas que se funden con el aire, en portada y capítulos |
 
 ## Rendimiento y respaldo
-- **Ajustes → Luz y sombras:** Automático, Todo, Suave o Solo el dibujo.
-- En Automático, si el equipo se demora, baja la resolución de la luz, después la apaga y por último usa el modo liviano.
-- Sin WebGL2, con alto contraste, en la tira o en equipos sin tarjeta gráfica queda el dibujo de siempre.
-- «Movimiento quieto» quita el desenfoque, las motas y la animación del aire.
-- **Sin medir en celulares reales.** Aquí solo hay un procesador que imita la tarjeta gráfica, y eso no sirve para saber los cuadros por segundo.
+- **Ajustes → Luz y sombras:** Automático, Todo, Suave o Básico.
+- Si el equipo se demora, en Automático bajan las luces y luego se pasa a la penumbra en 2D (`penumbra`), que usa las mismas luces sin sombras.
+- **Sin medir en celulares reales.** Aquí solo hay un procesador que imita la tarjeta gráfica.
 
 ## Reglas para no dañarlo
-- El peligro manda: los avisos rojos nunca bajan de cierta luz, ni de noche.
-- Una casilla nueva con efecto propio se agrega en `luzMapa` (tipo) y en `esc`.
+- El peligro manda: balas y avisos van en la capa que brilla (`rec(…, true)`).
+- Una casilla nueva con efecto propio se marca en `luzMapa`.
 - Prueba: `npm run prueba:navegador` abre los diez mundos con la luz completa.

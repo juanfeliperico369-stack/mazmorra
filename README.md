@@ -2,7 +2,7 @@
 
 # Mazmorra Final
 
-Una mazmorra que no se baja: se sube. Cien pisos dibujados a mano, diez mundos hechos de papel, crayola, cartón o acuarela, y un cuaderno para dibujar los tuyos.
+Una mazmorra que no se baja: se sube. Roguelite de acción en pixel art: cien pisos, diez mundos, seis héroes, veinte armas, catorce cartas, diez jefes y un cuaderno para dibujar tus propios mapas.
 
 Gratis en la web, sin internet, sin cuentas y sin recoger datos. En nueve idiomas.
 

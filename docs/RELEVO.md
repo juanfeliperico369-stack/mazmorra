@@ -3,11 +3,11 @@
 ## Prompt maestro
 *Cópialo entero en la IA que siga.*
 
-> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un roguelite dibujado a mano donde la mazmorra se sube. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
+> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un roguelite de acción en pixel art oscuro donde la mazmorra se sube. **No es un juego para niños:** la estética se inspira en Soul Knight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
 >
 > **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md` y sus notas finales.
 >
-> **Tres propósitos:** cada versión profesional y completa, nunca una demo; diseño original, inspirado y jamás copiado; un juego divertido, tranquilo, intuitivo y profundo.
+> **Tres propósitos:** cada versión profesional y completa, nunca una demo; diseño original, inspirado y jamás copiado; un juego divertido, intuitivo y profundo.
 >
 > **Cómo se trabaja**
 > - Preciso y quirúrgico. Poco chat, sin capturas que no hagan falta, sin gastar de más.
@@ -27,10 +27,10 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 1.2.0** (29‑dic‑2026): suma la luz completa (`src/luz.js`, `docs/LUZ.md`). La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
+**Versión 2.0.0** (29‑dic‑2026): estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
-- Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
+- Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 66, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
 - Todas las pantallas abren sin errores en Chromium, en cuatro tamaños (360 × 640 a 1280 × 720) y cuatro idiomas (es, en, ru, hi).
 - La APK compila y su firma verifica.
 
