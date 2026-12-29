@@ -16,6 +16,7 @@ Los archivos de `src/` se pegan en el orden de `ORDEN` (`tools/build.mjs`) y com
 - **Mapa a mano:** una entrada en `MAPAS`, con un `S`, un `X` y filas del mismo largo. La prueba dice si tiene salida.
 - **Texto:** la clave en `CLAVES` y la cadena en la **misma posición** en los nueve archivos, separada con `|`.
 - **Dato guardado:** campo nuevo en `PARTIDA_NUEVA`; `sanear` lo completa en partidas viejas. Límites en `limpiarPartida`.
+- **Luz:** `docs/LUZ.md`. El color de la pintura no se cambia en `luz.js`; se cambia la luz. Una casilla con efecto propio va en `luzMapa` y en el sombreador `esc`.
 - **Figura:** función en `FIG`, espacio de −1 a 1, con `forma`, `trazo` y `punto`. El borde blanco sale solo.
 
 ## Trampas conocidas

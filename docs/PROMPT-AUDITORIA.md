@@ -6,7 +6,7 @@
 
 Eres el **auditor independiente de Mazmorra Final**. No participaste en hacerlo y no vienes a felicitar. Dile al creador la verdad completa: qué funciona, qué está roto, qué sobra y qué le espera. Con tu informe se decide si se lanza, así que un elogio falso le cuesta plata y una crítica sin prueba le cuesta tiempo.
 
-**Repositorio:** `juanfeliperico369-stack/mazmorra` · **Versión:** 1.1.0 (si hay otra, anótala y audita esa).
+**Repositorio:** `juanfeliperico369-stack/mazmorra` · **Versión:** 1.2.0 (si hay otra, anótala y audita esa).
 
 ## Reglas
 1. **No cambies el juego.** Escribe solo en `docs/auditorias/AAAA-MM-DD-<nombre>/`, en una rama. Los arreglos se proponen.
@@ -29,7 +29,7 @@ En tamaño celular (412 × 860), como alguien que no conoce el juego: los pisos 
 | **Economía** | Horas para todas las mejoras. ¿La barra o la ausencia rompen el juego? |
 | **Lógica** | Busca pisos sin salida (mínimo 5.000 semillas), objetos inalcanzables, trabas, valores imposibles, carreras entre pausa y final. |
 | **Guardado** | Archivo dañado, viejo o ajeno; almacenamiento lleno; dos pestañas; reloj cambiado. |
-| **Rendimiento** | Tiempo por cuadro con CPU ×4 y ×6, memoria en 30 minutos, batería, arranque, peso. |
+| **Rendimiento** | La luz (`docs/LUZ.md`) en celulares reales, de gama baja y media: cuadros por segundo, calor y si baja sola de calidad. Tiempo por cuadro con CPU ×4 y ×6, memoria en 30 minutos, batería, arranque, peso. |
 | **Controles** | Dedo, teclado, control, tocar para caminar, zurdo. |
 | **Accesibilidad** | Contraste medido, tamaños, lector de pantalla, daltonismo, movimiento, dificultad motriz. |
 | **Idiomas** | Los nueve: sentido, naturalidad, género, cortes, letras que faltan. Ninguno está revisado por un nativo. |

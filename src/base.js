@@ -1,5 +1,5 @@
 /* Mazmorra Final · base: azar con semilla, utilidades y guardado. © OneZero · Infinite Tree */
-const VERSION = '1.1.0', CLAVE = 'mazmorrafinal.v1';
+const VERSION = '1.2.0', CLAVE = 'mazmorrafinal.v1';
 const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v, mezcla = (a, b, t) => a + (b - a) * t;
 function azar(s) { s = s >>> 0; const f = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   f.ent = (a, b) => a + Math.floor(f() * (b - a + 1)); f.de = l => l[Math.floor(f() * l.length)]; f.si = p => f() < p;
@@ -26,6 +26,7 @@ function limpiarPartida(x) { const p = sanear(PARTIDA_NUEVA(), x); p.piso = clam
   for (const k in p.lleva) if (!COSMETICOS[p.lleva[k]] || COSMETICOS[p.lleva[k]].tipo !== k) p.lleva[k] = k === 'sombrero' ? 's0' : k === 'capa' ? 'c0' : k === 'tinta' ? 't0' : 'k0';
   p.niveles = p.niveles.filter(n => n && typeof n.c === 'string').map(n => ({ n: String(n.n || '').slice(0, 40), c: n.c.slice(0, 6000), ok: !!n.ok })).slice(0, 60);
   p.inf.paginas = p.inf.paginas.filter(t => typeof t === 'string').map(t => t.slice(0, 900)).slice(0, 30);
+  if (!['auto', 'alta', 'media', 'bajo'].includes(p.op.calidad)) p.op.calidad = 'auto';
   for (const k in p.op.teclas) if (!/^\w{1,20}$/.test(p.op.teclas[k])) p.op.teclas[k] = PARTIDA_NUEVA().op.teclas[k];
   p.op.velocidad = clamp(p.op.velocidad, .5, 1); p.op.dano = clamp(p.op.dano, 0, 1); p.op.texto = clamp(p.op.texto, .85, 1.5); p.op.botones = clamp(p.op.botones, .8, 1.5); p.op.musica = clamp(p.op.musica, 0, 1); p.op.efectos = clamp(p.op.efectos, 0, 1); return p; }
 function cargar() { try { const t = localStorage.getItem(CLAVE); if (t) P = limpiarPartida(JSON.parse(t)); } catch (e) { P = PARTIDA_NUEVA(); } }

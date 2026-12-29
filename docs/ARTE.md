@@ -7,6 +7,7 @@
 - **El color:** rayado de marcador en diagonal, casi nunca relleno plano. El blanco del papel se deja ver.
 - **El recorte:** cada figura lleva borde blanco, como una calcomanía recortada. Así se lee sobre cualquier fondo.
 - **La profundidad:** los muros se levantan hacia la cámara con perspectiva real, como un libro desplegable.
+- **La luz:** el dibujo se ilumina como papel de verdad, sin cambiarlo. Todo en `docs/LUZ.md`.
 - **Dos vistas:** cenital al jugar; panorámica por capas en la portada, los capítulos y el final.
 - **Un material por mundo:** papel, cera, cartón, marcador, tinta, calco, renglón, cuadrícula, borrador y acuarela. El material manda en la paleta, el fondo y la música.
 

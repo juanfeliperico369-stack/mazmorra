@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), a = Object.fromEntries(process.argv.slice(2).map(x => x.replace(/^--/, '').split('='))), canal = a.canal || 'web'; if (!['web', 'pago', 'play', 'escritorio'].includes(canal)) throw Error('Canal desconocido: ' + canal);
 const lee = f => fs.readFileSync(path.join(R, f), 'utf8'), b64 = f => fs.readFileSync(path.join(R, f)).toString('base64');
-export const ORDEN = ['base', 'datos', 'textos/00-claves', ...['es', 'en', 'pt', 'fr', 'it', 'ru', 'ja', 'zh', 'hi'].map(l => 'textos/' + l), 'niveles', 'juego', 'dibujo', 'iconos', 'vista', 'sonido', 'controles', 'ui', 'editor', 'foto', 'tira', 'principal'];
+export const ORDEN = ['base', 'datos', 'textos/00-claves', ...['es', 'en', 'pt', 'fr', 'it', 'ru', 'ja', 'zh', 'hi'].map(l => 'textos/' + l), 'niveles', 'juego', 'dibujo', 'iconos', 'luz', 'vista', 'sonido', 'controles', 'ui', 'editor', 'foto', 'tira', 'principal'];
 const RANGO = { latin: 'U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2191,U+2212', cyrillic: 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116' };
 const fuentes = Object.keys(RANGO).flatMap(s => [400, 800].map(p => `@font-face{font-family:Mazmorra;font-weight:${p};font-display:block;src:url(data:font/woff2;base64,${b64(`web/fuentes/shantell-sans-${s}-${p}-normal.woff2`)}) format("woff2");unicode-range:${RANGO[s]}}`)).join('');
 const js = `(()=>{'use strict';const CANAL=${JSON.stringify(canal)},DONAR=${JSON.stringify(process.env.MAZMORRA_DONAR || '')};\n` + ORDEN.map(f => lee(`src/${f}.js`)).join('\n') + '\n})();'; new Function(js); // sintaxis
