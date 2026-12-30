@@ -7,6 +7,7 @@
 | **El valle** | La luz y el color: prados, árboles floridos, nubes |
 | **La Mazmorra** | La penumbra: piedra gris con un tinte del mundo, y focos de luz que guían |
 | **Las pantallas** | Marco de pizarra oscura, piezas de nácar que se tocan, un hilo de oro que une |
+| **El color que vuelve** | Cada región del valle empieza gris. Recupera la mitad del color al terminar los diez pisos de su mundo y la otra mitad al vencer a su guardián. El pueblo siempre tiene color |
 | **Las grietas** | Lo más oscuro, para que las balas se lean |
 
 - **Todo sale del código** (`src/pixel.js`). No hay imágenes ajenas ni archivos de arte. Lo único externo es una letra libre (OFL): Philosopher (`web/fuentes/OFL.txt`).

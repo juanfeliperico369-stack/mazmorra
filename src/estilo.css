@@ -75,3 +75,5 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-actio
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (min-width:700px){.fotog{flex-direction:row;gap:16px}.fotoc{width:min(48%,440px);overflow:auto}.piefoto{margin-top:0}.prefoto{width:130px}.fotog .foto{min-height:180px}.fotoc>.b{position:sticky;bottom:0}.vit{width:240px}}
 .capa{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;display:block}
+@media (min-width:800px) and (max-width:1699px){.jefeb,.puntaje~.jefeb{top:max(8px,var(--sa),env(safe-area-inset-top));width:min(calc(100vw - 560px),520px)}.puntaje{top:calc(max(8px,var(--sa),env(safe-area-inset-top)) + 58px)}}
+@media (max-height:700px) and (min-aspect-ratio:1/1){#aviso.enj{top:96px;bottom:auto}}
