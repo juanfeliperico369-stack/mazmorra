@@ -7,8 +7,8 @@ Solo mecánicas y lecciones; ningún material ajeno entró al proyecto. Leído e
 
 | Juego | Qué hace bien | Cómo quedó aquí |
 |---|---|---|
-| Marvel Future Fight | Escuadra de tres y [cambio en plena pelea](https://techraptor.net/content/marvel-future-fight-review-make-super-team), con niveles por persona | Historia y Libre: tres retratos, relevo que empuja, dos habilidades y definitiva (`accion.js`) |
-| Soul Knight | [Salas que se cierran](https://soul-knight.fandom.com/wiki/Game_Mechanics), escudo que vuelve, energía | Las salas y el modo Arcade, en píxel compacto |
+| Marvel Future Fight | Escuadra de tres y [cambio en plena pelea](https://techraptor.net/content/marvel-future-fight-review-make-super-team), con niveles por persona | El valle y los pisos: tres retratos, relevo que empuja, dos habilidades y definitiva (`accion.js`) |
+| Soul Knight | [Salas que se cierran](https://soul-knight.fandom.com/wiki/Game_Mechanics), escudo que vuelve, energía | Las salas y las grietas, en píxel compacto |
 | League of Legends | [Claridad](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/): la silueta se reconoce antes que el detalle | Cada persona tiene silueta, color y gesto propios; cuatro acciones con espera visible |
 | Zelda: Breath of the Wild | [Triángulos](https://gmtk.substack.com/p/how-nintendo-solved-zeldas-open-world) que tapan y prometen algo detrás | El valle: 30 zonas con bosques y muros que esconden fogatas, cofres y guardianes |
 | Dark Souls | [Hogueras](https://www.gamedeveloper.com/design/9-things-we-can-learn-about-game-design-from-dark-souls): descansar tiene consecuencias | Fogatas que curan y reviven a las criaturas; al caer, vuelves a la última |

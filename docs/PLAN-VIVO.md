@@ -23,9 +23,9 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 |---|---|---|
 | Personajes ilustrados con caras reales, y de ahí el píxel, el 3D y el vectorial (30‑dic) | Completado; falta tu opinión | `ARTE.md`, Ajustes → Dibujo |
 | Personajes a escala y con articulaciones (30‑dic) | Completado | `src/cuerpo.js` |
-| Dos formas: RPG de acción y lluvia de balas roguelike (30‑dic) | Completado | Historia y Libre · Arcade |
+| Dos formas: RPG de acción y lluvia de balas roguelike (30‑dic) | Completado | Los pisos y el valle · las grietas |
 | Historia madura y seria (30‑dic) | Completado | `HISTORIA.md`, nueve idiomas |
-| Tres modos: Arcade, Historia y Libre con mundo abierto (30‑dic) | Completado | Portada |
+| Nada de modos separados: todo junto en una historia libre (30‑dic; reemplaza los tres modos) | Completado; falta tu opinión | `BIBLIA.md`, «Un solo juego» |
 | Puente entre tus universos, sin que ninguno dependa de otro (30‑dic) | Completado aquí; falta poner los ecos en los otros juegos | `PUENTE.md` |
 | Huevos de pascua («water eggs») (30‑dic) | Completado; dime si era el nombre de otro proyecto | Nueve ecos |
 | Multiformato de pantallas y dispositivos (30‑dic) | Completado en 12 formatos simulados; falta en aparatos reales | `BIBLIA.md`, `pruebas/formatos.mjs` |
@@ -33,7 +33,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Que no parezca de niños: estética inspirada en Soul Knight, con diseño propio (29‑dic) | Completado; falta tu opinión | `ARTE.md` |
 | Tomar de tus dibujos los mapas y las cartas, no el trazo (29‑dic) | Completado | Pisos 4, 8 y 14, tablero y 14 cartas |
 | Un juego más completo (29‑dic) | Completado | 20 armas, 6 personas, escudo, energía, salas que se cierran, oleadas, élites, tienda y minimapa |
-| Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, modos Historia y Arcade |
+| Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, las puertas y las grietas |
 | Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `pixel.js` |
 | Estilo que cambia en cada mundo | Completado | Diez lugares con suelo, muros y luz propios |
 | Editor para crear y compartir | Completado | Tu cuaderno, por código o enlace |

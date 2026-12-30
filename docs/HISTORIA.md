@@ -98,6 +98,6 @@ La última noche, Prudencia, la mamá de Teo, puso seis platos. Él no fue capaz
 - **La decisión** (decir o callar, pisos 5, 15, 25, 35 y 45) cambia la respuesta de cada quien y una línea del final. No da ventaja ni cierra pisos.
 - **«Paraíso» y «hogar»:** no son de ninguna religión. Son el camino.
 - **Los guardianes no son malos:** cada uno era un miedo, un cuidado o un pendiente. Sus nombres vienen de los dibujos de infancia del autor; en la historia, la Mazmorra también fue dibujada por una niña de ocho años, Elena.
-- **Cómo se hila con el modo Libre:** ocurre en 1994, antes del final. Los cinco caminan con él y nadie más los ve.
+- **Cómo se hila en el juego:** todo ocurre en el mismo lugar. Isidro vuelve al valle tal como estaba en 1994, y las diez puertas de la montaña dan a la Mazmorra. Los cinco caminan con él y nadie más los ve. El porqué solo se entiende al final.
 - **El puente con las otras historias:** `docs/PUENTE.md`. Si se quitan los nueve ecos, aquí no falta nada.
 - **Dónde está el texto:** `src/textos/`, claves `m0a`…`m92`, `d0v`…, `fin1`…, `lib1`, `ve0a`… y `eco0`…; quién habla y con qué gesto, en `HABLA` (`src/modos.js`).

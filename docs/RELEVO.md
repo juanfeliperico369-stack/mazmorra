@@ -5,7 +5,7 @@
 ## Prompt maestro
 *Cópialo entero en la IA que siga.*
 
-> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un juego de acción con tres modos (Historia, Arcade y Libre) donde la mazmorra se sube. **No es un juego para niños:** la historia es madura y seria, y los personajes tienen caras reales y cuerpos articulados a escala; la inspiración es Soul Knight y Marvel Future Fight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
+> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un juego de acción donde la mazmorra se sube. **No hay modos separados** (el autor, 30‑dic): la historia y la lluvia de balas viven dentro del mundo abierto. **No es un juego para niños:** la historia es madura y seria, y los personajes tienen caras reales y cuerpos articulados a escala; la inspiración es Soul Knight y Marvel Future Fight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
 >
 > **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md`, con sus notas finales, y `docs/PUENTE.md`.
 >
@@ -29,16 +29,16 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 3.0.0** (30‑dic‑2026): tres modos, escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
+**Versión 3.1.0** (30‑dic‑2026): todo en un solo juego; el valle lleva a diez puertas (la historia) y a las grietas (balas). **La 3.0.0:** escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
 - Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 66, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
-- Las 30 zonas del valle, de día y de noche, tienen los pasos abiertos y todo a mano. Los diez jefes y el arcade corren sin errores con jugadas automáticas.
+- Las 30 zonas del valle, de día y de noche, tienen los pasos abiertos y todo a mano. La flecha llega siempre a la siguiente puerta. Los jefes y las grietas corren sin errores con jugadas automáticas.
 - Todas las pantallas abren sin errores en Chromium, en cuatro tamaños (360 × 640 a 1280 × 720) y cuatro idiomas (es, en, ru, hi).
 - La APK compila y su firma verifica.
 
 **No comprobado**
-- **Nadie ha jugado los 100 pisos, el valle ni el arcade a mano.** El caminante mide la dificultad con una sola persona y sin niveles: con la escuadra completa la Historia será más fácil. Ajustar jugando.
+- **Nadie ha jugado los 100 pisos, el valle ni las grietas a mano.** El caminante mide la dificultad con una sola persona y sin niveles: con la escuadra completa los pisos serán más fáciles. Ajustar jugando.
 - **Nadie ha oído la música ni los efectos.**
 - No se ha instalado la APK en un celular ni abierto el juego en un iPhone. El programa de Mac no se ha abierto: la máquina de GitHub no arrancó. Windows y Linux sí abrieron.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.

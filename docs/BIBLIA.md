@@ -1,16 +1,17 @@
-# Mazmorra Final · Biblia del juego (3.0)
+# Mazmorra Final · Biblia del juego (3.1)
 
 **En una frase:** el único que volvió de una expedición sube la mazmorra donde dejó a cinco personas, para decir por fin la verdad.
 
 ## El juego en un minuto
 Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se abre cuando no queda nadie. Saltar te vuelve intocable un instante. Con el retrato de otra persona de tu escuadra, la cambias en plena pelea. Pelear devuelve **energía** (para las armas) y da **éter** (para las cartas). Llegas al diamante y subes un piso. Las armas que saques con vida se quedan en tu arsenal.
 
-## Modos
-| Modo | Qué es |
+## Un solo juego
+No hay modos en la portada: **Jugar** lleva al valle, y todo pasa ahí, con la misma escuadra, el mismo oro y el mismo guardado.
+| Parte | Qué es |
 |---|---|
-| **Historia** | Cien pisos, diez mundos, diez jefes, cinco decisiones y un final. *RPG de acción:* escuadra de tres, niveles y personajes a escala |
-| **Arcade** | *Lluvia de balas en píxel:* una vida, puntaje y combo. Tres formas: sin final, la subida de hoy (igual para todos) y diez jefes seguidos. Solo la luz del pecho recibe daño; rozar una bala suma |
-| **Libre** | El valle: 30 zonas abiertas, día y noche, diez guardianes, once fogatas para descansar y viajar, cinco familias que buscan un objeto y encargos sin fin |
+| **El valle** | Mundo abierto de 30 zonas con día y noche. Pueblo, diez guardianes, once fogatas, cinco familias que buscan un objeto y encargos sin fin. Su dificultad sigue lo que has subido |
+| **Las diez puertas** | La historia. Cada mundo de diez pisos se sube por su puerta, junto a la fogata de su clima. Una flecha y el mapa (`∩`) llevan a la siguiente. Al vencer al jefe se vuelve al valle. *RPG de acción:* escuadra de tres y niveles |
+| **Las grietas** | *Lluvia de balas:* una vida, puntaje y combo. El quinto piso de cada mundo es una, justo después de que alguien habla. En el valle hay tres más (`✦`): la subida de hoy (pueblo), sin final y diez jefes. Dan oro y experiencia a tu gente |
 | **Tu cuaderno** | Editor de mapas con 40 casillas. Para compartir hay que terminarlo una vez |
 | **La barra** | «Tú» sube solo en una tira pequeña y junta oro. En Chrome y Edge de computador flota sobre todo |
 
@@ -31,7 +32,7 @@ Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se ab
 Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos pisos traen un giro: oscuridad, aviones, cofres que muerden o un borrador que te sigue.
 
 ## Sistemas
-- **Escuadra:** hasta tres personas en Historia y Libre. El relevo entra empujando y espera 3 segundos. Si alguien cae, entra quien siga en pie.
+- **Escuadra:** hasta tres personas en el valle y en los pisos (en las grietas va una sola). El relevo entra empujando y espera 3 segundos. Si alguien cae, entra quien siga en pie.
 - **Niveles (1 a 60) por persona:** más vida y daño. En el 4 llega la segunda habilidad; en el 8, la definitiva, que se carga peleando.
 - **Decisiones:** en los pisos 5, 15, 25, 35 y 45 le dices la verdad a alguien, o callas. Cambia su respuesta y una línea del final; nunca da ventaja.
 - **Ecos (9):** objetos de las otras historias del autor. No se explican ni dan nada (`PUENTE.md`).
@@ -79,7 +80,7 @@ Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Cada eco e
 | `src/accion.js` | Escuadra, niveles, habilidades, combo y puntaje |
 | `src/mundo.js` | El valle, sus zonas y los ecos |
 | `src/retrato.js`, `cuerpo.js` | Rostros y cuerpos articulados: ilustración, píxel, vectorial y 3D |
-| `src/modos.js` | Escenas, arcade, valle y sus pantallas |
+| `src/modos.js` | Escenas, valle, puertas, grietas y sus pantallas |
 | `src/pixel.js`, `vista.js` | Todo el pixel art por código y la vista de tres cuartos |
 | `src/sonido.js` | Música y efectos generados |
 | `src/controles.js`, `ui.js`, `editor.js`, `tira.js`, `principal.js` | Entradas, pantallas, editor, barra y bucle |

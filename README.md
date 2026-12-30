@@ -2,7 +2,7 @@
 
 # Mazmorra Final
 
-Una mazmorra que no se baja: se sube. Tres modos: Historia (RPG de acción con escuadra de tres), Arcade (lluvia de balas) y Libre (mundo abierto). Cien pisos, diez mundos, seis personas, veinte armas, catorce cartas, diez jefes y un cuaderno para dibujar tus propios mapas.
+Una mazmorra que no se baja: se sube. Un solo juego: un valle abierto con la historia adentro (RPG de acción con escuadra de tres) y grietas de lluvia de balas. Cien pisos, diez mundos, seis personas, veinte armas, catorce cartas, diez jefes y un cuaderno para dibujar tus propios mapas.
 
 Gratis en la web, sin internet, sin cuentas y sin recoger datos. En nueve idiomas.
 
