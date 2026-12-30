@@ -49,4 +49,4 @@ Firmar un aviso falso tiene consecuencias. Úsalo solo si estás seguro.
 > [Nombre, documento, contacto]
 
 ## Lo de otros que va adentro
-Letra Jersey 15 y Tiny5 (SIL OFL 1.1); en computador, `go-webview2` (MIT) y `purego` (Apache 2.0), `go-winloader` (ISC) y `golang.org/x/sys` (BSD). Nada más.
+Letra Philosopher (SIL OFL 1.1); en computador, `go-webview2` (MIT) y `purego` (Apache 2.0), `go-winloader` (ISC) y `golang.org/x/sys` (BSD). Nada más.

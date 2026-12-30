@@ -5,7 +5,7 @@
 ## Prompt maestro
 *Cópialo entero en la IA que siga.*
 
-> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un juego de acción donde la mazmorra se sube. **No hay modos separados** (el autor, 30‑dic): la historia y la lluvia de balas viven dentro del mundo abierto. **No es un juego para niños:** la historia es madura y seria, y los personajes tienen caras reales y cuerpos articulados a escala; la inspiración es Soul Knight y Marvel Future Fight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
+> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un juego de acción donde la mazmorra se sube. **No hay modos separados** (el autor, 30‑dic): la historia y la lluvia de balas viven dentro del mundo abierto. **No es un juego para niños:** la historia es madura y seria, y los personajes tienen caras reales y cuerpos articulados a escala; el estilo es claroscuro de fantasía (`docs/ARTE.md`), con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
 >
 > **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md`, con sus notas finales, y `docs/PUENTE.md`.
 >
@@ -29,7 +29,7 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 3.1.0** (30‑dic‑2026): todo en un solo juego; el valle lleva a diez puertas (la historia) y a las grietas (balas). **La 3.0.0:** escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
+**Versión 4.0.0** (30‑dic‑2026): interfaces y arte rehechos en claroscuro de fantasía: luz y color en el valle, penumbra gris en la Mazmorra, marcos oscuros con piezas claras (`docs/ARTE.md`). Música más serena. **La 3.1.0:** todo en un solo juego; el valle lleva a diez puertas (la historia) y a las grietas (balas). **La 3.0.0:** escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
 - Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 66, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).

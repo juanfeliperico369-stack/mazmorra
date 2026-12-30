@@ -30,7 +30,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#17171a"));
+        web.setBackgroundColor(Color.parseColor("#2b2e46"));
         // El juego no es una página: sin rebote, sin barras de desplazamiento ni menú de «copiar» (salvo donde se escribe)
         web.setOverScrollMode(View.OVER_SCROLL_NEVER);
         web.setVerticalScrollBarEnabled(false);
@@ -38,7 +38,7 @@ public class MainActivity extends Activity {
         web.setHapticFeedbackEnabled(false);
         web.setOnLongClickListener(v -> web.getHitTestResult().getType() != WebView.HitTestResult.EDIT_TEXT_TYPE);
         raiz = new FrameLayout(this);
-        raiz.setBackgroundColor(Color.parseColor("#17171a"));
+        raiz.setBackgroundColor(Color.parseColor("#2b2e46"));
         raiz.addView(web, new FrameLayout.LayoutParams(-1, -1));
         if (Build.VERSION.SDK_INT >= 28) {
             WindowManager.LayoutParams lp = getWindow().getAttributes();

@@ -15,7 +15,7 @@ videos y capturas del juego citando su nombre.
 MAPAS DE LOS JUGADORES: cada mapa hecho en el editor es de quien lo hizo. Al compartir su código permite que otras
 personas lo jueguen dentro del juego.
 
-COMPONENTES DE TERCEROS, con sus propias licencias: letra Jersey 15 y Tiny5 (SIL OFL 1.1, ver web/fuentes/OFL.txt);
+COMPONENTES DE TERCEROS, con sus propias licencias: letra Philosopher (SIL OFL 1.1, ver web/fuentes/OFL.txt);
 en computador, go-webview2 (MIT), go-winloader (ISC), purego (Apache 2.0) y golang.org/x/sys (BSD).
 
 EL JUEGO SE ENTREGA "TAL CUAL", SIN GARANTÍAS, HASTA DONDE LA LEY LO PERMITA.

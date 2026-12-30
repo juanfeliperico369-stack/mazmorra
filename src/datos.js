@@ -1,15 +1,15 @@
 /* Datos del juego. Los costos y niveles de las cartas son los de las cartas dibujadas a mano por el autor. */
 const MUNDOS = [ /* papel: suelo · muro · lado: sombra · tinta: letra · marc: acento · en: criaturas · tr: trampas · esc: escala de la música */
-  { id: 'hojas', papel: '#4c5269', tinta: '#dfe6f7', muro: '#6a7190', lado: '#2a2d3f', marc: '#7fa8e0', en: '1112', tr: '!^c', esc: [0, 2, 3, 7, 8] },
-  { id: 'crayola', papel: '#43333a', tinta: '#ffd9c0', muro: '#8a4a34', lado: '#2c1c20', marc: '#ff7a3a', en: '11324', tr: '^^t!', esc: [0, 1, 5, 7, 8] },
-  { id: 'carton', papel: '#1f1c28', tinta: '#ffd6dc', muro: '#443c52', lado: '#0e0c14', marc: '#ff3a55', en: '11345', tr: '^st!', esc: [0, 1, 3, 7, 10] },
-  { id: 'selva', papel: '#424f38', tinta: '#e6f7d2', muro: '#5a6b4c', lado: '#232c20', marc: '#8ccf4a', en: '224411', tr: '~~^m', esc: [0, 3, 5, 7, 10] },
-  { id: 'ciudad', papel: '#2e3350', tinta: '#d2e8ff', muro: '#414a72', lado: '#171a2e', marc: '#36d6ff', en: '77301', tr: 't^m', esc: [0, 3, 5, 6, 10] },
-  { id: 'cielo', papel: '#8496b4', tinta: '#ffffff', muro: '#b4c0d8', lado: '#46536e', marc: '#f0c860', en: '88316', tr: 'iiO^', esc: [0, 2, 4, 7, 9] },
-  { id: 'biblioteca', papel: '#664836', tinta: '#ffe9c4', muro: '#70492f', lado: '#2c1c16', marc: '#d9a441', en: '633071', tr: 'fft!', esc: [0, 2, 3, 7, 8] },
-  { id: 'fiebre', papel: '#54706e', tinta: '#e8fff8', muro: '#93b0aa', lado: '#2c3e3e', marc: '#e0506a', en: '99932', tr: '~t^!', esc: [0, 1, 3, 6, 8] },
-  { id: 'borrador', papel: '#77717f', tinta: '#fff2fa', muro: '#908998', lado: '#3a3542', marc: '#d880b0', en: '666170', tr: 'fOf^', esc: [0, 2, 3, 6, 10] },
-  { id: 'paraiso', papel: '#a68249', tinta: '#fffbe6', muro: '#cfa656', lado: '#5a431f', marc: '#ffd76a', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 11] }
+  { id: 'hojas', papel: '#818375', tinta: '#fff8ea', muro: '#9d988a', lado: '#40413b', marc: '#79c06a', en: '1112', tr: '!^c', esc: [0, 2, 4, 7, 9] },
+  { id: 'crayola', papel: '#836a5f', tinta: '#fff8ea', muro: '#9a8274', lado: '#413530', marc: '#ff9440', en: '11324', tr: '^^t!', esc: [0, 2, 3, 7, 9] },
+  { id: 'carton', papel: '#5c5477', tinta: '#fff8ea', muro: '#807693', lado: '#2e2a3a', marc: '#ffd67a', en: '11345', tr: '^st!', esc: [0, 3, 5, 7, 10] },
+  { id: 'selva', papel: '#777c65', tinta: '#fff8ea', muro: '#7f8e7b', lado: '#3c3e33', marc: '#d8f08a', en: '224411', tr: '~~^m', esc: [0, 2, 4, 7, 11] },
+  { id: 'ciudad', papel: '#536780', tinta: '#fff8ea', muro: '#788a9a', lado: '#2a333f', marc: '#a6f6ff', en: '77301', tr: 't^m', esc: [0, 2, 5, 7, 10] },
+  { id: 'cielo', papel: '#8e959d', tinta: '#fff8ea', muro: '#afaeb2', lado: '#474a4e', marc: '#f2c864', en: '88316', tr: 'iiO^', esc: [0, 2, 4, 6, 9] },
+  { id: 'biblioteca', papel: '#84715d', tinta: '#fff8ea', muro: '#816a5b', lado: '#413930', marc: '#ffd27a', en: '633071', tr: 'fft!', esc: [0, 2, 3, 7, 10] },
+  { id: 'fiebre', papel: '#788d89', tinta: '#fff8ea', muro: '#a2aca9', lado: '#3d4644', marc: '#f59ab4', en: '99932', tr: '~t^!', esc: [0, 2, 5, 7, 9] },
+  { id: 'borrador', papel: '#867f90', tinta: '#fff8ea', muro: '#a19da7', lado: '#434047', marc: '#f2a6d2', en: '666170', tr: 'fOf^', esc: [0, 2, 3, 7, 8] },
+  { id: 'paraiso', papel: '#95896e', tinta: '#fff8ea', muro: '#afa690', lado: '#4a4538', marc: '#ffd76a', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 11] }
 ];
 const ENEMIGOS = {
   1: { id: 'garabato', hp: 18, v: 2.3, d: 8, r: .33, ia: 'sigue' }, 2: { id: 'babosa', hp: 46, v: 1.15, d: 12, r: .45, ia: 'sigue' },
