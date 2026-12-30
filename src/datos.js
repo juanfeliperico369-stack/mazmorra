@@ -9,7 +9,10 @@ const MUNDOS = [ /* papel: suelo · muro · lado: sombra · tinta: letra · marc
   { id: 'biblioteca', papel: '#84715d', tinta: '#fff8ea', muro: '#816a5b', lado: '#413930', marc: '#ffd27a', en: '633071', tr: 'fft!', esc: [0, 2, 3, 7, 10] },
   { id: 'fiebre', papel: '#788d89', tinta: '#fff8ea', muro: '#a2aca9', lado: '#3d4644', marc: '#f59ab4', en: '99932', tr: '~t^!', esc: [0, 2, 5, 7, 9] },
   { id: 'borrador', papel: '#867f90', tinta: '#fff8ea', muro: '#a19da7', lado: '#434047', marc: '#f2a6d2', en: '666170', tr: 'fOf^', esc: [0, 2, 3, 7, 8] },
-  { id: 'paraiso', papel: '#95896e', tinta: '#fff8ea', muro: '#afa690', lado: '#4a4538', marc: '#ffd76a', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 11] }
+  { id: 'paraiso', papel: '#95896e', tinta: '#fff8ea', muro: '#afa690', lado: '#4a4538', marc: '#ffd76a', en: '3456789', tr: '^tfims~', esc: [0, 4, 7, 9, 11] },
+  /* dos climas que solo existen en el valle: no tienen torre ni guardián */
+  { id: 'paramo', papel: '#7f8a8c', tinta: '#fff8ea', muro: '#8f989c', lado: '#3b4247', marc: '#f2d86a', en: '62411', tr: '~~~', esc: [0, 2, 3, 7, 9] },
+  { id: 'costa', papel: '#8d8770', tinta: '#fff8ea', muro: '#a39a84', lado: '#45433a', marc: '#7fe0e8', en: '25134', tr: '~~^', esc: [0, 2, 4, 7, 9] }
 ];
 const ENEMIGOS = {
   1: { id: 'garabato', hp: 18, v: 2.3, d: 8, r: .33, ia: 'sigue' }, 2: { id: 'babosa', hp: 46, v: 1.15, d: 12, r: .45, ia: 'sigue' },
@@ -22,7 +25,8 @@ const ENEMIGOS = {
 const NATIVOS = [
   { id: 'campanero', hp: 42, v: 1.3, d: 11, r: .42, ia: 'campana' }, { id: 'ascua', hp: 22, v: 2.9, d: 16, r: .34, ia: 'estalla' }, { id: 'caballo', hp: 40, v: 0, d: 14, r: .42, ia: 'caballo' },
   { id: 'seta', hp: 50, v: 0, d: 10, r: .46, ia: 'espora' }, { id: 'dron', hp: 28, v: 2.2, d: 12, r: .36, ia: 'dron' }, { id: 'vitral', hp: 46, v: 1.25, d: 14, r: .44, ia: 'escudo' },
-  { id: 'libro', hp: 34, v: 1.2, d: 9, r: .42, ia: 'libro' }, { id: 'madre', hp: 70, v: .9, d: 9, r: .55, ia: 'madre' }, { id: 'velador', hp: 36, v: 1.6, d: 8, r: .38, ia: 'cuida' }, { id: 'serafin', hp: 44, v: 1.4, d: 10, r: .42, ia: 'halo' }
+  { id: 'libro', hp: 34, v: 1.2, d: 9, r: .42, ia: 'libro' }, { id: 'madre', hp: 70, v: .9, d: 9, r: .55, ia: 'madre' }, { id: 'velador', hp: 36, v: 1.6, d: 8, r: .38, ia: 'cuida' }, { id: 'serafin', hp: 44, v: 1.4, d: 10, r: .42, ia: 'halo' },
+  { id: 'soplo', hp: 40, v: 1.7, d: 9, r: .46, ia: 'viento' }, { id: 'cangrejo', hp: 54, v: 2, d: 15, r: .48, ia: 'tenaza' }
 ];
 const JEFES = [ /* nivel: el de las cartas del tablero dibujado por el autor */
   { id: 'casa', hp: 190, gran: 'muro', nivel: 150, v: 0, r: 1.15, at: ['abanico', 'invoca', 'lluvia'], inv: '1' }, { id: 'fuego', hp: 270, gran: 'ondas', nivel: 400, v: 1.5, r: 1, at: ['lluvia', 'anillo', 'embiste'], inv: '1' },

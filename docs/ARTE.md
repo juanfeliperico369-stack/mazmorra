@@ -47,5 +47,21 @@ Primero la ilustración, después todo lo demás. Cada persona tiene una **ficha
 
 **De las cartas y mapas del autor salieron:** nombre, costo y nivel de las cartas, el tablero negro con GO y FIN, los tres mapas y varios jefes. **Quedaron afuera** los personajes de marcas ajenas y una frase ofensiva.
 
-**Para agregar una figura:** en `FIG`, `id: [ancho, alto, (q, p) => …]`, con `q.r` (rectángulo), `q.e` (óvalo), `q.t` (polígono), `q.l` (línea) y `q.p` (punto). `p` es la pose, 0 o 1. Sombra y borde salen solos.
+## Las criaturas (5.1.0)
+Cada una se dibuja en el instante del gesto (`src/fiera.js`), no con dos cuadros que se turnan:
+
+| Pose | Gesto |
+|---|---|
+| 0–7 | Una zancada completa. Medio ciclo el pie está apoyado y retrocede a paso parejo; medio, en el aire |
+| 10–13 | Quieta, respirando |
+| 20–22 | Toma impulso: se encoge y se echa atrás. Coincide con el aviso que ya tenía cada ataque |
+| 30–32 | Suelta el golpe y se estira hacia adelante |
+| 40 | La hirieron |
+| +100 | Abierta (el libro) o volando (las aves) |
+
+- La zancada avanza con la distancia recorrida (`zan`, casillas por ciclo), así los pies no patinan. Lo que flota se mueve por tiempo (`aire`).
+- El daño, los tiempos y las cajas de golpe no cambiaron.
+- **Agregar una:** `fiera('id', ancho, alto, { zan, la, el, aire }, (q, m) => …)`. `m.s`, `m.c` y `m.w(desfase)` son el vaivén; `m.y`, el rebote; `m.k`, el impulso; `m.g`, el golpe. `pata()` dibuja una pierna de dos tramos.
+
+**Para agregar una figura quieta:** en `FIG`, `id: [ancho, alto, (q, p) => …]`, con `q.r` (rectángulo), `q.e` (óvalo), `q.t` (polígono), `q.l` (línea) y `q.p` (punto). `p` es la pose, 0 o 1. Sombra y borde salen solos.
 **Sacar íconos y capturas:** `node tools/iconos.mjs` y `node tools/capturas.mjs`.

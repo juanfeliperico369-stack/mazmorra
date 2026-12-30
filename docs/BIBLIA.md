@@ -9,7 +9,7 @@ Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se ab
 No hay modos en la portada: **Jugar** lleva al valle, y todo pasa ahí, con la misma escuadra, el mismo oro y el mismo guardado.
 | Parte | Qué es |
 |---|---|
-| **El valle** | Mundo abierto de 30 zonas con día y noche. Pueblo, diez guardianes, once fogatas, cinco familias que buscan un objeto y encargos sin fin. Su dificultad sigue lo que has subido |
+| **El valle** | Mundo abierto de 56 zonas con día y noche. Pueblo, diez guardianes, trece fogatas, once cartas perdidas, cinco familias que buscan un objeto y encargos sin fin. Su dificultad sigue lo que has subido |
 | **Las diez puertas** | La historia. Cada mundo de diez pisos se sube por su puerta, junto a la fogata de su clima. Una flecha y el mapa (`∩`) llevan a la siguiente. Al vencer al jefe se vuelve al valle. *RPG de acción:* escuadra de tres y niveles |
 | **Las grietas** | *Lluvia de balas:* una vida, puntaje y combo. El quinto piso de cada mundo es una, justo después de que alguien habla. En el valle hay tres más (`✦`): la subida de hoy (pueblo), sin final y diez jefes. Dan oro y experiencia a tu gente |
 | **Tu cuaderno** | Editor de mapas con 40 piezas, cada una con su nombre. Lápiz, rectángulos, relleno, deshacer y rehacer, tamaño de 8 a 50, espejo y copia. Cada mapa elige material, si es mazmorra o grieta, y una sorpresa (a oscuras, aviones, cofres que muerden o borrador). Se empieza en blanco, al azar, desde una foto o desde el código de otra persona. Para compartir hay que terminarlo una vez |
@@ -40,7 +40,11 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 - **Esencias:** brasa (Isidro, Amparo), escarcha (Berta), chispa (Nadia) y savia (Teo, Julián). Las llevan la entrada, los poderes y, por cinco segundos, el arma; también las armas de fuego, hielo, rayo y veneno. Dos distintas sobre el mismo enemigo reaccionan: Vapor, Estallido, Incendio, Fractura, Rocío y Raíces de luz. Cada reacción carga la estrella de toda la escuadra. Desde el piso 16 algunas élites traen coraza de una esencia: reciben la mitad hasta que otra distinta la rompe.
 - **La cocina:** en el valle se recogen cinco ingredientes, según el clima. En la fogata se cocina uno de cinco platos; ayuda durante cinco pisos.
 - **El pueblo:** cuatro casas y un pozo, apagados y con tablas. Cada uno se enciende cuando su familia recupera lo que buscaba.
-- **Los santuarios (10, `☼` en el mapa):** uno por clima, con tres pruebas: correr de luz en luz, repetir el orden y quedarse en el círculo esquivando anillos. Se repiten sin castigo. Cada luz da 3 de vida para siempre a toda la gente (no cuenta en las grietas).
+- **Las tierras de afuera (5.1.0):** 26 zonas rodean el valle de siempre. Arriba, el **páramo** (frailejones, lagunas, niebla y el soplo, una nube que toma aire y empuja). Abajo, la **costa** (cocoteros, mar y el cangrejo, que anda de lado y avisa abriendo la tenaza). A los lados siguen los climas vecinos. No tienen torre ni guardián: su color vuelve al leer las tres cartas que guarda cada una.
+- **Las once cartas:** Prudencia Lara le escribió a Isidro y él las devolvió sin abrir. Están en las zonas de afuera. **Evelio**, el arriero del páramo, y **Tomasa**, la barquera de la costa, marcan en el mapa la más cercana (`✉`). Quien junta las once habla con Prudencia en el pueblo. No dan ventaja; la visita final deja 300 de oro, una sola vez.
+- **Los animales:** venados, zorros, liebres, ranas, tortugas y aves pastan, descansan y huyen si alguien se acerca. No dan nada ni reciben golpes. De noche hay luciérnagas.
+- **El mapa:** cada zona se dibuja con su terreno de verdad y lo que no se ha pisado queda bajo la niebla.
+- **Los santuarios (12, `☼` en el mapa):** uno por clima, con tres pruebas: correr de luz en luz, repetir el orden y quedarse en el círculo esquivando anillos. Se repiten sin castigo. Cada luz da 3 de vida para siempre a toda la gente (no cuenta en las grietas).
 - **El valle:** un día dura siete minutos. Al caer vuelves a la última fogata y pierdes la mitad del oro sin guardar.
 - **Vida y escudo:** el daño gasta primero el escudo, que vuelve solo tras 3 segundos sin golpes. La vida no.
 - **Armas (20):** seis propias de cada héroe, que no gastan, y catorce por hallar, en cuatro rarezas. Se llevan dos. Salen de cofres, élites, salas y tienda. Hay fuego, hielo, veneno, rayos en cadena, explosiones y un agujero negro. Las de filo devuelven balas (hoja y katana).
@@ -89,6 +93,8 @@ Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Cada eco e
 | `src/mundo.js` | El valle, sus zonas y los ecos |
 | `src/retrato.js`, `cuerpo.js` | Rostros y cuerpos articulados: ilustración, píxel, vectorial y 3D |
 | `src/modos.js` | Escenas, valle, puertas, grietas y sus pantallas |
+| `src/fiera.js` | Las criaturas: sus gestos y cuál toca (`poseFiera`) |
+| `src/fauna.js` | Los animales mansos del valle |
 | `src/pixel.js`, `vista.js` | Todo el pixel art por código y la vista de tres cuartos |
 | `src/sonido.js` | Efectos generados |
 | `src/musica.js` | La música: un tema por mundo (`TEMAS`), un motivo común (`COMUN`) y tres intensidades, calma, pelea y jefe. `npm run musica` la graba en `dist/musica/` y mide el volumen |

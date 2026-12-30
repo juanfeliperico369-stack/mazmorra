@@ -3,7 +3,7 @@
    Dos formas: «rpg», a escala humana, y «arc», compacta, para el bullet hell. x a su izquierda, y arriba, z hacia donde mira. */
 const PELOC = { canas: 1, corto: 1, largo: 2, rapado: 0, rizos: 3, entradas: 1, recogido: 4, trenzas: 5, calvo: -1, ondas: 1, melena: 2 };
 const HUESO = { rpg: { mu: 6.2, pi: 6, pie: 1.2, tr: 7.4, cu: 1.5, cab: 2.5, br: 4.5, an: 4.3, ho: 3, ca: 1.35, g: 1 }, arc: { mu: 2.7, pi: 2.6, pie: 1, tr: 4.4, cu: .1, cab: 4.35, br: 2.7, an: 2.6, ho: 2.9, ca: 1.6, g: 1.15 } };
-const TALLA = { guardiana: 1.16, rufino: 1.2, sombra: .9, bruja: .88, sofia: .86, elena: .88, ingeniera: 1.02, dumar: 1.06, prudencia: .92 };
+const TALLA = { guardiana: 1.16, rufino: 1.2, sombra: .9, bruja: .88, sofia: .86, elena: .88, ingeniera: 1.02, dumar: 1.06, prudencia: .92, evelio: 1.04, tomasa: 1.02 };
 let FORMA = 'rpg'; const CAJA = 40, PIE = 34, CI = Math.cos(.42), SI = Math.sin(.42);
 /* dos huesos hasta un punto: encuentra el codo o la rodilla */
 function dosHuesos(a, b, l1, l2, polo) { const d = b.map((v, i) => v - a[i]); let L = Math.hypot(...d) || .01; const m = l1 + l2 - .02; if (L > m) { b = a.map((v, i) => v + d[i] * m / L); return dosHuesos(a, b, l1, l2, polo); } const u = d.map(v => v / L), t = (l1 * l1 - l2 * l2 + L * L) / (2 * L), h = Math.sqrt(Math.max(0, l1 * l1 - t * t)), q = polo.reduce((s, v, i) => s + v * u[i], 0), p = polo.map((v, i) => v - u[i] * q), n = Math.hypot(...p) || 1; return [a.map((v, i) => v + u[i] * t + p[i] / n * h), b]; }

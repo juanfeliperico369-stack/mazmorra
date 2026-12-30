@@ -61,6 +61,8 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Web gratis con todo abierto | Completado | Botón «Abrir todo» |
 | Android, Windows, Mac y Linux | Completado | `descargas/` |
 | Aplicar los documentos de juegos híbridos («inicia la revolución») | Completado | 5.0.0: cinco técnicas en una escena, con reglas, decisiones y mediciones en `HIBRIDO.md`. Falta medir en aparatos reales |
+| Movimiento de los enemigos (30‑dic) | Completado; falta tu opinión | 5.1.0: 32 criaturas y guardianes con zancada, respiración, impulso, golpe y retroceso. `ARTE.md`, «Las criaturas» |
+| Expandir más el mundo (30‑dic) | Completado; falta tu opinión | 5.1.0: el valle pasa de 30 a 56 zonas, con páramo, costa, animales, dos personas, las once cartas y un mapa dibujado. `BIBLIA.md`, «Las tierras de afuera» |
 | iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
 | Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
 | Página oficial | Completado | https://juanfeliperico369-stack.github.io/mazmorra/ · se actualiza sola al unir a `main` |
