@@ -133,6 +133,20 @@ public class MainActivity extends Activity {
         web.evaluateJavascript("window.Mazmorra&&Mazmorra.bordes(" + bordes + ")", null);
     }
 
+    // ---------- la ronda en las notificaciones ----------
+    static final int REQ_AVISO = 8;
+    void ronda(String textos, String cuadros) {
+        if (!Ronda.preparar(this, textos, cuadros)) return;
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED) requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, REQ_AVISO);
+        else Ronda.turno(this, "n");
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int req, String[] p, int[] r) {
+        if (req == REQ_AVISO && r.length > 0 && r[0] == android.content.pm.PackageManager.PERMISSION_GRANTED) Ronda.turno(this, "n");
+        else super.onRequestPermissionsResult(req, p, r);
+    }
+
     /** Puentes extra de cada tienda (Google Play: android/play). La descarga directa no agrega ninguno. */
     protected void puentes() { }
 

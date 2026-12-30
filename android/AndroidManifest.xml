@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.infinitetree.mazmorrafinal">
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- La ronda en la barra de notificaciones: solo se pide si la persona toca «Mandar la ronda» -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Celular, plegable, tableta, Chromebook y televisor con control: ninguna pantalla queda por fuera -->
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
     <supports-screens android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true" android:resizeable="true" />
@@ -28,5 +30,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <receiver android:name=".Ronda" android:exported="false" />
     </application>
 </manifest>

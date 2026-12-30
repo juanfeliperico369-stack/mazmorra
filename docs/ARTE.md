@@ -66,3 +66,10 @@ Cada una se dibuja en el instante del gesto (`src/fiera.js`), no con dos cuadros
 
 **Para agregar una figura quieta:** en `FIG`, `id: [ancho, alto, (q, p) => …]`, con `q.r` (rectángulo), `q.e` (óvalo), `q.t` (polígono), `q.l` (línea) y `q.p` (punto). `p` es la pose, 0 o 1. Sombra y borde salen solos.
 **Sacar íconos y capturas:** `node tools/iconos.mjs` y `node tools/capturas.mjs`.
+
+## Vapor y latón (6.0.0)
+- **Regla:** el metal trabaja o no se dibuja. Cada caldera tiene su salida de humo, cada engranaje mueve algo. Nada de engranajes pegados de adorno, gafas ni sombreros de copa.
+- **Color:** óxido y latón cálidos contra el violeta y el gris del claroscuro. Lo encendido (hogar, ventana, ojo de la armadura) es lo único que brilla; frío afuera, brasa adentro.
+- **Armas:** se componen por piezas (cuerpo, motor, esencia, remate, temple) en `figForja`, a la misma escala de las demás. **Objetos:** `figObj`, con el color de sus ingredientes.
+- **Controles (`src/reloj.js`):** latón oscuro, esfera azul noche y el color de la esencia de quien va adelante. Una forma por función; el brillo dorado solo significa «lista».
+- **Edificios:** tres niveles que se reconocen por la silueta, no por un número. **Gente de la aldea:** rostro y cuerpo salen de su número, con las mismas reglas de las personas de la escuadra.

@@ -92,6 +92,13 @@ La última noche, Prudencia puso seis platos. Él no fue capaz de decirles la ve
 
 ---
 
+## La Columna (6.0.0)
+La Mazmorra guardó también una guerra. La Columna son armaduras movidas por una caldera, sin nadie adentro, que siguen cumpliendo la última orden: «Sostener la línea hasta nueva orden». La guerra se acabó la misma semana en que se dio y nadie fue a avisar. No son malvadas ni se odian; no persiguen a quien se retira.
+
+Cada frente deja una hoja: la orden, la fecha, los nombres vueltos a escribir, quien pensaba volver por la mañana, el parte de victoria firmado antes de la batalla y una hoja en blanco. Isidro se reconoce: cumplió treinta y ocho años una orden que nadie le daba. En el páramo escribe el parte que faltaba, el primero que firma diciendo la verdad, y las calderas se apagan.
+
+**La aldea** es lo contrario de la Columna: gente que llega caminando porque vio el humo. Nadie manda y nadie pide permiso para sentarse. Quien cae en un asalto queda con heridas; aquí nadie muere.
+
 ## Notas para quien siga la historia
 
 - **Es para personas adultas y jóvenes.** Seria, contenida, sin moraleja y sin sangre gratuita. Narrador de usted; los compañeros lo tutean y le dicen Vela.

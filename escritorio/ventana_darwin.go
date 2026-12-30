@@ -61,7 +61,17 @@ func ventana(dir, casa string) (bien bool) {
 			if !objc.Send[bool](s, sel("isKindOfClass:"), objc.GetClass("NSString")) {
 				return
 			}
-			atender(objc.Send[string](s, sel("UTF8String")), func() { v.Send(sel("toggleFullScreen:"), 0) }, func() {
+			atender(objc.Send[string](s, sel("UTF8String")), func() { v.Send(sel("toggleFullScreen:"), 0) }, func(si bool) { // la tira: pequeña y siempre visible
+				if si {
+					v.Send(sel("setContentMinSize:"), punto{320, 100})
+					v.Send(sel("setLevel:"), 3)
+					v.Send(sel("setContentSize:"), punto{620, 120})
+				} else {
+					v.Send(sel("setLevel:"), 0)
+					v.Send(sel("setContentMinSize:"), punto{360, 560})
+					v.Send(sel("setContentSize:"), punto{1280, 820})
+				}
+			}, func() {
 				yo.Send(sel("performSelectorOnMainThread:withObject:waitUntilDone:"), sel("salir:"), 0, false)
 			})
 		}},

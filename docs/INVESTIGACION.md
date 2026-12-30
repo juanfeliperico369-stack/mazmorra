@@ -32,8 +32,20 @@ Solo mecánicas y lecciones; ningún material ajeno entró al proyecto. Leído e
 | The Trail, Grand Mountain Adventure | [Caminar como descanso](https://techraptor.net/gaming/reviews/grand-mountain-adventure-wonderlands-review) | El valle se recorre sin reloj |
 | Among Us | [Alguien no es quien parece](https://www.pcgamer.com/among-us-works-because-its-a-board-game-in-disguise) | El enemigo que se transforma en ti, dibujado por el autor de niño |
 
-**Mirados, sin nada nuevo que tomar:** [Defilade](https://apkpure.com/defilade/com.rbgames.defilade), [Climb! A Mountain in Your Pocket](https://apps.apple.com/us/app/id1202905758), [Hang Line](https://www.pocketgamer.com/hang-line/review/), [Power Pamplona](https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/PowerPamplona), [Fez](https://mechanicsofmagic.com/2026/08/12/critical-play-fez-2/).
+**Mirados, sin nada nuevo que tomar:** [Climb! A Mountain in Your Pocket](https://apps.apple.com/us/app/id1202905758), [Hang Line](https://www.pocketgamer.com/hang-line/review/), [Power Pamplona](https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/PowerPamplona), [Fez](https://mechanicsofmagic.com/2026/08/12/critical-play-fez-2/).
 **Sin fuente confiable:** Vector, Hunter Assassin, Die Again y Level Devil 2. No se afirma nada sobre ellos.
+
+## Vapor, guerra y aldea (6.0.0)
+YouTube no se deja abrir desde aquí: de cada video solo se vieron los tres fotogramas públicos, más reseñas y guías escritas por quienes lo jugaron.
+| Fuente | Qué enseña | Qué se hizo |
+|---|---|---|
+| [The Bonfire: Forsaken Lands](https://www.pocketgamer.com/the-bonfire-forsaken-lands/review/) ([otra reseña](https://www.jannekeparrish.com/game/bonfire)), [The Bonfire 2](https://gamingonphone.com/guides/the-bonfire-2-uncharted-shores-beginners-guide-and-tips) | Una hoguera al centro, pocos recursos, oficios y noches que se temen | Aldea propia de ocho solares, amanecer con cuentas claras y asalto anunciado; se juega caminando, no desde un tablero |
+| [Defilade](https://games.gg/defilade) (así se entendió «Defilate»), [enfilada y desenfilada](https://en.wikipedia.org/wiki/Enfilade_and_defilade) | Cubrirse del fuego con el terreno, reservas y puestos | Seis frentes con trincheras que protegen a quien deja de atacar |
+| [Task Bar Hero](https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero) | Un grupo que pelea solo encima de la barra de tareas | La tira siempre visible y la ronda en las notificaciones |
+| [Fraguas por piezas: Evil Islands](X Kings | Pocas piezas que cambian de verdad cómo se juega | 16 × 6 × 6 × 7 × 5 armas, todas dibujadas por piezas |
+| Steampunk sin lugares comunes (guías de escritura) | La máquina tiene costo y quien la mueve | La Columna: calderas que obedecen una orden vieja |
+
+**Notificaciones de Android:** desde la 13 piden permiso; las de tipo «en vivo» no aceptan dibujo propio y un servicio permanente exige declarar un motivo. Por eso la ronda es una notificación normal, por turnos, que no gasta batería entre toques.
 
 ## Mercado
 - **El género crece y se llena.** Unos [400 millones de dólares en Steam en 2025, 80 % más](https://tech4gamers.com/roguelikes-steam-500m-2026), con 1.926 lanzamientos frente a 432 en 2021. Hay público, pero hay que distinguirse en tres segundos.

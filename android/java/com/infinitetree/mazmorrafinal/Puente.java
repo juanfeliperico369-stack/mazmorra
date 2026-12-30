@@ -17,6 +17,14 @@ public class Puente {
     final Activity act;
     Puente(Activity a) { act = a; }
 
+    /** Manda la ronda a la barra de notificaciones. Textos y cuadros vienen del juego, ya en su idioma. */
+    @JavascriptInterface
+    public void ronda(String textos, String cuadros) { act.runOnUiThread(() -> ((MainActivity) act).ronda(textos, cuadros)); }
+
+    /** Lo que trajo la ronda, una sola vez. */
+    @JavascriptInterface
+    public String cobrarRonda() { return Ronda.cobrar(act); }
+
     @JavascriptInterface
     public String guardar(String nombre, String contenido) throws Exception {
         // Seguridad: nombre de archivo limpio (sin rutas) y tamaño acotado
