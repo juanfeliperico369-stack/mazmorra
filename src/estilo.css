@@ -86,3 +86,6 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-actio
 @media (max-height:700px){.edip .pest,.edip .htas{flex-wrap:nowrap;overflow-x:auto;touch-action:pan-x;scrollbar-width:none;padding:3px}.edip .htas{padding-bottom:4px}.edip :is(.pest,.htas) .b{flex:none}.edip .pale{padding:8px 4px}}
 @media (max-height:520px) and (min-aspect-ratio:1/1){.edig{flex-direction:row;gap:12px}.edip{display:flex;flex-direction:column;width:min(47%,470px);overflow-y:auto;touch-action:pan-y;scrollbar-width:none}.edip .pest{margin:0}.edip .pest,.edip .htas{flex-wrap:wrap;overflow:visible}.edip .pale{flex-wrap:wrap;overflow:visible}.edip .htas{order:-1;padding-bottom:8px}.edip .pest .b{padding:.4rem .7rem}}
 @media (max-width:340px){.cabe{gap:6px}.cabe .b.p{padding:0 10px}.cabe .ent{padding:0 8px}}
+.barra.tres::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(33.33% - 1px),rgba(12,14,30,.85) 0 calc(33.33% + 1px),transparent 0 calc(66.66% - 1px),rgba(12,14,30,.85) 0 calc(66.66% + 1px),transparent 0)}
+.jefeb.cub>div:first-child{color:#bfe6ff}.jefeb.cub .barra i{--c:#7fb8e8!important}.jefeb.can>div:first-child{color:#ffe08a}.jefeb.can .barra{box-shadow:0 0 0 2px #ffe08a,0 0 14px rgba(255,216,130,.6)}
+.jefeb>div:first-child{display:inline-block;padding:1px 14px 3px;border-radius:14px;background:rgba(24,26,46,.72)}

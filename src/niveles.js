@@ -75,7 +75,7 @@ function intentar(n, R, mundo, intento) {
   for (let g = 0; puestos < cuantos && g < 40; g++) if (pon(R.de(pelea.length ? pelea : [fin]), R.de([...m.en]), true) >= 0) puestos++;
   for (let g = 0; g < 4 + R.ent(0, 4); g++) pon(R.de(orden), '$');
   const L = { w, h, t, mundo, n, giro: '', extra, salas: orden.filter(s => s !== ini && s !== tienda).map(s => { const [cx, cy] = centro(s); return { x: cx - 5, y: cy - 4, w: 11, h: 9, bocas: bocas[s] || [] }; }) };
-  if (mundo === 4 && k % 3 === 0 || mundo === 8 && k % 4 === 2) L.giro = 'oscuro'; if (mundo === 5 && k % 3 === 1 && k > 1) L.giro = 'aviones'; if (mundo === 6 && k % 2 === 1) L.giro = 'mimo'; if (mundo === 8 && k % 4 === 1 && k > 1) L.giro = 'goma'; if (mundo === 9) L.giro = ['', 'oscuro', 'aviones', 'mimo', 'goma'][k % 5];
+  if (mundo === 4 && k % 3 === 0 || mundo === 8 && k % 4 === 2) L.giro = 'oscuro'; if (mundo === 5 && k % 3 === 1 && k > 1) L.giro = 'aviones'; if (mundo === 6 && k % 2 === 1) L.giro = 'mimo'; if (mundo === 8 && k === 9) L.giro = 'goma'; if (mundo === 9) L.giro = ['', 'oscuro', 'aviones', 'mimo', 'goma'][k % 5];
   return L; }
 function arena(n, mundo, R) { const w = 23, h = 19, t = Array(w * h).fill('#'), m = MUNDOS[mundo], p = (x, y, c) => t[y * w + x] = c;
   for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) p(x, y, '.');

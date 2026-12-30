@@ -19,11 +19,11 @@ const ENEMIGOS = {
   9: { id: 'celula', hp: 34, v: 1.7, d: 8, r: .42, ia: 'sigue', parte: 2 }, 0: { id: 'centinela', hp: 130, v: 1.3, d: 26, r: .42, ia: 'ronda' }
 };
 const JEFES = [ /* nivel: el de las cartas del tablero dibujado por el autor */
-  { id: 'casa', nivel: 150, v: 0, r: 1.15, at: ['abanico', 'invoca', 'lluvia'], inv: '1' }, { id: 'fuego', nivel: 400, v: 1.5, r: 1, at: ['lluvia', 'anillo', 'embiste'], inv: '1' },
-  { id: 'cabezas', nivel: 420, v: 1.4, r: 1.1, at: ['abanico', 'espiral', 'embiste'], inv: '5' }, { id: 'trex', nivel: 450, v: 1.9, r: 1.15, at: ['embiste', 'embiste', 'lluvia', 'abanico'], inv: '4' },
-  { id: 'destructor', nivel: 500, v: 2.4, r: .7, at: ['salto', 'abanico', 'salto', 'invoca'], inv: '7' }, { id: 'nave', nivel: 500, v: 2, r: 1.1, at: ['rayo', 'anillo', 'invoca'], inv: '8' },
-  { id: 'cerebro', nivel: 550, v: .8, r: 1.1, at: ['espiral', 'invoca', 'rayo', 'lluvia'], inv: '6' }, { id: 'virus', nivel: 950, v: 1.3, r: 1.1, at: ['anillo', 'invoca', 'espiral'], inv: '9' },
-  { id: 'cosa', nivel: 900, v: 1.7, r: 1.1, at: ['embiste', 'rayo', 'lluvia', 'salto'], inv: '6' }, { id: 'nada', nivel: 600, v: .7, r: 1.4, at: ['espiral', 'lluvia', 'rayo', 'anillo', 'invoca'], inv: '6', velo: true }
+  { id: 'casa', hp: 190, gran: 'muro', nivel: 150, v: 0, r: 1.15, at: ['abanico', 'invoca', 'lluvia'], inv: '1' }, { id: 'fuego', hp: 270, gran: 'ondas', nivel: 400, v: 1.5, r: 1, at: ['lluvia', 'anillo', 'embiste'], inv: '1' },
+  { id: 'cabezas', hp: 380, gran: 'tridente', nivel: 420, v: 1.4, r: 1.1, at: ['abanico', 'espiral', 'embiste'], inv: '5' }, { id: 'trex', hp: 500, gran: 'estampida', nivel: 450, v: 1.9, r: 1.15, at: ['embiste', 'embiste', 'lluvia', 'abanico'], inv: '4' },
+  { id: 'destructor', hp: 620, gran: 'tajos', nivel: 500, v: 2.4, r: .7, at: ['salto', 'abanico', 'salto', 'invoca'], inv: '7' }, { id: 'nave', hp: 880, gran: 'barrido', nivel: 500, v: 2, r: 1.1, at: ['rayo', 'anillo', 'invoca'], inv: '8' },
+  { id: 'cerebro', hp: 850, gran: 'jaula', nivel: 550, v: .8, r: 1.1, at: ['espiral', 'invoca', 'rayo', 'lluvia'], inv: '6' }, { id: 'virus', hp: 1050, gran: 'cerco', nivel: 950, v: 1.3, r: 1.1, at: ['anillo', 'invoca', 'espiral'], inv: '9' },
+  { id: 'cosa', hp: 1150, gran: 'copia', nivel: 900, v: 1.7, r: 1.1, at: ['embiste', 'rayo', 'lluvia', 'salto'], inv: '6' }, { id: 'nada', hp: 900, gran: 'eclipse', nivel: 600, v: .7, r: 1.4, at: ['espiral', 'lluvia', 'rayo', 'anillo', 'invoca'], inv: '6', velo: true }
 ];
 const CARTAS = { /* costo en tinta · nivel = fuerza · piso en que aparece */
   portal: { costo: 0, oro: 4, nivel: 10, piso: 1, col: '#14907e' }, metralla: { costo: 100, nivel: 30, piso: 3, col: '#8a8a8f' }, hackers: { costo: 100, nivel: 40, piso: 6, col: '#1f8a3b' },

@@ -34,6 +34,7 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 ## Sistemas
 - **Escuadra:** hasta tres personas en el valle y en los pisos (en las grietas va una sola). El relevo entra empujando y espera 3 segundos. Si alguien cae, entra quien siga en pie.
 - **Niveles (1 a 60) por persona:** más vida y daño. En el 4 llega la segunda habilidad; en el 8, la definitiva, que se carga peleando.
+- **Jefes:** pelean en tres tiempos, marcados en su barra. Al cambiar de tiempo se cubren, limpian la sala y dejan una poción y energía. Luego hacen su **gran ataque**, propio de cada uno (Las puertas se abren, El fuego respira, Tres miradas, Estampida, Cien cortes, La luz que barre, Una sola salida, El cerco, Te imita, Eclipse). Cubiertos reciben la quinta parte del daño. Al terminar quedan **cansados** 2,6 segundos y reciben 1,6 veces más.
 - **Decisiones:** en los pisos 5, 15, 25, 35 y 45 le dices la verdad a alguien, o callas. Cambia su respuesta y una línea del final; nunca da ventaja.
 - **Ecos (9):** objetos de las otras historias del autor. No se explican ni dan nada (`PUENTE.md`).
 - **El valle:** un día dura siete minutos. Al caer vuelves a la última fogata y pierdes la mitad del oro sin guardar.
