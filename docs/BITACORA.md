@@ -14,3 +14,4 @@
 - **30‑dic‑2026 · 4.5.0:** la música salía al azar; ahora está compuesta: un tema para cada mundo, el motivo de la expedición que vuelve en todos, y tres intensidades sobre la misma pieza. Se puede grabar y medir con `npm run musica`.
 - **30‑dic‑2026 · 4.6.0:** el pueblo no tenía casas, solo muros; ahora tiene cuatro y un pozo que se encienden al ayudar a cada familia. El valle suma diez santuarios con tres pruebas distintas.
 - **30‑dic‑2026 · 4.7.0:** el autor pidió investigar Genshin Impact. Se tomaron ideas de juego, con reglas, nombres y dibujos propios: cuatro esencias con seis reacciones, corazas, recolección y cocina. Se descartaron la lotería de personajes, la energía que limita jugar y las tareas diarias.
+- **30‑dic‑2026 · 4.8.0:** el autor pidió movimientos reales a partir de videos de personas. Se midieron a mano las secuencias de Muybridge (1887) y sus ángulos pasaron al esqueleto. Correr, andar, tajo, esquiva y respiración.
