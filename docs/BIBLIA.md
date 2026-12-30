@@ -84,7 +84,8 @@ Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Cada eco e
 | `src/retrato.js`, `cuerpo.js` | Rostros y cuerpos articulados: ilustración, píxel, vectorial y 3D |
 | `src/modos.js` | Escenas, valle, puertas, grietas y sus pantallas |
 | `src/pixel.js`, `vista.js` | Todo el pixel art por código y la vista de tres cuartos |
-| `src/sonido.js` | Música y efectos generados |
+| `src/sonido.js` | Efectos generados |
+| `src/musica.js` | La música: un tema por mundo (`TEMAS`), un motivo común (`COMUN`) y tres intensidades, calma, pelea y jefe. `npm run musica` la graba en `dist/musica/` y mide el volumen |
 | `src/controles.js`, `ui.js`, `editor.js`, `tira.js`, `principal.js` | Entradas, pantallas, editor, barra y bucle |
 | `src/luz.js` | Luz, sombras, materiales, cielo y revelado con WebGL2 (`LUZ.md`) |
 | `src/foto.js` | Convierte la foto de un dibujo en un mapa, sin enviarla a ninguna parte |
