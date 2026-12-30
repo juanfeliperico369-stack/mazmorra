@@ -39,6 +39,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, las puertas y las grietas |
 | Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `pixel.js` |
 | Estilo que cambia en cada mundo | Completado | Diez lugares con suelo, muros y luz propios |
+| Música compuesta para el juego (propuesta, 30‑dic) | Completado; falta tu oído | Diez temas y un motivo común. `src/musica.js` |
 | Enemigos propios de cada mundo (propuesta, 30‑dic) | Completado; falta tu opinión | Diez nuevos. `BIBLIA.md`, «Enemigos» |
 | Jefes con pelea de verdad y dificultad pareja (propuesta, 30‑dic) | Completado; falta tu opinión | Tres tiempos y un gran ataque por jefe. `BIBLIA.md`, «Jefes» |
 | Editor para crear y compartir | Completado; ampliado en la 4.2.0 | Tu cuaderno, por código o enlace |
