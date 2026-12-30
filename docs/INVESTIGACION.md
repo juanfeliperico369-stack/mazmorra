@@ -61,6 +61,9 @@ No es asesoría legal ni una búsqueda completa.
 - **Lo demás** (salas generadas, cartas con costo, editor, juego de fondo) es de uso común en muchos juegos. No vi una patente que lo impida, pero no revisé las bases oficiales.
 - Antes de invertir fuerte en Estados Unidos o Japón, una consulta con un abogado de patentes.
 
+## Cine y videojuegos híbridos
+De los dos documentos del autor (30‑dic‑2026) se tomaron principios, ninguna imagen: una sola cámara y una sola luz para todas las técnicas, dibujo a pocos cuadros separado de la simulación, texto con consecuencia y medir antes de ampliar. Cómo quedó: `HIBRIDO.md`.
+
 ## El nombre
 No encontré un juego con el título exacto «Mazmorra Final». En Steam existe «Mazmorra de las Sombras». Falta la búsqueda en la SIC, en Google Play y en App Store.
 

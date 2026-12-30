@@ -20,6 +20,7 @@ const CLAVES = {
   eu: 'opciones pintar lleno_ contorno rellenar rehacer ancho alto giroT giro0 giro1 giro2 giro3 giro4 formaT forma0 espejo duplicar guardarMio azar lleno traje deTodos sube opac girarI girarD acercar alejar'.split(' '),
   sa: ['luz', 'luzDa', 'prueba0', 'prueba1', 'prueba2', ...[...Array(10)].map((_, i) => 'santo' + i)],
   es: 'esencia reacciones esTxt t11 brasa escarcha chispa savia re3 re5 re9 re6 re10 re12 cocinar cocinaTxt platoDura in0 in1 in2 in3 in4 pl_caldo pl_guiso pl_pan pl_infusion pl_sopa'.split(' '),
+  te: ['estela', 'estelaTxt', 'estV', 'estF', 'estB', 'estT', ...[...Array(10)].flatMap((_, i) => ['tv' + i, 'tf' + i])],
   jf: ['jfPista', 'cansado', ...[...Array(10)].map((_, i) => 'gran' + i)],
   inf: [...Array(5)].flatMap((_, i) => [`s${i}q`, `s${i}a`, `s${i}b`]).concat(['llego'])
 };

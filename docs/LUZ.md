@@ -31,3 +31,4 @@
 - El peligro manda: balas y avisos van en la capa que brilla (`rec(…, true)`).
 - Una casilla nueva con efecto propio se marca en `luzMapa`.
 - Prueba: `npm run prueba:navegador` abre los diez mundos con la luz completa.
+- **Relieve de los cuerpos (5.0.0):** `V.no` guarda hacia dónde mira cada superficie y a qué altura está. Lo que se dibuje con `sp` lo deja solo; lo que tape un cuerpo debe borrarlo, como hacen las filas de muro. Más en `HIBRIDO.md`.

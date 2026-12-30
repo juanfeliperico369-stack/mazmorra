@@ -59,6 +59,8 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 - **Adornos (41):** no dan ventaja. Todos se ganan jugando.
 - **Ausencia:** 60 de oro por hora, hasta 8 horas. No castiga por no volver.
 
+**Las estelas.** En el tercer piso de cada mundo hay una piedra con un renglón vacío del informe. Escribir lo que pasó da más luz y hace que las sombras te vean de más lejos; repetir lo oficial hace lo contrario. Se puede dejar en blanco. Queda guardado y aparece en el relato (`HIBRIDO.md`).
+
 ## Reglas de diseño
 1. Todo se entiende sin leer; el texto acompaña.
 2. Ningún piso sin salida: el generador la comprueba con llaves y botones de verdad.
