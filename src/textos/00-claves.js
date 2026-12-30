@@ -6,11 +6,17 @@ const CLAVES = {
   ca: 'portal metralla hackers aviones leona disfraz espada yeti corrupto dragon bomba zeus bigbang punto'.split(' ').map(k => 'ca_' + k),
   rel: 'corazon punta zapatos tintero iman grapa pan hoja'.split(' ').map(k => 'rel_' + k),
   ad: Object.keys(COSMETICOS).map(k => 'ad_' + k),
-  mu: [...Array(10)].flatMap((_, i) => 'nabjf12'.split('').map(c => `m${i}${c}`)),
+  mu: [...Array(10)].flatMap((_, i) => 'nabcdjf12'.split('').map(c => `m${i}${c}`)),
   ar: Object.keys(ARMAS).map(k => 'ar_' + k),
   he: Object.keys(HEROES).map(k => 'he_' + k),
-  fin: ['fin1', 'fin2', 'fin3', 'fin4', 'fin5'],
-  inf: [...Array(6)].flatMap((_, i) => [`q${i}a`, `q${i}b`]).concat([...Array(5)].flatMap((_, i) => [`s${i}q`, `s${i}a`, `s${i}b`]), ['llego'])
+  h2: Object.keys(HEROES).map(k => 'h2_' + k), hu: Object.keys(HEROES).map(k => 'hu_' + k),
+  fin: ['fin1', 'fin2', 'fin3', 'fin4', 'fin5', 'finT', 'finM', 'finN'],
+  de: [...Array(5)].flatMap((_, i) => [`d${i}v`, `d${i}c`]),
+  no: 'elena caracol firma prudencia rufino ismael carmen dumar sofia'.split(' ').map(k => 'no_' + k),
+  ve: ['lib1', 'lib2', ...[...Array(5)].flatMap((_, i) => [`ve${i}a`, `ve${i}b`, `ve${i}c`]), 'lfin', 'lfin2'],
+  ec: [...Array(9)].map((_, i) => 'eco' + i),
+  nu: 'historia arcade libre arcTxt escuadra escuadraTxt verdad callar unido record jefesSeg jefesTxt roces combo pueblo mapaMundo viajar fuego descansar esperar contrato contratoTxt cobrar ecos t7 t8 t9 t10 estilo esAuto esPixel esVector es3d kHab2 kDef kRel'.split(' '),
+  inf: [...Array(5)].flatMap((_, i) => [`s${i}q`, `s${i}a`, `s${i}b`]).concat(['llego'])
 };
 const DIC = {}; function idioma(l) { if (!TX[l]) l = 'es'; const r = {}; for (const q of ['es', l]) for (const g in CLAVES) { const v = TX[q][g].split('|'); CLAVES[g].forEach((k, i) => { if (v[i] !== undefined) r[k] = v[i].trim(); }); } Object.assign(DIC, r); if (typeof document !== 'undefined') document.documentElement.lang = l; }
 const T = (k, n) => (DIC[k] || k).replace('{n}', n);

@@ -1,16 +1,16 @@
-# Mazmorra Final · Biblia del juego (2.0)
+# Mazmorra Final · Biblia del juego (3.0)
 
-**En una frase:** una mazmorra que se sube peleando sala por sala, y al final queda tu casa.
+**En una frase:** el único que volvió de una expedición sube la mazmorra donde dejó a cinco personas, para decir por fin la verdad.
 
 ## El juego en un minuto
-Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se abre cuando no queda nadie. Saltar te vuelve intocable un instante. Pelear devuelve **energía** (para las armas) y da **éter** (para las cartas). Llegas al diamante y subes un piso. Las armas que saques con vida se quedan en tu arsenal.
+Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se abre cuando no queda nadie. Saltar te vuelve intocable un instante. Con el retrato de otra persona de tu escuadra, la cambias en plena pelea. Pelear devuelve **energía** (para las armas) y da **éter** (para las cartas). Llegas al diamante y subes un piso. Las armas que saques con vida se quedan en tu arsenal.
 
 ## Modos
 | Modo | Qué es |
 |---|---|
-| **Subir** | Cien pisos, diez mundos, diez jefes y la historia completa |
-| **Sin final** | Pisos generados, una vida, reliquias y encuentros. Cada intento es otra persona con su deseo; al cerrar queda una página escrita |
-| **La subida de hoy** | Un «sin final» igual para todo el mundo, con mejoras y cartas fijas |
+| **Historia** | Cien pisos, diez mundos, diez jefes, cinco decisiones y un final. *RPG de acción:* escuadra de tres, niveles y personajes a escala |
+| **Arcade** | *Lluvia de balas en píxel:* una vida, puntaje y combo. Tres formas: sin final, la subida de hoy (igual para todos) y diez jefes seguidos. Solo la luz del pecho recibe daño; rozar una bala suma |
+| **Libre** | El valle: 30 zonas abiertas, día y noche, diez guardianes, once fogatas para descansar y viajar, cinco familias que buscan un objeto y encargos sin fin |
 | **Tu cuaderno** | Editor de mapas con 40 casillas. Para compartir hay que terminarlo una vez |
 | **La barra** | «Tú» sube solo en una tira pequeña y junta oro. En Chrome y Edge de computador flota sobre todo |
 
@@ -31,13 +31,18 @@ Caminas con un dedo y tu arma apunta sola. Entras a una sala, se cierra, y se ab
 Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos pisos traen un giro: oscuridad, aviones, cofres que muerden o un borrador que te sigue.
 
 ## Sistemas
+- **Escuadra:** hasta tres personas en Historia y Libre. El relevo entra empujando y espera 3 segundos. Si alguien cae, entra quien siga en pie.
+- **Niveles (1 a 60) por persona:** más vida y daño. En el 4 llega la segunda habilidad; en el 8, la definitiva, que se carga peleando.
+- **Decisiones:** en los pisos 5, 15, 25, 35 y 45 le dices la verdad a alguien, o callas. Cambia su respuesta y una línea del final; nunca da ventaja.
+- **Ecos (9):** objetos de las otras historias del autor. No se explican ni dan nada (`PUENTE.md`).
+- **El valle:** un día dura siete minutos. Al caer vuelves a la última fogata y pierdes la mitad del oro sin guardar.
 - **Vida y escudo:** el daño gasta primero el escudo, que vuelve solo tras 3 segundos sin golpes. La vida no.
 - **Armas (20):** seis propias de cada héroe, que no gastan, y catorce por hallar, en cuatro rarezas. Se llevan dos. Salen de cofres, élites, salas y tienda. Hay fuego, hielo, veneno, rayos en cadena, explosiones y un agujero negro. Las de filo devuelven balas (hoja y katana).
 - **Energía:** empieza en 160 de máximo y sube con la mejora. Cada enemigo vencido devuelve 4; un élite, 14. Sin energía se pasa sola a la otra arma o al puño.
 - **Salas:** se cierran al entrar y se abren al limpiarlas. Desde el piso 5 puede llegar otra oleada. A los 75 segundos se abren igual: nadie queda encerrado.
 - **Élites:** desde el piso 6, con borde dorado: más vida, más daño y mejor botín.
 - **Tienda:** en algunos pisos, un mercader vende un arma, una poción y energía por oro.
-- **Héroes (6):** Explorador, Guardiana (piso 10), Bruja (piso 20), Sombra (4 jefes), Ingeniera (900 de oro) y Médico de la peste (400 enemigos). Cada quien con su vida, escudo, arma y habilidad.
+- **Personas (6):** Isidro Vela, Berta Quiroz (piso 5), Amparo Mosquera (15), Teo Lara (25), Nadia Orozco (35) y Julián Sáenz (45). Cada quien con su vida, escudo, arma, rostro y tres habilidades.
 - **Éter:** hasta 700. Sube al herir, vencer y abrir cofres.
 - **Cartas (14):** hasta tres por piso, con el costo y el nivel de las cartas dibujadas por el autor. El portal cuesta 4 de oro.
 - **Reliquias (8):** solo una por pedestal. En «Sin final» se acumulan.
@@ -58,8 +63,11 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 ## Accesibilidad
 Ataque automático, «camina por mí», tocar para caminar, zurdos, tamaño de botones y de texto, letra sencilla, contraste, menos movimiento, sin temblor, velocidad 50–100 %, daño 0–100 %, teclas a gusto, control, navegación de menús con teclado y control, avisos para lector de pantalla en los menús. *Falta:* la acción misma no se puede jugar con lector de pantalla.
 
+## Pantallas
+Se adapta de 280 a 2560 puntos de ancho: plegable cerrado y abierto, celular derecho y acostado, tableta, pantalla cuadrada, portátil, monitor ancho y televisor. Se puede girar, desplegar o cambiar el tamaño en plena partida sin perderla. En pantallas grandes, letra y controles crecen para verse de lejos. Se juega con dedo, teclado, ratón o control. Comprobar: `npm run prueba:formatos`.
+
 ## Secretos
-Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Los adornos «Patito», «Gorra roja» y «Lápiz» son guiños a los dibujos de la infancia del autor.
+Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Cada eco está en un piso y en una zona del valle. Los adornos «Patito», «Gorra roja» y «Lápiz» son guiños a los dibujos de la infancia del autor.
 
 ## Por dentro
 | Archivo | Qué hace |
@@ -68,6 +76,10 @@ Las cajas de madera se rompen a golpes. Cada mundo esconde dos notas. Los adorno
 | `src/datos.js` | Mundos, enemigos, jefes, cartas, armas, héroes, adornos |
 | `src/niveles.js` | Generador, salida garantizada, mapas del autor, códigos `MF1.` |
 | `src/juego.js` | La simulación a 60 pasos por segundo, sin pantalla, y el caminante |
+| `src/accion.js` | Escuadra, niveles, habilidades, combo y puntaje |
+| `src/mundo.js` | El valle, sus zonas y los ecos |
+| `src/retrato.js`, `cuerpo.js` | Rostros y cuerpos articulados: ilustración, píxel, vectorial y 3D |
+| `src/modos.js` | Escenas, arcade, valle y sus pantallas |
 | `src/pixel.js`, `vista.js` | Todo el pixel art por código y la vista de tres cuartos |
 | `src/sonido.js` | Música y efectos generados |
 | `src/controles.js`, `ui.js`, `editor.js`, `tira.js`, `principal.js` | Entradas, pantallas, editor, barra y bucle |

@@ -1,20 +1,38 @@
 # Investigación, mercado, patentes y actualidad
 
-Corte: 28 de diciembre de 2026. Lo marcado con † viene de blogs o de fuentes que no pude confirmar en el original.
+Corte: 30 de diciembre de 2026. Lo marcado con † viene de blogs o de fuentes que no pude confirmar en el original.
 
-## Qué se aprendió de otros juegos
-Solo mecánicas y lecciones. Ningún material ajeno entró al proyecto.
+## Qué se aprendió de cada juego
+Solo mecánicas y lecciones; ningún material ajeno entró al proyecto. Leído en reseñas, charlas de sus autores y tiendas: **no se jugaron**.
 
-| Juego | Lección | Cómo quedó aquí |
+| Juego | Qué hace bien | Cómo quedó aquí |
 |---|---|---|
-| Spelunky | Pisos hechos de salas con una [ruta que siempre llega](https://tinysubversions.com/spelunkyGen/) | Árbol de salas; la salida se comprueba con llaves y botones |
-| Soul Knight | Partida corta, puntería ayudada, un dedo | Ataque automático y pisos de uno a tres minutos |
-| Level Devil | La sorpresa da risa si se repite rápido | Cofres que muerden, pisos falsos, reintento inmediato |
-| Dark Souls | El jefe enseña con sus avisos | Todo ataque se anuncia con forma y color |
-| Monument Valley, Journey, Alto | Calma y emoción sin discursos | Textos de una o dos frases, final en silencio |
-| Hunter Assassin | Leer la mirada del enemigo | Enemigos que avisan cuando te ven |
-| Geometry Dash | Los niveles de la gente alargan la vida del juego | Editor; para compartir hay que terminarlo |
-| [Task Bar Hero](https://store.steampowered.com/app/3678970) | La tira gusta por su arte y su bucle; las quejas vienen del saldo de Steam | Hay tira y da oro del juego, nunca dinero |
+| Marvel Future Fight | Escuadra de tres y [cambio en plena pelea](https://techraptor.net/content/marvel-future-fight-review-make-super-team), con niveles por persona | Historia y Libre: tres retratos, relevo que empuja, dos habilidades y definitiva (`accion.js`) |
+| Soul Knight | [Salas que se cierran](https://soul-knight.fandom.com/wiki/Game_Mechanics), escudo que vuelve, energía | Las salas y el modo Arcade, en píxel compacto |
+| League of Legends | [Claridad](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/): la silueta se reconoce antes que el detalle | Cada persona tiene silueta, color y gesto propios; cuatro acciones con espera visible |
+| Zelda: Breath of the Wild | [Triángulos](https://gmtk.substack.com/p/how-nintendo-solved-zeldas-open-world) que tapan y prometen algo detrás | El valle: 30 zonas con bosques y muros que esconden fogatas, cofres y guardianes |
+| Dark Souls | [Hogueras](https://www.gamedeveloper.com/design/9-things-we-can-learn-about-game-design-from-dark-souls): descansar tiene consecuencias | Fogatas que curan y reviven a las criaturas; al caer, vuelves a la última |
+| Minecraft | [Día y noche, biomas](https://gamedeveloper.com/design/letting-the-player-craft-their-own-experience) | Un día dura siete minutos; de noche salen más criaturas y más fuertes |
+| Dungeons & Dragons | [Combate, exploración y trato](https://www.dndbeyond.com/posts/693-lets-design-an-adventure-encounters-and-the-three) | Pelear, recorrer el valle y hablar con su gente |
+| Spelunky 2 | Pisos por salas con [ruta que siempre llega](https://tinysubversions.com/spelunkyGen/); [complejidad con piezas simples](https://gamedeveloper.com/design/how-i-spelunky-i-s-designer-set-out-to-create-complexity-with-simplicity) | Árbol de salas; la salida se comprueba con llaves y botones |
+| Super Mario 3D World | [Presentar, desarrollar, torcer y cerrar](https://www.engadget.com/2015/03/17/super-mario-3d-world-design/) una idea | Cada trampa aparece sola antes de mezclarse |
+| Sonic | [Rutas alta y baja](https://griminpink.substack.com/p/a-quick-and-dirty-path-analysis-of) | Ramas opcionales con cofres |
+| Level Devil | [La sorpresa da risa](https://store.steampowered.com/app/3242750/Level_Devil/) si se repite rápido | Cofres que muerden, pisos falsos, reintento inmediato |
+| Adventure (Atari) | [El primer secreto escondido](https://en.wikipedia.org/wiki/Adventure_(1980_video_game)) | Nueve ecos fuera del camino |
+| Indiana Jones and the Great Circle | [Mirar y anotar](https://pcgamer.com/games/adventure/indiana-jones-and-the-great-circle-review) antes que pelear | Hojas y objetos que cuentan la historia |
+| Journey, Monument Valley | [Emoción sin discursos](https://adventuregamers.com/article/designing_journey) | Escenas de una o dos frases y final en silencio |
+| Alto’s Odyssey | [La luz cuenta la hora](https://www.imore.com/the-evolution-altos-odyssey-q-and-a) | Luz que cambia con el día |
+| Shadow Fight | [Peso y alcance de cada arma](https://www.gameloop.com/blog/games/Shadow-Fight-2-Review) | Tajo en tres poses, con cuerpo articulado |
+| Pokémon | [Encariñarse con el equipo](https://www.gamedeveloper.com/business/in-depth-i-pokemon-i-and-how-familiarity-breeds-content) | Niveles por persona. Sin capturas |
+| Stardew Valley, Graveyard Keeper | [Un pueblo con encargos](https://www.pcgamer.com/games/life-sim/graveyard-keeper-will-i-like/) | Cinco familias y el tablón de Sofía |
+| Geometry Dash | [El editor](https://www.robtopgames.com/files/GDEditor.pdf) alarga la vida del juego | Tu cuaderno; para compartir hay que terminarlo |
+| Task Bar Hero, Tiny Pasture | [Compañía en la barra](https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero) | La tira. Da oro del juego, nunca dinero |
+| Bullet Echo | [Ver solo lo que alumbras](https://www.zeptolab.com/games/bulletecho) | Pisos a oscuras |
+| The Trail, Grand Mountain Adventure | [Caminar como descanso](https://techraptor.net/gaming/reviews/grand-mountain-adventure-wonderlands-review) | El valle se recorre sin reloj |
+| Among Us | [Alguien no es quien parece](https://www.pcgamer.com/among-us-works-because-its-a-board-game-in-disguise) | El enemigo que se transforma en ti, dibujado por el autor de niño |
+
+**Mirados, sin nada nuevo que tomar:** [Defilade](https://apkpure.com/defilade/com.rbgames.defilade), [Climb! A Mountain in Your Pocket](https://apps.apple.com/us/app/id1202905758), [Hang Line](https://www.pocketgamer.com/hang-line/review/), [Power Pamplona](https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/PowerPamplona), [Fez](https://mechanicsofmagic.com/2026/08/12/critical-play-fez-2/).
+**Sin fuente confiable:** Vector, Hunter Assassin, Die Again y Level Devil 2. No se afirma nada sobre ellos.
 
 ## Mercado
 - **El género crece y se llena.** Unos [400 millones de dólares en Steam en 2025, 80 % más](https://tech4gamers.com/roguelikes-steam-500m-2026), con 1.926 lanzamientos frente a 432 en 2021. Hay público, pero hay que distinguirse en tres segundos.

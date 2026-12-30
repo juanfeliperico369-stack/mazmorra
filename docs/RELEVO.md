@@ -5,9 +5,9 @@
 ## Prompt maestro
 *Cópialo entero en la IA que siga.*
 
-> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un roguelite de acción en pixel art oscuro donde la mazmorra se sube. **No es un juego para niños:** la estética se inspira en Soul Knight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
+> Tomas el mando de **Mazmorra Final** (repositorio `juanfeliperico369-stack/mazmorra`), un juego de acción con tres modos (Historia, Arcade y Libre) donde la mazmorra se sube. **No es un juego para niños:** la historia es madura y seria, y los personajes tienen caras reales y cuerpos articulados a escala; la inspiración es Soul Knight y Marvel Future Fight, con diseño propio; de los dibujos de infancia del autor solo se usan los mapas y las cartas. Trabajas para su autor, que no es programador: háblale en español de Colombia, claro y corto.
 >
-> **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md` y sus notas finales.
+> **Antes de tocar nada** lee `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN-VIVO.md` y `docs/BIBLIA.md`. Usa la skill `mazmorra-desarrollo`. Si vas a escribir historia, lee también `docs/HISTORIA.md`, con sus notas finales, y `docs/PUENTE.md`.
 >
 > **Tres propósitos:** cada versión profesional y completa, nunca una demo; diseño original, inspirado y jamás copiado; un juego divertido, intuitivo y profundo.
 >
@@ -29,15 +29,16 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 2.0.0** (29‑dic‑2026): estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
+**Versión 3.0.0** (30‑dic‑2026): tres modos, escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
 - Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 66, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
+- Las 30 zonas del valle, de día y de noche, tienen los pasos abiertos y todo a mano. Los diez jefes y el arcade corren sin errores con jugadas automáticas.
 - Todas las pantallas abren sin errores en Chromium, en cuatro tamaños (360 × 640 a 1280 × 720) y cuatro idiomas (es, en, ru, hi).
 - La APK compila y su firma verifica.
 
 **No comprobado**
-- **Nadie ha jugado los 100 pisos a mano.** La dificultad está ajustada con el caminante.
+- **Nadie ha jugado los 100 pisos, el valle ni el arcade a mano.** El caminante mide la dificultad con una sola persona y sin niveles: con la escuadra completa la Historia será más fácil. Ajustar jugando.
 - **Nadie ha oído la música ni los efectos.**
 - No se ha instalado la APK en un celular ni abierto el juego en un iPhone. El programa de Mac no se ha abierto: la máquina de GitHub no arrancó. Windows y Linux sí abrieron.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
@@ -51,6 +52,7 @@
 | Armar la web | `npm run construir` → `dist/web/` |
 | Prueba corta | `npm run prueba` |
 | Los cien pisos | `npm run prueba:todo` |
+| Doce tamaños de pantalla | `NODE_PATH=$(npm root -g) npm run prueba:formatos` |
 | Navegador | `NODE_PATH=$(npm root -g) npm run prueba:navegador` |
 | Sitio con página y descargas | `node tools/sitio.mjs` → `dist/sitio/` |
 | Todo en un HTML | `node tools/todo.mjs` → `dist/Mazmorra-Final-TODO.html` |
