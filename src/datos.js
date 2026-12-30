@@ -51,6 +51,13 @@ const ARMAS = {
 const RAREZA = ['#c8ccd8', '#6fd07a', '#5aa8ff', '#c07aff', '#ffae3a'];
 /* Héroes: vida y escudo de partida, arma propia y una habilidad con su espera en segundos */
 const HEROES = { explorador: { vida: 0, esc: 30, v: 1, arma: 'pistola', cd: 13, k: 'piso', n: 0 }, guardiana: { vida: 25, esc: 60, v: .92, arma: 'hoja', cd: 16, k: 'piso', n: 5 }, bruja: { vida: -15, esc: 25, v: 1, arma: 'baculo', cd: 12, k: 'piso', n: 35 }, sombra: { vida: -10, esc: 20, v: 1.14, arma: 'shuriken', cd: 10, k: 'piso', n: 25 }, ingeniera: { vida: 0, esc: 35, v: 1, arma: 'clavos', cd: 15, k: 'piso', n: 15 }, medico: { vida: 15, esc: 25, v: .98, arma: 'jeringa', cd: 18, k: 'piso', n: 45 } };
+/* Cuatro esencias. Cada persona trae la suya; dos distintas sobre el mismo enemigo reaccionan. El número de la reacción es la suma de las dos */
+const ESENCIAS = { brasa: { n: 1, col: '#ff8a3a' }, escarcha: { n: 2, col: '#8fe0ff' }, chispa: { n: 4, col: '#c79aff' }, savia: { n: 8, col: '#8fe07a' } };
+for (const [k, l] of Object.entries({ brasa: 'explorador ingeniera', escarcha: 'guardiana', chispa: 'bruja', savia: 'sombra medico' })) for (const id of l.split(' ')) HEROES[id].es = k;
+const esenciaDe = D => D.quema ? 'brasa' : D.hiela ? 'escarcha' : D.cadena ? 'chispa' : D.veneno ? 'savia' : '';
+const REACCION = { 3: '#ffd9c0', 5: '#ffb03a', 9: '#ff6a3a', 6: '#b8c8ff', 10: '#a8ffc8', 12: '#d8ff6a' };
+/* la cocina: lo que da cada clima (climas i e i + 5) y los cinco platos, con dos de cada ingrediente */
+const PLATOS = [{ id: 'caldo', de: [0, 4] }, { id: 'guiso', de: [1, 2] }, { id: 'pan', de: [3, 0] }, { id: 'infusion', de: [2, 3] }, { id: 'sopa', de: [1, 4] }];
 const RELIQUIAS = ['corazon', 'punta', 'zapatos', 'tintero', 'iman', 'grapa', 'pan', 'hoja'];
 const MEJORAS = { vida: '#c8202f', filo: '#2536a8', balas: '#8a8a8f', tinta: '#7a3cc4' };
 const costoMejora = n => 25 + n * 14;
