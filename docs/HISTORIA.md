@@ -2,112 +2,102 @@
 
 *Cuenta toda la trama, incluido el final. Si quieres descubrirla jugando, vuelve cuando llegues al piso 100.*
 
-## Antes del primer trazo
+## Febrero de 1987
 
-Una tarde, a los ocho años, alguien se sentó en la mesa de la cocina con un cuaderno, un bolígrafo azul y una caja de crayolas a la que ya le faltaba el rojo. En la estufa se hacían las onces. Le preguntaron qué iba a dibujar.
+Seis personas entraron a la Mazmorra. Salió una.
 
-—Una mazmorra.
+El que salió se llamaba Isidro Vela, tenía treinta y tres años y dirigía la expedición. Contó que hubo un derrumbe, que el arco cayó, que no hubo tiempo. Firmó un informe con cinco fallecidos. Le dieron una medalla, le pusieron su nombre a una calle y durante el resto de su vida tuvo un puesto en todas las mesas.
 
-—¿Y cómo termina?
-
-—No sé. Hay que subirla.
-
-Dibujó una casa torcida que mordía, un tiranosaurio, un cerebro malvado, cartas con su costo y su nivel, un tablero negro de cien casillas. Dibujó un muñeco de palitos y, para que nadie se confundiera, puso una flecha y escribió: «Tú». En una esquina, por si el muñeco se aburría, hizo un caracol.
-
-Después lo llamaron a comer, y el cuaderno se quedó sin final.
+Lo que no contó cabía en una frase: el arco todavía aguantaba cuando él cerró la puerta.
 
 ## Las criptas
 
-Tú despiertas en el fondo. Hay huesos, piedra húmeda y antorchas que nadie encendió. En el muro, una flecha y una sola palabra: «Tú». No recuerdas cómo llegaste, pero la letra te suena.
+Isidro despierta al fondo, con setenta y un años en los huesos y un caracol al lado. El caracol se llama Despacio y lo trata de usted.
 
-El caracol te estaba esperando. Se llama Despacio, y lo primero que hace es corregirte la idea:
+—Usted cerró esta puerta, don Isidro. Ahora toca abrirla por dentro.
 
-—Esta mazmorra no se baja. Se sube. Y no corras.
+La primera guardiana es una casa a la que le tuvo miedo toda la vida. Cuando por fin entra, está vacía. Del otro lado de la puerta hay una mujer con la espalda contra la piedra. Es Berta Quiroz. Lleva treinta y ocho años sosteniéndola.
 
-Arriba de todo, dice, hay un diamante. Arriba de todo queda tu casa.
+—Pensé que ibas a volver con ayuda —dice.
 
-La primera puerta la cuida una casa torcida que de niño te quitaba el sueño. Peleas con ella hasta que se dobla por sus propias líneas y te cabe en el bolsillo. Nunca estuvo embrujada. Estaba vacía, y eso daba miedo.
+Él puede decirle la verdad o puede callar. Esa pregunta se va a repetir cinco veces, con cinco caras.
 
 ## Las fraguas
 
-Se acaba la piedra fría y empieza la lava. Todo arde y nada se consume: son las rabias que nunca dijiste, forjadas al rojo vivo. Preguntas si hay que apagarlas. Despacio lo piensa una hora entera.
+Amparo Mosquera, ingeniera, conserva su cuenta en la pared: el arco aguantaba dos horas más. Se lo dijo a Isidro y nunca supo si la oyó. La oyó. En el informe, él escribió que el arco se había caído, y ella ha pasado todos estos años creyendo que calculó mal.
 
-—Hay que mirarlas.
-
-Detrás del Monstruo de Fuego encuentras una piedra gris, cansada de arder. Le das la mano. Se enfría.
+Debajo del Monstruo de Fuego hay una piedra gris. Es la rabia de las familias, y él la cargó sin preguntar de quién era.
 
 ## El tablero negro
 
-Siguen losas negras con líneas rojas. Abajo dice GO; arriba, FIN. Las escaleras te suben y los toboganes te devuelven, y no hay quién tire el dado por ti. Te caes tantas veces que dejas de contarlas.
-
-—Caer no es volver al comienzo —dice Despacio—. Vuelves sabiendo dónde estaba el tobogán.
-
-El guardián tiene tres cabezas, y cada una quiere ir para un lado distinto. Así se ve una duda cuando por fin la miras de frente.
+Teo Lara tenía veinticuatro años y tomó la foto de la expedición. Por eso en la foto hay cinco, y por eso los periódicos nunca contaron bien. Pregunta si alguien preguntó por él. Su mamá escribió once cartas. Isidro no contestó ninguna.
 
 ## La selva perdida
 
-La selva se tragó un templo, y el templo sigue respirando debajo. Huele a lluvia vieja. Al fondo algo pisa fuerte. Es el tiranosaurio, y tú lo hiciste enorme para que te cuidara. Se te había olvidado decírselo. Cuando se lo dices, baja la cabeza.
+Nadia Orozco hablaba cuatro lenguas y en las cuatro le gritó que no cerrara.
+
+—¿En cuál lo entendiste?
+
+En todas.
+
+El tiranosaurio que cuida ese mundo no era un monstruo. Era alguien que se había quedado.
 
 ## La ciudad de noche
 
-Luego vienen las ventanas prendidas de gente que no te conoce. En esta ciudad trabajaste y corriste, y miraste el reloj más que el cielo. Aquí metiste el cuaderno en un cajón y dijiste «después».
+Aquí lo aplaudieron. Aquí aprendió a llegar tarde a su casa, a dejar mensajes que decían «hoy no alcanzo» y a que su hija Elena le guardara torta hasta el martes. Al quitarle la máscara al Ninja Destructor encuentra su propia cara a los treinta y tres, con la prisa intacta.
 
-Alguien se mueve cada vez que tú te mueves, con tu misma prisa. Cuando le quitas la máscara al Ninja Destructor, tiene tu cara de los treinta y cuatro.
-
-—Perdón por el afán —dice, y se sienta a descansar por primera vez.
+Julián Sáenz, el médico, tenía la pierna atrapada. Vio alejarse la linterna de Isidro. Siempre supo lo que había pasado. Quería oírlo de él, no castigarlo.
 
 ## Las ruinas del cielo
 
-Hay columnas rotas encima de las nubes, y lo de abajo se ve borroso y da ternura. Unas luces bajan, señalan, preguntan y se equivocan. No vienen a llevarse nada. Iban perdidos y vieron una luz prendida: la tuya. Desde esa distancia, te explican, todavía te ven con ocho años.
+Desde arriba se ve la montaña entera, y la puerta es apenas un punto. Por primera vez se oye otra voz, lejos, como detrás de una pared.
+
+—Papá, soy Elena. Estoy aquí. La enfermera dice que a lo mejor me oyes.
 
 ## La biblioteca prohibida
 
-Hay renglones hasta el horizonte. Aquí está todo lo que aprendiste y, en el sótano, todo lo que diste por sabido. Por eso el piso cede justo donde no tenías dudas.
-
-El Cerebro Maligno repite una sola pregunta: «¿Y si nada valió la pena?». Buscas la respuesta por todos los estantes. No aparece. Un día dejas de contestarle, sigues caminando, y la pregunta se queda hablando sola.
+Está todo lo que se escribió sobre la expedición. Casi todo lo escribió él. Once ediciones de un libro que dice «no hubo tiempo» y una nota al margen, de su puño y letra: «sí hubo». El Cerebro Maligno repite una sola frase, «No podías saberlo». Es cierta: nadie sabía cuánto iba a durar aquello. Tampoco es toda la verdad.
 
 ## La fiebre
 
-Los muros son ahora de azulejo frío, con luz de hospital. Se oye un pitido lejos, al ritmo de tu pecho, y Despacio no hace chistes.
+Los muros son de azulejo, y un aparato marca el ritmo de su pecho. Hay una cama. Ha sido una vida larga y su hija le tiene la mano. La Mazmorra es el camino que recorre por dentro mientras amanece.
 
-Ya lo sospechabas. Hay una cama, una ventana y una mano que sostiene la tuya. Has vivido muchos años, y esta noche es la última. La mazmorra es lo que recuerdas mientras amanece.
+—No tienes que contarme nada, papá.
 
-Al Virus lo enfrentas y no lo derrotas del todo. Hay cosas que se enfrentan así. Respiras mejor. La mano sigue ahí.
+—Quiero contarle cómo fue. No como lo conté siempre. Como fue.
 
 ## El olvido
 
-Empiezan a faltar pedazos: un nombre, una calle, el final de una canción. Algo viene borrando detrás de ti. Le preguntas a Despacio si se puede llegar antes, saltarse lo que falta.
-
-—No —dice—. Esa puerta no se abre por afán. Solo se abre cuando el camino está andado entero.
-
-Entonces andas lo que falta. La Cosa Rara que te sale al paso está hecha de todo lo que dejaste sin terminar. Le pones un nombre y deja de dar miedo. Y entiendes algo: lo que tú olvidas, alguien te lo está guardando.
+Se le van las calles, las fechas, un apellido. Pregunta si se puede llegar antes, y Despacio le dice que no: esa puerta no se abre por afán, se abre cuando el camino está andado entero. Teo le ayuda a decir su nombre completo. Lo dicen juntos.
 
 ## El paraíso
 
-Los últimos pisos son de acuarela, todavía húmeda. Está guardada toda la luz que gastaste. Solo falta una cosa por enfrentar, y es la más vieja: lo que había antes del primer trazo. De niño le decías El Devorador. Se llama La Nada.
+Suben los seis. Arriba no hay trono ni tesoro. Hay una hoja, un lápiz y La Nada, que no tenía cara porque era el informe sin nombres. Se vence prendiendo las luces, una por una, hasta que se puede leer.
 
-La golpeas y no pasa nada, claro. Entonces prendes las luces, una por una, hasta que hay una por cada piso que subiste. Queda hermosa.
+—No vinimos a perdonarte, Vela —dice Berta—. Vinimos a que quede escrito.
 
-Arriba no hay trono ni tesoro. Hay una mesa de cocina, la luz de las cuatro de la tarde y un diamante de papel que recortaste hace toda una vida. Es tu casa. Siempre fue esta.
+En el cuarto, Isidro mueve los labios y Elena escribe. Berta Quiroz. Amparo Mosquera. Teo Lara. Nadia Orozco. Julián Sáenz. Isidro Vela, que cerró la puerta.
 
-En el cuarto amanece. Tu vida termina como terminan los buenos dibujos: sin que le falte nada. La mano te acompaña hasta el final.
+Desde el último escalón se ve su casa, con la puerta abierta y la luz de la cocina prendida. No alcanza a entrar. No hace falta: toda la vida creyó que su casa era el lugar adonde iba a volver, y resultó ser el camino en el que por fin dijo la verdad.
 
-## Y después
+Amanece. Elena no le suelta la mano hasta mucho después.
 
-Despacio se queda abajo, junto a la cama, porque alguien tiene que cuidar el cuaderno. No pasa mucho tiempo antes de que alguien de ocho años lo encuentre, lo abra por la mitad y pregunte si quedan hojas.
+## El valle, 1994
 
-Quedan.
+Hay una historia más, en medio de aquella vida. Siete años después de la expedición, Isidro volvió solo al valle, al pie de la Mazmorra. No llevó discurso. Buscó lo que los cinco habían dejado: una cámara, una brújula, una libreta, unas gafas, una regla de cálculo. Lo entregó, casa por casa, a quienes se habían quedado esperando.
 
-Desde ese día, cada persona que lo encuentra sube a su manera. Una quería llevarle el diamante a su mamá y le llevó la historia, que pesa menos y dura más. Otra quería perderle el miedo a la oscuridad y aprendió a llevar la luz, que no es lo mismo. Cada una escribe su página y la cierra. La mazmorra no se acaba, porque siempre hay quien la siga dibujando.
-
-La siguiente hoja es la tuya.
+La última noche, Prudencia, la mamá de Teo, puso seis platos. Él no fue capaz de decirles la verdad. Pero se sentó a la mesa.
 
 ---
 
 ## Notas para quien siga la historia
 
-- **La muerte aquí es la de una vida larga, acompañada y en paz.** Nunca se presenta como escape ni como premio por apurarse. Lo dice Despacio en el mundo 9, y ninguna versión puede contradecirlo.
-- **«Tú» no tiene nombre, género ni edad en pantalla.** Cualquiera cabe.
-- **El paraíso no es de ninguna religión.** Es la cocina.
-- **Los enemigos no son malos:** cada jefe era un miedo, un cuidado o un pendiente.
-- **Dónde aparece:** dos viñetas al entrar a cada mundo, una al vencer a su jefe, dos notas escondidas por mundo y el final. «La historia», en el menú, guarda lo leído.
+- **Es para personas adultas y jóvenes.** Seria, contenida, sin moraleja y sin sangre gratuita. Narrador de usted; los compañeros lo tutean y le dicen Vela.
+- **La muerte es la de una vida larga y acompañada.** Nunca se muestra como escape, premio ni castigo. Despacio lo dice en el mundo 9 y nada puede contradecirlo.
+- **Nadie lo perdona.** La redención es decir la verdad y que quede escrita, no que se la agradezcan.
+- **La decisión** (decir o callar, pisos 5, 15, 25, 35 y 45) cambia la respuesta de cada quien y una línea del final. No da ventaja ni cierra pisos.
+- **«Paraíso» y «hogar»:** no son de ninguna religión. Son el camino.
+- **Los guardianes no son malos:** cada uno era un miedo, un cuidado o un pendiente. Sus nombres vienen de los dibujos de infancia del autor; en la historia, la Mazmorra también fue dibujada por una niña de ocho años, Elena.
+- **Cómo se hila con el modo Libre:** ocurre en 1994, antes del final. Los cinco caminan con él y nadie más los ve.
+- **El puente con las otras historias:** `docs/PUENTE.md`. Si se quitan los nueve ecos, aquí no falta nada.
+- **Dónde está el texto:** `src/textos/`, claves `m0a`…`m92`, `d0v`…, `fin1`…, `lib1`, `ve0a`… y `eco0`…; quién habla y con qué gesto, en `HABLA` (`src/modos.js`).

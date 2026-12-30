@@ -44,7 +44,7 @@ const ARMAS = {
 };
 const RAREZA = ['#c8ccd8', '#6fd07a', '#5aa8ff', '#c07aff', '#ffae3a'];
 /* Héroes: vida y escudo de partida, arma propia y una habilidad con su espera en segundos */
-const HEROES = { explorador: { vida: 0, esc: 30, v: 1, arma: 'pistola', cd: 13, k: 'piso', n: 0 }, guardiana: { vida: 25, esc: 60, v: .92, arma: 'hoja', cd: 16, k: 'piso', n: 10 }, bruja: { vida: -15, esc: 25, v: 1, arma: 'baculo', cd: 12, k: 'piso', n: 20 }, sombra: { vida: -10, esc: 20, v: 1.14, arma: 'shuriken', cd: 10, k: 'jefes', n: 4 }, ingeniera: { vida: 0, esc: 35, v: 1, arma: 'clavos', cd: 15, k: 'oro', n: 900 }, medico: { vida: 15, esc: 25, v: .98, arma: 'jeringa', cd: 18, k: 'bajas', n: 400 } };
+const HEROES = { explorador: { vida: 0, esc: 30, v: 1, arma: 'pistola', cd: 13, k: 'piso', n: 0 }, guardiana: { vida: 25, esc: 60, v: .92, arma: 'hoja', cd: 16, k: 'piso', n: 5 }, bruja: { vida: -15, esc: 25, v: 1, arma: 'baculo', cd: 12, k: 'piso', n: 35 }, sombra: { vida: -10, esc: 20, v: 1.14, arma: 'shuriken', cd: 10, k: 'piso', n: 25 }, ingeniera: { vida: 0, esc: 35, v: 1, arma: 'clavos', cd: 15, k: 'piso', n: 15 }, medico: { vida: 15, esc: 25, v: .98, arma: 'jeringa', cd: 18, k: 'piso', n: 45 } };
 const RELIQUIAS = ['corazon', 'punta', 'zapatos', 'tintero', 'iman', 'grapa', 'pan', 'hoja'];
 const MEJORAS = { vida: '#c8202f', filo: '#2536a8', balas: '#8a8a8f', tinta: '#7a3cc4' };
 const costoMejora = n => 25 + n * 14;

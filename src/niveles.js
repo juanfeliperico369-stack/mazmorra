@@ -3,7 +3,7 @@
    O hueco · f piso falso · ~ barro · i hielo · t torreta · m mazo · S inicio · X diamante · $ oro · T cofre · + vida · b 8 balas · M 100 balas
    P pedestal (solo elige una) · n nota · 0-9 enemigos · @ jefe */
 const LETRAS = '.#c^!DKGBudlrHOf~itmSX$T+bMPn0123456789@';
-const SOLIDO = { '#': 1, c: 1, D: 1, G: 1, t: 1 }, PASA_BFS = c => c !== '#' && c !== '!' && c !== 'O' && c !== 't' && c !== 'm';
+const SOLIDO = { '#': 1, c: 1, D: 1, G: 1, t: 1, a: 1 }, PASA_BFS = c => c !== '#' && c !== '!' && c !== 'O' && c !== 't' && c !== 'm';
 const SALAS = [ /* 9 × 7. e enemigo · x trampa del mundo · p muro a veces · $ oro */
   ['.........', '.........', '..e......', '.........', '......e..', '.........', '.........'],
   ['.........', '.##...##.', '.#..e..#.', '.........', '.#..$..#.', '.##...##.', '.........'],
@@ -100,7 +100,8 @@ const MAPAS = {
 function deFilas(o, n) { const w = o.f[0].length; return { w, h: o.f.length, t: o.f.join('').split(''), mundo: o.mundo, n, giro: '', autor: true }; }
 /* pisos que con su semilla normal salían injustos: se les cambia el dibujo */
 const OTRA_SEMILLA = { 44: 6, 68: 5, 83: 9, 85: 11, 66: 4 };
-function nivelCampana(n) { const mundo = Math.floor((n - 1) / 10); if (MAPAS[n]) return deFilas(MAPAS[n], n); if (n % 10 === 0) return arena(n, mundo, azar(n)); return generar(n, 40503 * n + 11 + (OTRA_SEMILLA[n] || 0) * 1000003, mundo); }
+const nivelCampana = n => ponEco(nivelBase(n), n);
+function nivelBase(n) { const mundo = Math.floor((n - 1) / 10); if (MAPAS[n]) return deFilas(MAPAS[n], n); if (n % 10 === 0) return arena(n, mundo, azar(n)); return generar(n, 40503 * n + 11 + (OTRA_SEMILLA[n] || 0) * 1000003, mundo); }
 function nivelInfinito(piso, semilla) { const R = azar(semilla + piso * 104729), n = piso + 4, tramo = Math.floor((piso - 1) / 5), mundo = azar(semilla ^ tramo * 31337).ent(0, 9); if (piso % 10 === 0) return arena(n, mundo, R); const L = generar(n, Math.floor(R() * 1e9), mundo);
   if (piso % 3 === 1 && piso > 1 && !L.t.includes('P')) { const i = L.t.indexOf('S'), x = i % L.w, y = i / L.w | 0; [-1, 0, 1].forEach(d => { const j = (y + 1) * L.w + x + d; if (L.t[j] === '.' || L.t[j] === '$') L.t[j] = 'P'; }); } return L; }
 

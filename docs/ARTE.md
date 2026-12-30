@@ -11,6 +11,15 @@
 - **Balas enemigas:** siempre rojas con centro blanco. Ninguna del jugador es así.
 - **Interfaz:** paneles violeta casi negro, dorado para lo importante, letra de píxeles en títulos y botones, letra corriente en los textos largos.
 
+## Las personas (3.0)
+Primero la ilustración, después todo lo demás. Cada persona tiene una **ficha** (`FICHA`, `src/retrato.js`): edad, piel, nariz, cejas, arrugas, pelo y ropa. De esa misma ficha salen:
+
+1. **La ilustración** vectorial, con tinta y sombra de novela gráfica, y cinco gestos.
+2. **El retrato en píxel**, sacado de la ilustración.
+3. **El cuerpo articulado** (`src/cuerpo.js`): un esqueleto con cuello, hombros, codos, manos, cadera, rodillas y pies. La misma pose se dibuja en píxel, en vectorial o en 3D con volumen y luz.
+
+**Dos formas.** Historia y Libre usan cuerpos a escala humana, cerca de siete cabezas de alto. Arcade usa un cuerpo compacto, que se lee mejor entre cien balas. En Ajustes → Dibujo se elige píxel, vectorial, 3D o automático.
+
 | Mundo | Suelo y muros | Luz |
 |---|---|---|
 | Las criptas | Losa con musgo, ladrillo | Antorcha |
