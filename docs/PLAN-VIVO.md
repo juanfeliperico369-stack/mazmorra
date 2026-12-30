@@ -71,6 +71,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Jugar en la barra de tareas y en las notificaciones | Completado; sin probar en aparato real | 6.0.0: tira siempre visible en computador y la ronda por turnos en Android y Chrome. En iPhone las notificaciones no traen botones |
 | Volver a las referencias con partidas reales | En parte | YouTube no abre desde aquí: solo fotogramas y reseñas. Con capturas tuyas se afina más |
 | Controles más detallados, originales e intuitivos (30‑dic) | Completado; falta tu opinión | 6.0.0: el reloj de latón. `BIBLIA.md`, «Los controles» |
+| Reporte completo y entrega de todo (30‑dic) | Completado | `REPORTE.md` |
 | iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
 | Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
 | Página oficial | Completado | https://juanfeliperico369-stack.github.io/mazmorra/ · se actualiza sola al unir a `main` |

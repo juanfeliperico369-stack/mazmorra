@@ -6,7 +6,7 @@ Ordenadas por lo que darían frente a lo que cuestan.
 2. **Cuaderno impreso.** PDF de hojas cuadriculadas con la leyenda de las casillas, gratis, para dibujar mapas en papel. Buen material para colegios y prensa.
 3. **Mapa de la semana.** Uno de la comunidad dentro del juego en cada actualización, con el permiso y el nombre que su autor quiera.
 4. **Dos personas en la misma pantalla.** Una es «Tú» y otra es Despacio, con control.
-5. **La siempre encima en computador.** Que la ventana pequeña del programa quede fija sobre las demás en Windows.
+5. **Siempre encima en computador (hecha en la 6.0).** Que la ventana pequeña del programa quede fija sobre las demás en Windows.
 6. **Un cuaderno de más.** Mundo 11 con materiales nuevos (plastilina, collage), gratis para quien ya tenga el juego.
 7. **Repetición de la mejor subida,** como dibujo animado para compartir.
 
