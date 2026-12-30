@@ -29,7 +29,7 @@
 > Empieza por la sección «Lo que sigue» de `docs/PLAN-VIVO.md`. Pregunta solo lo que no puedas decidir; anótalo en `docs/PREGUNTAS-PENDIENTES.md` y sigue.
 
 ## Estado
-**Versión 4.2.0** (30‑dic‑2026): editor completo (`src/editor.js`) y aspecto por persona (`P.look`, `luce()` en `src/base.js`, `TRAJES` y `vestido()` en `src/retrato.js`). Los códigos `MF1` llevan opciones al final solo si las hay; los viejos sirven igual, y no se cambia el orden de `LETRAS` ni de `GIROS`. **La 4.1.0:** el color vuelve al valle por etapas (`temple` en `src/vista.js`, `colorZ` en `src/modos.js`; se guarda en `lib.h.k0…k9`), grietas con suelo más oscuro y barra del jefe arriba. **La 4.0.0:** interfaces y arte rehechos en claroscuro de fantasía: luz y color en el valle, penumbra gris en la Mazmorra, marcos oscuros con piezas claras (`docs/ARTE.md`). Música más serena. **La 3.1.0:** todo en un solo juego; el valle lleva a diez puertas (la historia) y a las grietas (balas). **La 3.0.0:** escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
+**Versión 4.3.0** (30‑dic‑2026): jefes en tres tiempos (`quiebra` y `pasoJefe` en `src/juego.js`; `hp` y `gran` en `JEFES`), huecos que ya no matan a la escuadra, daño que crece con los niveles, éter medido contra jefes y encuadre que los muestra. **La 4.2.0:** editor completo (`src/editor.js`) y aspecto por persona (`P.look`, `luce()` en `src/base.js`, `TRAJES` y `vestido()` en `src/retrato.js`). Los códigos `MF1` llevan opciones al final solo si las hay; los viejos sirven igual, y no se cambia el orden de `LETRAS` ni de `GIROS`. **La 4.1.0:** el color vuelve al valle por etapas (`temple` en `src/vista.js`, `colorZ` en `src/modos.js`; se guarda en `lib.h.k0…k9`), grietas con suelo más oscuro y barra del jefe arriba. **La 4.0.0:** interfaces y arte rehechos en claroscuro de fantasía: luz y color en el valle, penumbra gris en la Mazmorra, marcos oscuros con piezas claras (`docs/ARTE.md`). Música más serena. **La 3.1.0:** todo en un solo juego; el valle lleva a diez puertas (la historia) y a las grietas (balas). **La 3.0.0:** escuadra de tres con niveles, valle abierto de 30 zonas, historia nueva en nueve idiomas, personajes ilustrados y articulados en tres dibujos, y nueve ecos de las otras historias. **La 2.0.0:** estética nueva en pixel art (`src/pixel.js`), luz rehecha sobre ella (`docs/LUZ.md`), veinte armas, seis héroes, escudo, energía, salas que se cierran, élites y tienda. La 1.1.0: suma el mapa desde una foto (`src/foto.js`) y el abrigo de Despacio. El juego está completo de principio a fin y publicado en https://juanfeliperico369-stack.github.io/mazmorra/ (el juego, en `/jugar/`).
 
 **Comprobado**
 - Los 100 pisos y 199 infinitos tienen salida, y el caminante automático llega en todos sin quedar trabado. Los pisos 44, 66, 68, 83 y 85 eran injustos y se les cambió el dibujo (`OTRA_SEMILLA`).
@@ -38,7 +38,7 @@
 - La APK compila y su firma verifica.
 
 **No comprobado**
-- **Nadie ha jugado los 100 pisos, el valle ni las grietas a mano.** El caminante mide la dificultad con una sola persona y sin niveles: con la escuadra completa los pisos serán más fáciles. Ajustar jugando.
+- **Nadie ha jugado los 100 pisos, el valle ni las grietas a mano.** El caminante mide la dificultad con una sola persona y sin niveles: `npm run prueba:campana` juega la historia entera con escuadra, niveles, oro y mejoras: termina sin caídas y casi sin perder vida, pero esquiva mejor que una persona. Ajustar jugando.
 - **Nadie ha oído la música ni los efectos.**
 - No se ha instalado la APK en un celular ni abierto el juego en un iPhone. El programa de Mac no se ha abierto: la máquina de GitHub no arrancó. Windows y Linux sí abrieron.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
@@ -51,6 +51,7 @@
 |---|---|
 | Armar la web | `npm run construir` → `dist/web/` |
 | Prueba corta | `npm run prueba` |
+| La historia entera, con escuadra y mejoras | `npm run prueba:campana` |
 | Los cien pisos | `npm run prueba:todo` |
 | Doce tamaños de pantalla | `NODE_PATH=$(npm root -g) npm run prueba:formatos` |
 | Navegador | `NODE_PATH=$(npm root -g) npm run prueba:navegador` |
