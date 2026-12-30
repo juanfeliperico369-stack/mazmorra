@@ -19,7 +19,7 @@ const CLAVES = {
   pz: [...Array(39)].map((_, i) => 'pz' + i),
   eu: 'opciones pintar lleno_ contorno rellenar rehacer ancho alto giroT giro0 giro1 giro2 giro3 giro4 formaT forma0 espejo duplicar guardarMio azar lleno traje deTodos sube opac girarI girarD acercar alejar'.split(' '),
   sa: ['luz', 'luzDa', 'prueba0', 'prueba1', 'prueba2', ...[...Array(10)].map((_, i) => 'santo' + i)],
-  cv: ['m10n', 'm11n', 'santo10', 'santo11', 'ccTit', 'ccUna', 'ccTodas', 'ge0a', 'ge0b', 'ge0c', 'ge1a', 'ge1b', 'ge1c', ...[...Array(7)].map((_, i) => 'cf' + i), ...[...Array(11)].map((_, i) => 'cc' + i)],
+  cv: ['m10n', 'm11n', 'santo10', 'santo11', 'ccTit', 'ccUna', 'ccTodas', 'ge0a', 'ge0b', 'ge0c', 'ge1a', 'ge1b', 'ge1c', ...[...Array(7)].map((_, i) => 'cf' + i), ...[...Array(11)].map((_, i) => 'cc' + i), 'ge0m'],
   es: 'esencia reacciones esTxt t11 brasa escarcha chispa savia re3 re5 re9 re6 re10 re12 cocinar cocinaTxt platoDura in0 in1 in2 in3 in4 pl_caldo pl_guiso pl_pan pl_infusion pl_sopa'.split(' '),
   te: ['estela', 'estelaTxt', 'estV', 'estF', 'estB', 'estT', ...[...Array(10)].flatMap((_, i) => ['tv' + i, 'tf' + i])],
   jf: ['jfPista', 'cansado', ...[...Array(10)].map((_, i) => 'gran' + i)],
