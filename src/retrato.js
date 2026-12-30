@@ -1,6 +1,9 @@
 /* Los personajes. Cada uno tiene una ficha (edad, huesos, ojos, pelo, marcas, ropa) y de ella sale todo:
    la ilustración (vectorial, 240 × 280), el retrato en píxeles, el cuerpo pequeño y el modelo 3D (cuerpo.js). Luz desde arriba a la izquierda. */
 const TI = '#120c18';
+const TRAJES = { r_niebla: ['#9a9fb0', '#5a6078'], r_bosque: ['#4f8a5c', '#d8c27a'], r_brasa: ['#b8502e', '#f2b04a'], r_trigo: ['#d0aa52', '#7a5a3a'], r_alba: ['#e08fa6', '#7c6ab8'], r_mar: ['#3f9fae', '#f0e2b8'], r_noche: ['#3a4478', '#c9b06a'], r_lila: ['#a58ad8', '#f0d0e0'], r_hueso: ['#e4dcc8', '#b0904e'], r_carbon: ['#454552', '#c04a5a'] };
+/* la misma persona con otra ropa: una ficha más, hecha la primera vez que se pide */
+const vestido = (id, tr) => { const t = TRAJES[tr]; if (!t || !FICHA[id]) return id; const k = id + '~' + tr; if (!FICHA[k]) { FICHA[k] = { ...FICHA[id], col: t[0], col2: t[1] }; if (TALLA[id]) TALLA[k] = TALLA[id]; } return k; };
 const FICHA = {
   explorador: { piel: '#b88462', an: 47, qu: 37, me: 201, cm: 17, ed: .85, ojo: '#6b5236', ab: .74, ca: 1.6, bo: 1, ceja: ['#8f8a86', 5.4, -1.5], nar: [9.5, 1, 4], boca: [15, 1.6, -1], pelo: 'canas', tono: '#8c8784', barba: 'llena', ropa: 'abrigo', col: '#5b86c4', col2: '#e2585a', marca: 'hielo', fondo: '#9cc8ee' },
   guardiana: { cu: 1.02, piel: '#a3694a', an: 48, qu: 43, me: 200, cm: 22, ed: .55, ojo: '#3a2a20', ab: .7, ca: .4, bo: .55, ceja: ['#2a1c1a', 5, 2.6], nar: [10, .4, 0], boca: [17, 1.9, -1.4], pelo: 'corto', tono: '#2b2024', ropa: 'coraza', col: '#b4c4e2', col2: '#d8606e', marca: 'tajo', fondo: '#f0a8a0' },

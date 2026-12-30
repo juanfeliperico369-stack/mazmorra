@@ -12,7 +12,7 @@ No hay modos en la portada: **Jugar** lleva al valle, y todo pasa ahí, con la m
 | **El valle** | Mundo abierto de 30 zonas con día y noche. Pueblo, diez guardianes, once fogatas, cinco familias que buscan un objeto y encargos sin fin. Su dificultad sigue lo que has subido |
 | **Las diez puertas** | La historia. Cada mundo de diez pisos se sube por su puerta, junto a la fogata de su clima. Una flecha y el mapa (`∩`) llevan a la siguiente. Al vencer al jefe se vuelve al valle. *RPG de acción:* escuadra de tres y niveles |
 | **Las grietas** | *Lluvia de balas:* una vida, puntaje y combo. El quinto piso de cada mundo es una, justo después de que alguien habla. En el valle hay tres más (`✦`): la subida de hoy (pueblo), sin final y diez jefes. Dan oro y experiencia a tu gente |
-| **Tu cuaderno** | Editor de mapas con 40 casillas. Para compartir hay que terminarlo una vez |
+| **Tu cuaderno** | Editor de mapas con 40 piezas, cada una con su nombre. Lápiz, rectángulos, relleno, deshacer y rehacer, tamaño de 8 a 50, espejo y copia. Cada mapa elige material, si es mazmorra o grieta, y una sorpresa (a oscuras, aviones, cofres que muerden o borrador). Se empieza en blanco, al azar, desde una foto o desde el código de otra persona. Para compartir hay que terminarlo una vez |
 | **La barra** | «Tú» sube solo en una tira pequeña y junta oro. En Chrome y Edge de computador flota sobre todo |
 
 ## Los diez mundos

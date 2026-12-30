@@ -54,6 +54,7 @@ for (const [tipo, l] of Object.entries({
   sombrero: ['s0', 's_gorro|piso:2', 's_explorador|piso:5', 's_cubeta|oro:80', 's_corona|jefes:1', 's_llama|piso:20', 's_ficha|piso:30', 's_hojas|piso:40', 's_ninja|piso:50', 's_antena|piso:60', 's_birrete|piso:70', 's_enfermera|piso:80', 's_aureola|piso:100', 's_pato|oro:400', 's_barco|hecho:1', 's_melena|bajas:500'],
   capa: ['c0', 'c_roja|oro:40', 'c_teal|oro:60', 'c_amarilla|oro:60', 'c_tablero|piso:25', 'c_noche|piso:45', 'c_nube|piso:55', 'c_alas|piso:95', 'c_bigbang|cartas:200', 'c_cobija|caidas:10'],
   tinta: ['t0', 't_roja|oro:50', 't_verde|oro:50', 't_morada|oro:90', 't_dorada|piso:90', 't_arcoiris|bajas:1000', 't_lapiz|piso:9'],
-  amigo: ['k0', 'k_pato|piso:8', 'k_avion|oro:250', 'k_foca|piso:35', 'k_ovni|piso:58', 'k_dragon|jefes:6', 'k_lapiz|hecho:3', 'k_sol|inf:20']
+  amigo: ['k0', 'k_pato|piso:8', 'k_avion|oro:250', 'k_foca|piso:35', 'k_ovni|piso:58', 'k_dragon|jefes:6', 'k_lapiz|hecho:3', 'k_sol|inf:20'],
+  traje: ['r0', 'r_niebla|oro:60', 'r_bosque|oro:80', 'r_brasa|piso:15', 'r_trigo|oro:120', 'r_alba|piso:38', 'r_mar|oro:160', 'r_noche|piso:42', 'r_lila|piso:65', 'r_hueso|piso:85', 'r_carbon|bajas:300']
 })) for (const s of l) { const [id, c] = s.split('|'), [k, n] = (c || 'piso:0').split(':'); COSMETICOS[id] = { tipo, k, n: +n }; }
 const MIS_JUEGOS = [['Nexus Caos', 'unonexus'], ['Like Book', 'Libros'], ['Like Music', 'Like-Music'], ['EnCicla', 'BicicletasUno'], ['Run Scooter', 'RunRunZero']];
