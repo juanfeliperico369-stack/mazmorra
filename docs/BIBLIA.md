@@ -58,7 +58,7 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 - **Armas (20):** seis propias de cada héroe, que no gastan, y catorce por hallar, en cuatro rarezas. Se llevan dos. Salen de cofres, élites, salas y tienda. Hay fuego, hielo, veneno, rayos en cadena, explosiones y un agujero negro. Las de filo devuelven balas (hoja y katana).
 - **Energía:** empieza en 160 de máximo y sube con la mejora. Cada enemigo vencido devuelve 4; un élite, 14. Sin energía se pasa sola a la otra arma o al puño.
 - **Salas:** se cierran al entrar y se abren al limpiarlas. Desde el piso 5 puede llegar otra oleada. A los 75 segundos se abren igual: nadie queda encerrado.
-- **Enemigos (20 y 10 jefes):** diez comunes y uno propio de cada mundo, desde el piso 3: el Campanero golpea alrededor y apura a los suyos; el Ascua estalla; el Caballo salta en L; la Seta lanza esporas; el Dron marca una línea; el Vitral se cubre de frente (rodéalo o espera su embestida); el Libro solo se deja herir abierto; la Madre cría; el Velador cura a los demás; el Serafín gira sus disparos. En los mapas del cuaderno no salen.
+- **Enemigos (22 y 10 jefes):** diez comunes, dos de las tierras de afuera y uno propio de cada mundo, desde el piso 3: el Campanero golpea alrededor y apura a los suyos; el Ascua estalla; el Caballo salta en L; la Seta lanza esporas; el Dron marca una línea; el Vitral se cubre de frente (rodéalo o espera su embestida); el Libro solo se deja herir abierto; la Madre cría; el Velador cura a los demás; el Serafín gira sus disparos. En los mapas del cuaderno no salen.
 - **Élites:** desde el piso 6, con borde dorado: más vida, más daño y mejor botín.
 - **Tienda:** en algunos pisos, un mercader vende un arma, una poción y energía por oro.
 - **Personas (6):** Isidro Vela, Berta Quiroz (piso 5), Amparo Mosquera (15), Teo Lara (25), Nadia Orozco (35) y Julián Sáenz (45). Cada quien con su vida, escudo, arma, rostro y tres habilidades.
@@ -68,7 +68,7 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 - **Mejoras (4 × 20):** vida, filo, energía y éter. Cuestan 25 + 14 por nivel, en oro.
 - **Diamantes por piso:** llegar, abrir todos los cofres y recibir 50 o menos de daño.
 - **Caer:** conservas la mitad del oro del intento.
-- **Adornos (41):** no dan ventaja. Todos se ganan jugando.
+- **Adornos (52):** 16 sombreros, 10 capas, 7 tintas, 8 acompañantes y 11 trajes; no dan ventaja. Todos se ganan jugando.
 - **Ausencia:** 60 de oro por hora, hasta 8 horas. No castiga por no volver.
 
 **Las estelas.** En el tercer piso de cada mundo hay una piedra con un renglón vacío del informe. Escribir lo que pasó da más luz y hace que las sombras te vean de más lejos; repetir lo oficial hace lo contrario. Se puede dejar en blanco. Queda guardado y aparece en el relato (`HIBRIDO.md`).

@@ -42,7 +42,7 @@
 - **6.0.0:** la ronda en un Android real (la app solo se compiló), y la tira siempre visible en Windows, Mac y Linux (solo se compiló y revisó). La dificultad de los frentes la midió un jugador automático torpe.
 - **Nadie ha jugado los 100 pisos, el valle ni las grietas a mano.** El caminante mide la dificultad con una sola persona y sin niveles: `npm run prueba:campana` juega la historia entera con escuadra, niveles, oro y mejoras: termina sin caídas y casi sin perder vida, pero esquiva mejor que una persona. Ajustar jugando.
 - **Nadie ha oído la música ni los efectos.** La música se revisó midiendo: volumen, compases y acordes (`npm run musica`).
-- No se ha instalado la APK en un celular ni abierto el juego en un iPhone. El programa de Mac no se ha abierto: la máquina de GitHub no arrancó. Windows y Linux sí abrieron.
+- No se ha instalado la APK en un celular ni abierto el juego en un iPhone. Los programas de Windows, Mac y Linux sí abrieron en las máquinas de GitHub (30‑dic, 6.0.0); falta en computadores de personas.
 - Las traducciones no las ha leído un hablante nativo. En ruso e hindi a veces el jugador queda en masculino.
 - La luz se probó en los diez mundos con una tarjeta gráfica simulada. **No se han medido los cuadros por segundo en ningún celular ni computador real.**
 - El mapa desde una foto se probó con dibujos de mentira (torcidos, con sombra y ruido), no con fotos reales de papel. En Mac no se ha probado elegir la foto.
@@ -58,6 +58,7 @@
 | Doce tamaños de pantalla | `NODE_PATH=$(npm root -g) npm run prueba:formatos` |
 | Navegador | `NODE_PATH=$(npm root -g) npm run prueba:navegador` |
 | Sitio con página y descargas | `node tools/sitio.mjs` → `dist/sitio/` |
+| Reporte en PDF | `node tools/reporte.mjs` → `dist/Mazmorra-Final-REPORTE.pdf` |
 | Todo en un HTML | `node tools/todo.mjs` → `dist/Mazmorra-Final-TODO.html` |
 | APK | `bash tools/apk.sh` (variables al comienzo del archivo) |
 | Computador | `bash tools/escritorio.sh`, o con `pago` para tiendas |
