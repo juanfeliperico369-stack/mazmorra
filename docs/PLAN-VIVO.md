@@ -39,6 +39,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, las puertas y las grietas |
 | Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `pixel.js` |
 | Estilo que cambia en cada mundo | Completado | Diez lugares con suelo, muros y luz propios |
+| Movimientos reales sacados de videos de personas, sin captura de movimiento (30‑dic) | Completado; falta tu opinión | Correr, andar, tajo, esquiva y respiración. `ARTE.md` |
 | Investigar Genshin Impact y aplicar lo que sirva (30‑dic) | Completado; falta tu opinión | Esencias que reaccionan, corazas, recolección y cocina. `INVESTIGACION.md` |
 | El pueblo con casas y diez santuarios en el valle (propuesta, 30‑dic) | Completado; falta tu opinión | `BIBLIA.md`, «El pueblo» |
 | Música compuesta para el juego (propuesta, 30‑dic) | Completado; falta tu oído | Diez temas y un motivo común. `src/musica.js` |

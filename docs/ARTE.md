@@ -28,6 +28,7 @@ Primero la ilustración, después todo lo demás. Cada persona tiene una **ficha
 1. **La ilustración** vectorial, con tinta y sombra de novela gráfica, y cinco gestos.
 2. **El retrato en píxel**, sacado de la ilustración.
 3. **El cuerpo articulado** (`src/cuerpo.js`): un esqueleto con cuello, hombros, codos, manos, cadera, rodillas y pies. La misma pose se dibuja en píxel, en vectorial o en 3D con volumen y luz.
+   **El movimiento** sale de medir a mano, foto por foto, secuencias reales de una persona de lado (Eadweard Muybridge, *Animal Locomotion*, 1887): correr y andar en doce cuadros, y el tajo en cinco (cargar, paso, corte, seguir de largo, volver). Al juego solo entraron los ángulos; ninguna de sus imágenes. Las tablas son `CORRE`, `ANDA` y `TAJO`. La postura avanza con lo recorrido (`ZANCADA`), no con el reloj: así el pie no patina.
 
 **Dos formas.** Los pisos y el valle usan cuerpos a escala humana, cerca de siete cabezas de alto. Las grietas usan un cuerpo compacto, que se lee mejor entre cien balas. En Ajustes → Dibujo se elige píxel, vectorial, 3D o automático.
 
