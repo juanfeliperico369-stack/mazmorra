@@ -57,6 +57,7 @@ Cada una se dibuja en el instante del gesto (`src/fiera.js`), no con dos cuadros
 | 20–22 | Toma impulso: se encoge y se echa atrás. Coincide con el aviso que ya tenía cada ataque |
 | 30–32 | Suelta el golpe y se estira hacia adelante |
 | 40 | La hirieron |
+| 50–53 | Dormida: aplastada, respirando lento |
 | +100 | Abierta (el libro) o volando (las aves) |
 
 - La zancada avanza con la distancia recorrida (`zan`, casillas por ciclo), así los pies no patinan. Lo que flota se mueve por tiempo (`aire`).

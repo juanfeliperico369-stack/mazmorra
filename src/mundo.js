@@ -60,3 +60,17 @@ function rumbo(J, max) { const w = puertaDe(max); if (w < 0) return null; const 
 function ponEco(L, n) { const i = ECOS.findIndex(e => e.p === n); if (i < 0) return L; const v = alcance(L), l = []; L.t.forEach((c, k) => { if (c === '.' && v[k] > 12 && !(L.extra || []).some(e => Math.hypot(e.x - k % L.w - .5, e.y - (k / L.w | 0) - .5) < 1.5) && DIRS.filter(([a, b]) => L.t[k + a + b * L.w] === '#').length) l.push(k); }); if (!l.length) return L; const k = azar(n * 7 + 1).de(l); L.extra = [...(L.extra || []), { c: 'E', hace: 'eco', i, x: k % L.w + .5, y: (k / L.w | 0) + .5 }]; return L; }
 /* arcade: diez jefes seguidos */
 const nivelJefes = i => arena(8 + i * 9, i, azar(500 + i));
+
+/* ---------- antes de la pelea: en el valle cada criatura tiene su vida. Pasea cerca de su sitio, se detiene, duerme a sus horas (lo que flota, de día) y se sobresalta al verte ---------- */
+function enCalma(J, e, d, ve_) {
+  if (e.susto > 0) { e.susto -= DT; if (e.susto <= 0) { e.visto = true; e.cd = .5 + J.R() * .6; } return; }
+  const turno = !!J.esNoche !== (e.ia === 'flota'); if (e.duerme === undefined) e.duerme = turno && Math.abs(Math.sin(e.x0 * 12.9 + e.y0 * 78.2) * 43758.5) % 1 < .55; if (e.duerme && !turno) e.duerme = false;
+  if (d < (e.duerme ? 3.2 : J.ve || 7.5) && ve_ || e.ia === 'flota' && d < (e.duerme ? 3.2 : 6)) { e.susto = e.duerme ? .8 : .36; e.duerme = false; e.ax = J.p.x - e.x; fx(J, 've', e.x, e.y); for (const q of J.en) if (q !== e && q.duerme && dist(q, e) < 3.5) q.duerme = false; return; }
+  if (e.duerme) return; e.rt = (e.rt ?? J.R() * 2) - DT; if (e.rt <= 0) { e.anda = !e.anda; e.rt = e.anda ? 1.2 + J.R() * 1.6 : 1 + J.R() * 2.4; e.ra = Math.hypot(e.x - e.x0, e.y - e.y0) > 2.2 ? Math.atan2(e.y0 - e.y, e.x0 - e.x) : J.R() * TAU; }
+  if (e.anda) ir(J, e, Math.cos(e.ra), Math.sin(e.ra), .45);
+}
+
+/* ---------- la mula: llega sola cuando se camina un rato en calma y se aparta si hay pelea. Sin botón nuevo ---------- */
+function pasoMula(J, c, l) { const p = J.p, cerca = r => J.en.some(e => !e.amigo && !e.muerto && dist(e, p) < r), actua = c.ataque || c.salto || c.hab || c.hab2 || c.def || c.carta || c.rel >= 0;
+  if (p.monta) { p.para = l < .15 ? (p.para || 0) + DT : 0; if (actua || p.calma < .1 || J.santo && J.santo.est || p.para > 2.5 || p.para > .15 && cerca(9)) { p.monta = false; p.trote = p.para = 0; fx(J, 'desmonta', p.x, p.y); } return; }
+  if (actua || l < .6 || p.calma < 1.2 || p.esq > 0 || cerca(4) || J.en.some(e => e.visto && !e.amigo && !e.muerto && dist(e, p) < 5.5)) p.trote = 0; else if ((p.trote = (p.trote || 0) + DT) > .8) { p.monta = true; p.para = 0; fx(J, 'monta', p.x, p.y); } }
