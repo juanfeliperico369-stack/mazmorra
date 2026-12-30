@@ -18,6 +18,12 @@ const ENEMIGOS = {
   7: { id: 'ninja', hp: 28, v: 2.5, d: 14, r: .34, ia: 'ninja' }, 8: { id: 'ovni', hp: 30, v: 2.1, d: 9, r: .42, ia: 'orbita' },
   9: { id: 'celula', hp: 34, v: 1.7, d: 8, r: .42, ia: 'sigue', parte: 2 }, 0: { id: 'centinela', hp: 130, v: 1.3, d: 26, r: .42, ia: 'ronda' }
 };
+/* uno propio de cada mundo, con su manera de pelear. Toman el lugar de algunos de los comunes al entrar: no cambian los códigos de los mapas */
+const NATIVOS = [
+  { id: 'campanero', hp: 42, v: 1.3, d: 11, r: .42, ia: 'campana' }, { id: 'ascua', hp: 22, v: 2.9, d: 16, r: .34, ia: 'estalla' }, { id: 'caballo', hp: 40, v: 0, d: 14, r: .42, ia: 'caballo' },
+  { id: 'seta', hp: 50, v: 0, d: 10, r: .46, ia: 'espora' }, { id: 'dron', hp: 28, v: 2.2, d: 12, r: .36, ia: 'dron' }, { id: 'vitral', hp: 46, v: 1.25, d: 14, r: .44, ia: 'escudo' },
+  { id: 'libro', hp: 34, v: 1.2, d: 9, r: .42, ia: 'libro' }, { id: 'madre', hp: 70, v: .9, d: 9, r: .55, ia: 'madre' }, { id: 'velador', hp: 36, v: 1.6, d: 8, r: .38, ia: 'cuida' }, { id: 'serafin', hp: 44, v: 1.4, d: 10, r: .42, ia: 'halo' }
+];
 const JEFES = [ /* nivel: el de las cartas del tablero dibujado por el autor */
   { id: 'casa', hp: 190, gran: 'muro', nivel: 150, v: 0, r: 1.15, at: ['abanico', 'invoca', 'lluvia'], inv: '1' }, { id: 'fuego', hp: 270, gran: 'ondas', nivel: 400, v: 1.5, r: 1, at: ['lluvia', 'anillo', 'embiste'], inv: '1' },
   { id: 'cabezas', hp: 380, gran: 'tridente', nivel: 420, v: 1.4, r: 1.1, at: ['abanico', 'espiral', 'embiste'], inv: '5' }, { id: 'trex', hp: 500, gran: 'estampida', nivel: 450, v: 1.9, r: 1.15, at: ['embiste', 'embiste', 'lluvia', 'abanico'], inv: '4' },
