@@ -1,9 +1,9 @@
 /* La luz: una pasada diferida sobre la escena pequeña. De ahí salen el relieve de cada punto, las sombras suaves, los reflejos y la niebla; la segunda pasada agranda en puntos enteros y revela.
    Si el equipo no puede, vista.js pinta su penumbra en 2D con las mismas luces. */
 const Luz = { ok: null, visible: false, esc: 1, nada: false, sucio: true, w: 0, h: 0, hora: .4 };
-const ETALONAJE = [['#2a4a9a', '#fff8e4', 1.12], ['#6a3a7a', '#fff0d4', 1.12], ['#3a2a8a', '#fff0f4', 1.15], ['#1a5a7a', '#fffae0', 1.12], ['#2a3a9a', '#f4f2ff', 1.15], ['#3a5aaa', '#fff8e8', 1.14], ['#6a3a6a', '#fff4d8', 1.1], ['#1a6a7a', '#f6fff8', 1.12], ['#4a3a8a', '#fff4fa', 1.1], ['#7a4a6a', '#fffae4', 1.1]];
+const ETALONAJE = [['#2a4a9a', '#fff8e4', 1.12], ['#6a3a7a', '#fff0d4', 1.12], ['#3a2a8a', '#fff0f4', 1.15], ['#1a5a7a', '#fffae0', 1.12], ['#2a3a9a', '#f4f2ff', 1.15], ['#3a5aaa', '#fff8e8', 1.14], ['#6a3a6a', '#fff4d8', 1.1], ['#1a6a7a', '#f6fff8', 1.12], ['#4a3a8a', '#fff4fa', 1.1], ['#7a4a6a', '#fffae4', 1.1], ['#2a4a7a', '#f6f8f0', 1.12], ['#1f5a8a', '#fff6dc', 1.14]];
 /* aspereza, brillo de metal, piel translúcida y niebla de cada lugar */
-const MATERIAL = [[.78, 0, .25, .5], [.7, .1, .3, .9], [.22, .2, .2, .5], [.8, 0, .55, 1], [.26, .55, .2, .8], [.35, .05, .3, .7], [.5, 0, .25, .6], [.3, 0, .6, .8], [.9, 0, .3, 1.1], [.32, .6, .3, .7]];
+const MATERIAL = [[.78, 0, .25, .5], [.7, .1, .3, .9], [.22, .2, .2, .5], [.8, 0, .55, 1], [.26, .55, .2, .8], [.35, .05, .3, .7], [.5, 0, .25, .6], [.3, 0, .6, .8], [.9, 0, .3, 1.1], [.32, .6, .3, .7], [.85, 0, .4, 1.7], [.6, 0, .3, .5]];
 const GL_BASE = `#version 300 es
 precision highp float;precision highp int;precision highp sampler2D;out vec4 o;uniform sampler2D uC,uE,uM,uD,uN,uI,uG;uniform vec2 T,I,M,F,VM;uniform vec4 L[24],MT;uniform vec3 LC[24],amb,S,solC,osc,cla;uniform float D,t,sat,gan,K,quieto,dia,cielo;uniform int nL,nQ;uniform vec4 Q[12];uniform float hG;
 const float PI=3.14159265;float s1(float x){return clamp(x,0.,1.);}float lum(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}vec3 lin(vec3 c){return pow(max(c,0.),vec3(2.2));}

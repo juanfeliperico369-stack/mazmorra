@@ -86,7 +86,9 @@ Amanece. Elena no le suelta la mano hasta mucho después.
 
 Hay una historia más, en medio de aquella vida. Siete años después de la expedición, Isidro volvió solo al valle, al pie de la Mazmorra. No llevó discurso. Buscó lo que los cinco habían dejado: una cámara, una brújula, una libreta, unas gafas, una regla de cálculo. Lo entregó, casa por casa, a quienes se habían quedado esperando.
 
-La última noche, Prudencia, la mamá de Teo, puso seis platos. Él no fue capaz de decirles la verdad. Pero se sentó a la mesa.
+Quedaba algo más, y tampoco lo contó: once cartas de Prudencia, la mamá de Teo, que él había devuelto sin abrir. Preguntaban por el nombre que faltaba en el periódico, por una foto movida, por el tiempo que no hubo. Una sola pregunta volvía: si su hijo tenía frío. Evelio, que bajaba el correo en mula, y Tomasa, que lo pasaba en la barca, le ayudan a encontrarlas. Esta vez Isidro las abre todas, se las lleva a la mesa y contesta: no tenía frío, Julián le había prestado su saco y se estaba riendo. Esa noche escribe la carta número doce. Empieza así: «Doña Prudencia: sí hubo tiempo».
+
+La última noche, Prudencia puso seis platos. Él no fue capaz de decirles la verdad. Pero se sentó a la mesa.
 
 ---
 
@@ -100,4 +102,4 @@ La última noche, Prudencia, la mamá de Teo, puso seis platos. Él no fue capaz
 - **Los guardianes no son malos:** cada uno era un miedo, un cuidado o un pendiente. Sus nombres vienen de los dibujos de infancia del autor; en la historia, la Mazmorra también fue dibujada por una niña de ocho años, Elena.
 - **Cómo se hila en el juego:** todo ocurre en el mismo lugar. Isidro vuelve al valle tal como estaba en 1994, y las diez puertas de la montaña dan a la Mazmorra. Los cinco caminan con él y nadie más los ve. El porqué solo se entiende al final.
 - **El puente con las otras historias:** `docs/PUENTE.md`. Si se quitan los nueve ecos, aquí no falta nada.
-- **Dónde está el texto:** `src/textos/`, claves `m0a`…`m92`, `d0v`…, `fin1`…, `lib1`, `ve0a`… y `eco0`…; quién habla y con qué gesto, en `HABLA` (`src/modos.js`).
+- **Dónde está el texto:** `src/textos/`, claves `m0a`…`m92`, `d0v`…, `fin1`…, `lib1`, `ve0a`…, `cc0`…, `cf0`… y `eco0`…; quién habla y con qué gesto, en `HABLA` (`src/modos.js`).
