@@ -39,7 +39,8 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, las puertas y las grietas |
 | Vista cenital y panorámica, 2D con profundidad 3D | Completado | `vista.js`, `pixel.js` |
 | Estilo que cambia en cada mundo | Completado | Diez lugares con suelo, muros y luz propios |
-| Editor para crear y compartir | Completado | Tu cuaderno, por código o enlace |
+| Editor para crear y compartir | Completado; ampliado en la 4.2.0 | Tu cuaderno, por código o enlace |
+| Personalización completa (30‑dic) | Completado; falta tu opinión | Campamento → Aspecto: once trajes, sombrero y capa para cada persona, con probador. Ajustes: altura y visibilidad de los botones |
 | Recursos de renderizado: luz, sombras, materiales, cielo, niebla, ACES y los demás | Completado; falta medirlo en celular | `LUZ.md` |
 | Mapa desde la foto de un dibujo (propuesta 1) | Completado | Tu cuaderno → «Mapa desde una foto» |
 | Tus dibujos de infancia en el juego | Completado | Cartas, tablero y pisos 4, 8 y 14 |
