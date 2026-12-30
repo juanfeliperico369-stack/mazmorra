@@ -3,7 +3,7 @@
    «arc» (Arcade): bullet hell con una sola vida, punto débil pequeño, rozar balas, combo y puntaje. */
 const NIVMAX = 60, xpDe = l => 40 + l * 14, nivelXp = x => { let l = 1; while (l < NIVMAX && x >= xpDe(l)) { x -= xpDe(l); l++; } return { l, x, de: xpDe(l) }; };
 const ESP2 = { cd: 9, niv: 4 }, ESPU = { niv: 8 };
-function integrante(J, id, o, i) { const H = HEROES[id] || HEROES.explorador, niv = nivelXp((o.xp && o.xp[id]) | 0).l, mej = J.p.mej, vmax = 100 + mej.vida * 10 + H.vida + (niv - 1) * 3, escM = H.esc + mej.vida * 2, v = o.vidas && o.vidas[id]; const armas = (i ? [H.arma] : (o.armas || [])).filter(a => ARMAS[a]).slice(0, 2); if (!armas.length) armas.push(H.arma); return { id, niv, vmax, vida: v == null ? vmax : clamp(v, 0, vmax), vel: H.v, escM, esc: escM, armas, ai: 0, hc: 0, hm: H.cd, h2: 0, ul: 0 }; }
+function integrante(J, id, o, i) { const H = HEROES[id] || HEROES.explorador, niv = nivelXp((o.xp && o.xp[id]) | 0).l, mej = J.p.mej, vmax = 100 + mej.vida * 10 + H.vida + (niv - 1) * 3 + (o.luces | 0) * 3, escM = H.esc + mej.vida * 2, v = o.vidas && o.vidas[id]; const armas = (i ? [H.arma] : (o.armas || [])).filter(a => ARMAS[a]).slice(0, 2); if (!armas.length) armas.push(H.arma); return { id, niv, vmax, vida: v == null ? vmax : clamp(v, 0, vmax), vel: H.v, escM, esc: escM, armas, ai: 0, hc: 0, hm: H.cd, h2: 0, ul: 0 }; }
 const CAMPOS = ['niv', 'vmax', 'vida', 'vel', 'escM', 'esc', 'armas', 'ai', 'hc', 'hm', 'h2', 'ul'];
 function guardaTurno(J) { const m = J.escu[J.act]; for (const k of CAMPOS) m[k] = J.p[k]; }
 function tomaTurno(J, i) { const m = J.escu[i]; J.act = i; J.heroe = m.id; for (const k of CAMPOS) J.p[k] = m[k]; J.p.doble = J.p.domo = 0; }

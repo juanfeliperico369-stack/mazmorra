@@ -37,6 +37,8 @@ Los pisos **4, 8 y 14** son mapas del autor pasados del papel al juego. Algunos 
 - **Jefes:** pelean en tres tiempos, marcados en su barra. Al cambiar de tiempo se cubren, limpian la sala y dejan una poción y energía. Luego hacen su **gran ataque**, propio de cada uno (Las puertas se abren, El fuego respira, Tres miradas, Estampida, Cien cortes, La luz que barre, Una sola salida, El cerco, Te imita, Eclipse). Cubiertos reciben la quinta parte del daño. Al terminar quedan **cansados** 2,6 segundos y reciben 1,6 veces más.
 - **Decisiones:** en los pisos 5, 15, 25, 35 y 45 le dices la verdad a alguien, o callas. Cambia su respuesta y una línea del final; nunca da ventaja.
 - **Ecos (9):** objetos de las otras historias del autor. No se explican ni dan nada (`PUENTE.md`).
+- **El pueblo:** cuatro casas y un pozo, apagados y con tablas. Cada uno se enciende cuando su familia recupera lo que buscaba.
+- **Los santuarios (10, `☼` en el mapa):** uno por clima, con tres pruebas: correr de luz en luz, repetir el orden y quedarse en el círculo esquivando anillos. Se repiten sin castigo. Cada luz da 3 de vida para siempre a toda la gente (no cuenta en las grietas).
 - **El valle:** un día dura siete minutos. Al caer vuelves a la última fogata y pierdes la mitad del oro sin guardar.
 - **Vida y escudo:** el daño gasta primero el escudo, que vuelve solo tras 3 segundos sin golpes. La vida no.
 - **Armas (20):** seis propias de cada héroe, que no gastan, y catorce por hallar, en cuatro rarezas. Se llevan dos. Salen de cofres, élites, salas y tienda. Hay fuego, hielo, veneno, rayos en cadena, explosiones y un agujero negro. Las de filo devuelven balas (hoja y katana).

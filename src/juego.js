@@ -125,7 +125,7 @@ function paso(J, c) { if (J.fin) return; const p = J.p; J.T += DT; J.cambio = fa
   if (piso === 'H') { if (J.enEsc !== i) { const k = J.esc.indexOf(i) ^ 1, d = J.esc[k]; if (d !== undefined) { p.x = d % J.w + .5; p.y = (d / J.w | 0) + .5; J.enEsc = d; fx(J, 'escalera', p.x, p.y); } } } else J.enEsc = -1;
   if (J.portales.length === 2) { const a = J.portales.findIndex(q => dist(q, p) < .5); if (a >= 0 && !p.portal) { const q = J.portales[a ^ 1]; p.x = q.x; p.y = q.y; p.portal = 1; fx(J, 'portal', p.x, p.y); } if (a < 0) p.portal = 0; }
   if (piso === 'X') { J.fin = 'gana'; fx(J, 'gana', p.x, p.y); return; }
-  if (J.modo === 'lib') pasoMundo(J);
+  if (J.modo === 'lib') { pasoMundo(J); if (J.santo) pasoSanto(J); }
   /* recoger */
   const im = J.rel.includes('iman') ? 4 : 1.1; for (const o of J.ob) { const d = dist(o, p); if (o.c === '$' && d < im && d > .1) { o.x += (p.x - o.x) / d * 9 * DT; o.y += (p.y - o.y) / d * 9 * DT; } if (d > .62) continue;
     if (o.c === '$') { const v = Math.round((3 + J.n * .06) * (J.rel.includes('iman') ? 1.5 : 1)); J.oro += v; o.x = -9; fx(J, 'oro', p.x, p.y, v); } else if (o.c === 'K') { J.llaves++; o.x = -9; fx(J, 'llave', p.x, p.y); } else if (o.c === '+') { if (p.vida < p.vmax) { p.vida = Math.min(p.vmax, p.vida + 35); o.x = -9; fx(J, 'vida', p.x, p.y, 35); } }
