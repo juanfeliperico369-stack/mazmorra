@@ -60,6 +60,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Donación opcional | Del autor | Falta el enlace (`MAZMORRA_DONAR` al compilar) |
 | Web gratis con todo abierto | Completado | Botón «Abrir todo» |
 | Android, Windows, Mac y Linux | Completado | `descargas/` |
+| Aplicar los documentos de juegos híbridos («inicia la revolución») | Completado | 5.0.0: cinco técnicas en una escena, con reglas, decisiones y mediciones en `HIBRIDO.md`. Falta medir en aparatos reales |
 | iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
 | Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
 | Página oficial | Completado | https://juanfeliperico369-stack.github.io/mazmorra/ · se actualiza sola al unir a `main` |
