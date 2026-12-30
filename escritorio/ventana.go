@@ -1,7 +1,7 @@
 package main
 
 // Lo común de la ventana propia: el puente con la página, el seguro y la prueba automática.
-// La página solo puede pedir tres cosas: abrir una dirección https, guardar su copia de seguridad y la pantalla completa.
+// La página solo puede pedir cuatro cosas: abrir una dirección https, guardar su copia de seguridad, la pantalla completa y la tira sobre la barra.
 // El seguro: la primera vez se anota que la ventana va a abrir. Si el sistema la tumba antes de cargar, la vez siguiente se usa el navegador.
 
 import (
@@ -29,7 +29,7 @@ func segura(casa string) bool {
 
 // Se pone antes de que cargue la página; ENVIAR es la forma de hablar de cada sistema
 const puenteJS = `(function(){var p=function(m){try{ENVIAR}catch(e){}};
-window.AndroidApp={guardar:function(n,t){p('g'+n+'\n'+t);return 'Descargas'}};
+window.AndroidApp={barra:function(v){p('b'+(v?1:0))},guardar:function(n,t){p('g'+n+'\n'+t);return 'Descargas'}};
 window.open=function(u){p('a'+u);return null};
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[target=_blank]');if(a){e.preventDefault();p('a'+a.href)}},true);
 document.addEventListener('keydown',function(e){if(e.key==='F11'){e.preventDefault();p('f')}},true);
@@ -50,7 +50,7 @@ func puente(enviar string) string {
 var nombreSano = regexp.MustCompile(`^mazmorra-final-[a-z0-9-]{1,40}\.json$`)
 
 // Atiende lo que pide la página. completa cambia la pantalla completa; cerrar termina el programa (solo en la prueba).
-func atender(m string, completa, cerrar func()) {
+func atender(m string, completa func(), barra func(bool), cerrar func()) {
 	if m == "" {
 		return
 	}
@@ -75,6 +75,8 @@ func atender(m string, completa, cerrar func()) {
 		os.WriteFile(marca, []byte("1"), 0o600)
 	case 'f':
 		completa()
+	case 'b':
+		barra(m == "b1")
 	case 't':
 		if f := os.Getenv("MAZMORRA_PRUEBA"); f != "" {
 			os.WriteFile(f, []byte(m[1:]+"\n"), 0o600)

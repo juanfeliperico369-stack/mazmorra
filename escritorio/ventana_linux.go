@@ -104,6 +104,14 @@ func ventana(dir, _ string) (bien bool) {
 			} else {
 				purego.SyscallN(vaciar, v)
 			}
+		}, func(si bool) { // la tira: pequeña, sin borde y siempre visible (en Wayland la posición la decide el escritorio)
+			d1, d2, an, al := uintptr(1), uintptr(0), uintptr(1280), uintptr(820)
+			if si {
+				d1, d2, an, al = 0, 1, 620, 120
+			}
+			purego.SyscallN(d(gtk, "gtk_window_set_decorated"), v, d1)
+			purego.SyscallN(d(gtk, "gtk_window_set_keep_above"), v, d2)
+			purego.SyscallN(d(gtk, "gtk_window_resize"), v, an, al)
 		}, func() { purego.SyscallN(idle, salir, 0) })
 		return 0
 	}), 0, 0, 0)

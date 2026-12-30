@@ -1,6 +1,6 @@
 // Una partida entera de principio a fin, como se juega de verdad: escuadra, niveles, oro, mejoras y armas que se van ganando.
 // node pruebas/campana.mjs [semilla] [torpe]  →  por cada mundo: caídas, segundos por piso, vida perdida y nivel
-import fs from 'node:fs'; const D = new URL('../src/', import.meta.url), f = ['base', 'datos', 'niveles', 'juego', 'accion', 'mundo'].map(n => fs.readFileSync(new URL(n + '.js', D), 'utf8')).join('\n');
+import fs from 'node:fs'; const D = new URL('../src/', import.meta.url), f = ['base', 'datos', 'forja', 'aldea', 'crear', 'niveles', 'juego', 'accion', 'guerra', 'mundo'].map(n => fs.readFileSync(new URL(n + '.js', D), 'utf8')).join('\n');
 const A = new Function(f + ';return {nivelCampana,nuevoJuego,paso,caminante,jugarCarta,CARTAS,ARMAS,HEROES,costoMejora,nivelXp,azar}')(), sem = +process.argv[2] || 1, torpe = +(process.argv[3] ?? .35), R = A.azar(sem * 977 + 3);
 const P = { oro: 0, mej: { vida: 0, filo: 0, balas: 0, tinta: 0 }, xp: {}, armas: [] }, S = [], X = [];
 for (let n = 1; n <= 100; n++) { let caidas = 0, s;

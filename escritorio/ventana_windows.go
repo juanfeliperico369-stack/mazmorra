@@ -58,9 +58,34 @@ func ventana(dir, casa string) bool {
 		}
 		llena = !llena
 	}
-	w.Bind("mazmorraPuente", func(m string) { w.Dispatch(func() { atender(m, completa, func() { w.Dispatch(w.Destroy) }) }) })
+	// La tira: sin borde, siempre visible y pegada encima de la barra de tareas. Al tocarla vuelve la ventana
+	tira := false
+	barra := func(si bool) {
+		if llena || si == tira {
+			return
+		}
+		mover := user32.NewProc("SetWindowPos")
+		if tira = si; si {
+			user32.NewProc("GetWindowRect").Call(h, uintptr(unsafe.Pointer(&antes)))
+			var mi struct {
+				Tam            uint32
+				Monitor, Libre [4]int32
+				Marca          uint32
+			}
+			mi.Tam = uint32(unsafe.Sizeof(mi))
+			mon, _, _ := user32.NewProc("MonitorFromWindow").Call(h, 2)
+			user32.NewProc("GetMonitorInfoW").Call(mon, uintptr(unsafe.Pointer(&mi)))
+			an, al := int32(620*escala/96), int32(120*escala/96)
+			user32.NewProc("SetWindowLongPtrW").Call(h, estilo, 0x90000000)
+			mover.Call(h, ^uintptr(0), uintptr(mi.Libre[2]-an), uintptr(mi.Libre[3]-al), uintptr(an), uintptr(al), 0x20)
+		} else {
+			user32.NewProc("SetWindowLongPtrW").Call(h, estilo, 0x10CF0000)
+			mover.Call(h, ^uintptr(1), uintptr(antes[0]), uintptr(antes[1]), uintptr(antes[2]-antes[0]), uintptr(antes[3]-antes[1]), 0x20)
+		}
+	}
+	w.Bind("mazmorraPuente", func(m string) { w.Dispatch(func() { atender(m, completa, barra, func() { w.Dispatch(w.Destroy) }) }) })
 	w.Init(puente("window.mazmorraPuente(m)"))
-	w.SetSize(320, 160, webview2.HintMin)
+	w.SetSize(320, 100, webview2.HintMin)
 	w.Navigate(dir)
 	w.Run()
 	return true

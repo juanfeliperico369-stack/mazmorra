@@ -64,6 +64,13 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Movimiento de los enemigos (30‑dic) | Completado; falta tu opinión | 5.1.0: 32 criaturas y guardianes con zancada, respiración, impulso, golpe y retroceso. `ARTE.md`, «Las criaturas» |
 | Expandir más el mundo (30‑dic) | Completado; falta tu opinión | 5.1.0: el valle pasa de 30 a 56 zonas, con páramo, costa, animales, dos personas, las once cartas y un mapa dibujado. `BIBLIA.md`, «Las tierras de afuera» |
 | «Sigue y entrégame todo nuevamente» (30‑dic) | Completado; falta tu opinión | 5.2.0: vida de las criaturas antes de la pelea y la mula Canela como montura. `BIBLIA.md`, «Las tierras de afuera» |
+| Fantasía, ciencia, steampunk y guerra (30‑dic) | Completado; falta tu opinión | 6.0.0: la Columna y seis frentes con trincheras, puestos y calderas. «Defilate» se entendió como Defilade |
+| Crear toda arma, actual, mágica o mixta | Completado | 6.0.0: la fragua, 16 cuerpos × 6 motores × 6 esencias × 7 remates × 5 temples |
+| Tribus, compañeros, bases y aldeas | Completado; falta tu opinión | 6.0.0: la aldea, nueve edificios, seis oficios, asaltos y dos personas que acompañan |
+| Craftear y crear cosas | Completado | 6.0.0: el banco, 990 mezclas en seis formas |
+| Jugar en la barra de tareas y en las notificaciones | Completado; sin probar en aparato real | 6.0.0: tira siempre visible en computador y la ronda por turnos en Android y Chrome. En iPhone las notificaciones no traen botones |
+| Volver a las referencias con partidas reales | En parte | YouTube no abre desde aquí: solo fotogramas y reseñas. Con capturas tuyas se afina más |
+| Controles más detallados, originales e intuitivos (30‑dic) | Completado; falta tu opinión | 6.0.0: el reloj de latón. `BIBLIA.md`, «Los controles» |
 | iPhone | Pendiente | Se instala desde Safari. App Store exige Mac y cuenta de Apple |
 | Steam, Epic, Microsoft, Amazon y GOG | Preparado | Versión de pago: `bash tools/escritorio.sh pago`. Faltan tus cuentas |
 | Página oficial | Completado | https://juanfeliperico369-stack.github.io/mazmorra/ · se actualiza sola al unir a `main` |
