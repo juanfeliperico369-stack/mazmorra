@@ -7,6 +7,7 @@ Solo mecánicas y lecciones; ningún material ajeno entró al proyecto. Leído e
 
 | Juego | Qué hace bien | Cómo quedó aquí |
 |---|---|---|
+| [Genshin Impact](https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact) | [Elementos que reaccionan](https://www.rpgsite.net/feature/10318-genshin-impact-elements-list-elemental-combos-reactions-burst-and-their-effects) al combinar personas; [explorar deja mejoras para siempre](https://gamewith.net/genshin-impact/article/show/42762). Lo que más se le critica: [la energía que limita jugar](https://www.thegamer.com/genshin-impact-resin-problem-fix/) y [la lotería de personajes](https://medium.com/@yakkocmn/the-problem-with-genshin-impact-944cac6449d7) | Cuatro esencias con seis reacciones propias, corazas, santuarios, recolección y cocina. Sin lotería, sin límite para jugar y sin tareas diarias obligatorias |
 | Marvel Future Fight | Escuadra de tres y [cambio en plena pelea](https://techraptor.net/content/marvel-future-fight-review-make-super-team), con niveles por persona | El valle y los pisos: tres retratos, relevo que empuja, dos habilidades y definitiva (`accion.js`) |
 | Soul Knight | [Salas que se cierran](https://soul-knight.fandom.com/wiki/Game_Mechanics), escudo que vuelve, energía | Las salas y las grietas, en píxel compacto |
 | League of Legends | [Claridad](https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/): la silueta se reconoce antes que el detalle | Cada persona tiene silueta, color y gesto propios; cuatro acciones con espera visible |
