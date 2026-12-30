@@ -23,6 +23,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 |---|---|---|
 | Rediseñar las interfaces y pasar a fantasía colorida, serena, mística y espiritual (30‑dic) | Completado; falta tu opinión | `ARTE.md` |
 | Combinar ese estilo con el oscuro anterior: oscuro, claro y gris (30‑dic) | Completado; falta tu opinión | `ARTE.md`, «Idea rectora» |
+| Que el gris y el color cuenten algo: el valle recupera su color al avanzar (propuesta, 30‑dic) | Completado; falta tu opinión | `ARTE.md` |
 | Personajes ilustrados con caras reales, y de ahí el píxel, el 3D y el vectorial (30‑dic) | Completado; falta tu opinión | `ARTE.md`, Ajustes → Dibujo |
 | Personajes a escala y con articulaciones (30‑dic) | Completado | `src/cuerpo.js` |
 | Dos formas: RPG de acción y lluvia de balas roguelike (30‑dic) | Completado | Los pisos y el valle · las grietas |
