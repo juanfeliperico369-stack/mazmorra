@@ -21,6 +21,8 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 ## Lo que pediste
 | Pedido | Estado | Dónde |
 |---|---|---|
+| Rediseñar las interfaces y pasar a fantasía colorida, serena, mística y espiritual (30‑dic) | Completado; falta tu opinión | `ARTE.md` |
+| Combinar ese estilo con el oscuro anterior: oscuro, claro y gris (30‑dic) | Completado; falta tu opinión | `ARTE.md`, «Idea rectora» |
 | Personajes ilustrados con caras reales, y de ahí el píxel, el 3D y el vectorial (30‑dic) | Completado; falta tu opinión | `ARTE.md`, Ajustes → Dibujo |
 | Personajes a escala y con articulaciones (30‑dic) | Completado | `src/cuerpo.js` |
 | Dos formas: RPG de acción y lluvia de balas roguelike (30‑dic) | Completado | Los pisos y el valle · las grietas |
@@ -30,7 +32,7 @@ El plan no es una línea recta: se vuelve atrás cuando hace falta.
 | Huevos de pascua («water eggs») (30‑dic) | Completado; dime si era el nombre de otro proyecto | Nueve ecos |
 | Multiformato de pantallas y dispositivos (30‑dic) | Completado en 12 formatos simulados; falta en aparatos reales | `BIBLIA.md`, `pruebas/formatos.mjs` |
 | Investigar cada juego de referencia y aplicarlo (30‑dic) | Completado; tres sin fuente confiable | `INVESTIGACION.md` |
-| Que no parezca de niños: estética inspirada en Soul Knight, con diseño propio (29‑dic) | Completado; falta tu opinión | `ARTE.md` |
+| Que no parezca de niños: estética inspirada en Soul Knight, con diseño propio (29‑dic) | Completado; desde la 4.0.0 se combina con la fantasía | `ARTE.md` |
 | Tomar de tus dibujos los mapas y las cartas, no el trazo (29‑dic) | Completado | Pisos 4, 8 y 14, tablero y 14 cartas |
 | Un juego más completo (29‑dic) | Completado | 20 armas, 6 personas, escudo, energía, salas que se cierran, oleadas, élites, tienda y minimapa |
 | Roguelike con historia completa y contenido infinito | Completado | `HISTORIA.md`, las puertas y las grietas |

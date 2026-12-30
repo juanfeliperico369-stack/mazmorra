@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="tinta">#17171a</color>
-    <color name="hoja">#2536a8</color>
+    <color name="tinta">#2b2e46</color>
+    <color name="hoja">#38408c</color>
     <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/tinta</item>
         <item name="android:statusBarColor">@color/tinta</item>
         <item name="android:navigationBarColor">@color/tinta</item>
         <item name="android:colorPrimary">@color/tinta</item>
-        <item name="android:colorAccent">#c42222</item>
+        <item name="android:colorAccent">#a8700f</item>
     </style>
 </resources>

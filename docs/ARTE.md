@@ -1,15 +1,25 @@
 # Mazmorra Final · Arte
 
-**Idea rectora:** pixel art oscuro y de acción, para jóvenes y adultos. La inspiración es Soul Knight y los calabozos clásicos; **el diseño es propio y no se copia nada**. De los dibujos de infancia del autor se toman los **mapas y las cartas**, no el trazo.
+**Idea rectora: claroscuro de fantasía (30‑dic‑2026).** El autor pidió primero un mundo de fantasía colorido y sereno, de aire místico y espiritual, que no sea para niños. Después pidió combinarlo con el estilo oscuro anterior: **oscuro, claro y gris**. Sus referencias son inspiración; **el diseño es propio y no se copia nada**. De sus dibujos de infancia se toman los **mapas y las cartas**, no el trazo.
 
-- **Todo sale del código** (`src/pixel.js`). No hay imágenes ajenas ni archivos de arte. Lo único externo son dos letras libres (OFL): Jersey 15 y Tiny5 (`web/fuentes/OFL.txt`).
+| Dónde | Qué manda |
+|---|---|
+| **El valle** | La luz y el color: prados, árboles floridos, nubes |
+| **La Mazmorra** | La penumbra: piedra gris con un tinte del mundo, y focos de luz que guían |
+| **Las pantallas** | Marco de pizarra oscura, piezas de nácar que se tocan, un hilo de oro que une |
+| **Las grietas** | Lo más oscuro, para que las balas se lean |
+
+- **Todo sale del código** (`src/pixel.js`). No hay imágenes ajenas ni archivos de arte. Lo único externo es una letra libre (OFL): Philosopher (`web/fuentes/OFL.txt`).
 - **Medida:** 16 puntos por casilla. Personajes de 24 × 24; jefes de 44 a 64. Siempre se agranda en puntos enteros, sin suavizar.
-- **Sombreado:** cada pieza se sombrea sola en cinco tonos, con luz desde arriba a la izquierda. Las luces van a lo cálido y las sombras a lo violeta.
+- **Sombreado:** cada pieza se sombrea sola en cinco tonos, con luz desde arriba a la izquierda. Las luces van a lo cálido y las sombras al añil, nunca al negro puro.
 - **Borde:** un punto oscuro alrededor. Dorado si es élite, verde si pelea por ti.
 - **Vista:** tres cuartos. Los muros tienen techo y cara; la gente pasa por detrás.
 - **Lo que brilla:** un color que empieza por `*` se ve igual en la oscuridad (ojos, lava, neón, balas).
 - **Balas enemigas:** siempre rojas con centro blanco. Ninguna del jugador es así.
-- **Interfaz:** paneles violeta casi negro, dorado para lo importante, letra de píxeles en títulos y botones, letra corriente en los textos largos.
+- **Interfaz** (`src/estilo.css`): `--papel` es la pizarra, `--claro` el nácar y `--oro` el hilo. Una pieza clara cambia `--tinta`, `--gris` y `--oro` para que se lea. La acción principal es ámbar. Philosopher en títulos y botones; letra corriente en los textos largos.
+- **Quien cae** se deshace en luz y deja una flor. No hay sangre.
+- **Fuera del mapa** hay un mar de nubes oscuras.
+- **La marca:** una torre bajo un cristal, dentro de una corona de cien piedras que se encienden con cada piso.
 
 ## Las personas (3.0)
 Primero la ilustración, después todo lo demás. Cada persona tiene una **ficha** (`FICHA`, `src/retrato.js`): edad, piel, nariz, cejas, arrugas, pelo y ropa. De esa misma ficha salen:
@@ -18,20 +28,20 @@ Primero la ilustración, después todo lo demás. Cada persona tiene una **ficha
 2. **El retrato en píxel**, sacado de la ilustración.
 3. **El cuerpo articulado** (`src/cuerpo.js`): un esqueleto con cuello, hombros, codos, manos, cadera, rodillas y pies. La misma pose se dibuja en píxel, en vectorial o en 3D con volumen y luz.
 
-**Dos formas.** Historia y Libre usan cuerpos a escala humana, cerca de siete cabezas de alto. Arcade usa un cuerpo compacto, que se lee mejor entre cien balas. En Ajustes → Dibujo se elige píxel, vectorial, 3D o automático.
+**Dos formas.** Los pisos y el valle usan cuerpos a escala humana, cerca de siete cabezas de alto. Las grietas usan un cuerpo compacto, que se lee mejor entre cien balas. En Ajustes → Dibujo se elige píxel, vectorial, 3D o automático.
 
 | Mundo | Suelo y muros | Luz |
 |---|---|---|
-| Las criptas | Losa con musgo, ladrillo | Antorcha |
-| Las fraguas | Basalto con lava | Brasa |
-| El tablero negro | Obsidiana con líneas rojas | Neón rojo |
-| La selva perdida | Templo cubierto de verde | Hongos |
-| La ciudad de noche | Placas de metal | Neón azul |
-| Las ruinas del cielo | Mármol y columnas | Sol y antorcha |
+| Las criptas | Losa gris con musgo, ladrillo | Antorcha |
+| Las fraguas | Basalto rojizo con vetas de brasa | Brasa |
+| El tablero negro | Losa violeta con líneas de oro | Lila |
+| La selva perdida | Templo gris verde cubierto de musgo | Hongos |
+| La ciudad de noche | Placas azul noche | Neón azul |
+| Las ruinas del cielo | Mármol gris y oro | Sol y antorcha |
 | La biblioteca prohibida | Tablón y estantes | Vela |
-| La fiebre | Azulejo manchado | Tubo de hospital |
-| El olvido | Ceniza y huecos | Vela pálida |
-| El paraíso | Oro viejo y columnas | Sol |
+| La fiebre | Azulejo verde agua con flores | Blanca y fría |
+| El olvido | Ceniza lila | Vela pálida |
+| El paraíso | Rombos de oro viejo | Sol |
 
 **De las cartas y mapas del autor salieron:** nombre, costo y nivel de las cartas, el tablero negro con GO y FIN, los tres mapas y varios jefes. **Quedaron afuera** los personajes de marcas ajenas y una frase ofensiva.
 
