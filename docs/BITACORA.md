@@ -20,3 +20,4 @@
 - **30‑dic‑2026 · 5.2.0:** el autor pidió seguir y recibir todo de nuevo. Las criaturas del valle pasean, duermen a sus horas y se sobresaltan antes de pelear. Evelio presta su mula, Canela, que llega sola y acorta el camino entre las 56 zonas.
 - **30‑dic‑2026 · 6.0.0:** redirección del autor: fantasía, ciencia y vapor con una guerra en medio. Entran la fragua de armas por piezas, el banco de creación, la aldea con su gente, la compañía, seis frentes, la tira sobre la barra de tareas, la ronda en las notificaciones y los controles nuevos («el reloj»).
 - **30‑dic‑2026 · reporte:** el autor pidió un reporte completo y la entrega de todo. `REPORTE.md`, con cifras contadas del código; se corrigieron las de enemigos y adornos en la biblia.
+- **1‑ene‑2027 · entrega:** por orden del autor, la sección para y entrega la 6.0.0 a la IA central: `entregas/2027-01-01-ENTREGA-PARA-IA-CENTRAL.md`.
