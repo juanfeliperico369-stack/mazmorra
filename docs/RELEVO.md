@@ -1,6 +1,6 @@
 # Relevo de Mazmorra Final
 
-> **Entrega a la IA central (29‑dic‑2026):** `docs/entregas/2026-12-29-ENTREGA-PARA-IA-CENTRAL.md`. Dice qué se hizo, qué está comprobado, qué no y qué falta. La sección que hizo el juego cerró ahí.
+> **Entrega vigente a la IA central (1‑ene‑2027, 6.0.0):** `docs/entregas/2027-01-01-ENTREGA-PARA-IA-CENTRAL.md`. Dice qué se hizo, qué está comprobado, qué no y qué falta. La sección que hizo el juego cerró ahí. La del 29‑dic (2.0.0) es historia.
 
 ## Prompt maestro
 *Cópialo entero en la IA que siga.*
