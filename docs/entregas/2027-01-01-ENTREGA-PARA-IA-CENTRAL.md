@@ -18,6 +18,13 @@
 
 Al cortar no quedó código sin subir, ni solicitudes de cambios abiertas, ni funciones a medio programar.
 
+### Acceso para la auditoría
+El autor pidió que nada quede oculto para quien audite. **El repositorio es público y trae todo lo necesario**, sin pedir permisos:
+- **Reporte, todo en un HTML y música:** `docs/entregas/2027-01-01-materiales/`. El HTML trae el juego, los documentos y el código.
+- **Historia completa de cambios:** 22 solicitudes unidas y todos sus commits.
+- **Lo único por fuera es la llave de firma de Android y su clave.** No hace falta para auditar: la firma se comprueba con la huella pública de `docs/LLAVES.md`. Publicarla dejaría que cualquiera firmara una app falsa como si fuera del autor.
+- **Revisión de secretos (1‑ene‑2027):** se buscaron la clave, archivos de llaves, correos de Gmail y tokens conocidos, en los archivos y en la historia. No apareció ninguno. El correo del autor sí figura como firma de algunos commits, algo normal en Git.
+
 ## 2 · Lo que se hizo desde la entrega anterior
 | Versión | PR | Contenido |
 |---|---|---|
